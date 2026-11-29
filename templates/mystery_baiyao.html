@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{page_title}}</title>
+  <meta name="description" content="{{page_description}}">
+  <meta name="site-base-path" content="{{base_path}}">
+  <meta name="robots" content="{{robots_policy}}">
+  <link rel="canonical" href="{{canonical_url}}">
+  <link rel="icon" href="/static/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/css/tokens.css">
+  <link rel="stylesheet" href="/static/mystery/css/mystery_baiyao.css">
+  <script src="/static/mystery/js/gallery_scroll.js" defer></script>
+</head>
+<body class="baiyao-body">
+  <div class="baiyao-stage" data-mystery-level="baiyao" data-reel-stage>
+    <!-- Pure-CSS Pine-Soot Cabinet Depth & Rotating Inline-SVG 本草节气星盘 × 铜戥子 Backdrop -->
+    <div class="baiyao-backdrop" aria-hidden="true">
+      <div class="baiyao-cabinet-depth"></div>
+      <div class="baiyao-apothecary-grid"></div>
+      <svg class="baiyao-botanical-dial" viewBox="0 0 640 640" fill="none">
+        <!-- Outer 24-Solar-Term Harvest Ring & Brass Balance Ticks -->
+        <g class="by-dial-outer">
+          <circle cx="320" cy="320" r="306" stroke="#4AA884" stroke-opacity="0.28" stroke-width="1"/>
+          <circle cx="320" cy="320" r="292" stroke="#D7AE62" stroke-opacity="0.46" stroke-width="1.3" stroke-dasharray="18 7 3 7"/>
+          <circle cx="320" cy="320" r="276" stroke="#F4ECE0" stroke-opacity="0.18" stroke-width="0.9"/>
+          <circle cx="320" cy="320" r="260" stroke="#D7AE62" stroke-opacity="0.52" stroke-width="6" stroke-dasharray="2 20.69"/>
+          <circle cx="320" cy="320" r="244" stroke="#4AA884" stroke-opacity="0.48" stroke-width="1.6"/>
+          <!-- Cinnabar Toxicity Seal Arc & Herbarium Notch -->
+          <path d="M404 42A292 292 0 0 1 596 234" stroke="#B84436" stroke-opacity="0.82" stroke-width="2.4" stroke-linecap="round"/>
+          <polygon points="526,110 534,118 526,126 518,118" fill="#B84436" stroke="#D7AE62" stroke-width="1.1"/>
+        </g>
+
+        <!-- Inner Celadon Specimen Octagram & Balance Orbit -->
+        <g class="by-dial-inner">
+          <circle cx="320" cy="320" r="218" stroke="#4AA884" stroke-opacity="0.34" stroke-width="1.1" stroke-dasharray="10 6"/>
+          <rect x="176" y="176" width="288" height="288" rx="6" stroke="#D7AE62" stroke-opacity="0.28" stroke-width="1.1"/>
+          <rect x="176" y="176" width="288" height="288" rx="6" transform="rotate(45 320 320)" stroke="#4AA884" stroke-opacity="0.34" stroke-width="1.1"/>
+          <circle cx="320" cy="320" r="158" stroke="#D7AE62" stroke-opacity="0.44" stroke-width="1.15"/>
+          <circle cx="320" cy="320" r="144" stroke="#F4ECE0" stroke-opacity="0.26" stroke-width="3.5" stroke-dasharray="2 43.23"/>
+          <!-- Cardinal Herbarium Corner Nodes -->
+          <polygon points="320,148 327,156 320,164 313,156" fill="#4AA884"/>
+          <polygon points="484,313 492,320 484,327 476,320" fill="#D7AE62"/>
+          <polygon points="320,476 327,484 320,492 313,484" fill="#4AA884"/>
+          <polygon points="148,313 156,320 148,327 140,320" fill="#D7AE62"/>
+        </g>
+
+        <!-- Static Center Apothecary Balance Beam & Botanical Leaf Silhouette -->
+        <g class="by-dial-core">
+          <circle cx="320" cy="320" r="102" stroke="#D7AE62" stroke-opacity="0.38" stroke-width="1.1"/>
+          <circle cx="320" cy="320" r="88" stroke="#4AA884" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="4 4"/>
+          <!-- Brass Balance Beam -->
+          <path d="M262 292H378M320 264V368M298 368H342" stroke="#D7AE62" stroke-opacity="0.62" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M266 292L254 326H278Z" stroke="#4AA884" stroke-opacity="0.52" stroke-width="1.1"/>
+          <path d="M374 292L362 326H386Z" stroke="#4AA884" stroke-opacity="0.52" stroke-width="1.1"/>
+          <!-- Pressed Herb Sprig -->
+          <path d="M320 356V276" stroke="#4AA884" stroke-opacity="0.72" stroke-width="1.3"/>
+          <path d="M320 332C302 328 296 314 308 308C316 314 320 322 320 332Z" fill="#10211A" stroke="#4AA884" stroke-width="1.2"/>
+          <path d="M320 314C338 310 344 296 332 290C324 296 320 304 320 314Z" fill="#10211A" stroke="#D7AE62" stroke-width="1.2"/>
+          <circle cx="320" cy="292" r="4" fill="#B84436" stroke="#D7AE62" stroke-width="1"/>
+        </g>
+      </svg>
+    </div>
+
+    <!-- Top Imperial Apothecary Cabinet Bar -->
+    <header class="baiyao-topbar">
+      <nav class="by-breadcrumbs" aria-label="归档导航">
+        <a class="by-back-link" href="/">← 星环手记</a>
+        <span class="by-crumb-sep" aria-hidden="true">❖</span>
+        <a class="by-back-link" href="/mystery/">系列总录</a>
+        <span class="by-crumb-slash" aria-hidden="true">/</span>
+        <h1 class="by-topbar-title">百药图 · 五幕本草</h1>
+      </nav>
+      <div class="by-topbar-meta">
+        <span class="by-archive-badge">HERB-FOLIO · BY-100</span>
+      </div>
+    </header>
+
+    <!-- Horizontal Apothecary Specimen-Drawer Track -->
+    <main class="baiyao-reel" data-horizontal-reel aria-label="《百药图》五幕本草标本画廊">
+      <!-- Act 1 -->
+      <article class="by-card by-card--act" data-reel-card>
+        <a class="by-card-link" href="/mystery/baiyao/act-1/">
+          <div class="by-drawer-crown">
+            <span class="by-card-vol">卷壹 · ACT 01</span>
+            <span class="by-brass-ring" aria-hidden="true">
+              <svg viewBox="0 0 44 24" width="44" height="24" fill="none">
+                <rect x="6" y="4" width="32" height="10" rx="2" fill="#0A1410" stroke="#D7AE62" stroke-width="1.1"/>
+                <circle cx="13" cy="9" r="1.4" fill="#D7AE62"/>
+                <circle cx="31" cy="9" r="1.4" fill="#D7AE62"/>
+                <circle cx="22" cy="14" r="6.5" stroke="#D7AE62" stroke-width="1.8"/>
+                <circle cx="22" cy="9" r="2.2" fill="#D7AE62"/>
+              </svg>
+            </span>
+            <span class="by-card-pillar">错方</span>
+          </div>
+          <div class="by-folio-spread">
+            <figure class="by-specimen-plate">
+              <div class="by-plate-frame">
+                <img
+                  class="by-specimen-photo"
+                  src="/static/mystery/assets/art/baiyao-act-1.webp"
+                  alt="青芝坪老药铺铜戥子、朱砂药臼与手绘本草图谱标本"
+                  width="768"
+                  height="576"
+                  loading="eager"
+                  decoding="sync"
+                >
+                <span class="by-plate-tape by-plate-tape--tl" aria-hidden="true"></span>
+                <span class="by-plate-tape by-plate-tape--br" aria-hidden="true"></span>
+              </div>
+              <figcaption class="by-plate-caption">
+                <span class="by-plate-code">标本 · BY-01</span>
+                <span class="by-plate-site">青芝坪</span>
+              </figcaption>
+            </figure>
+
+            <div class="by-slip-column">
+              <div class="by-slip-head">
+                <span class="by-slip-seal" aria-hidden="true">签</span>
+                <p class="by-card-locality">青芝坪 · 济春堂老药铺与落魂洞</p>
+              </div>
+              <h2 class="by-card-title">第一幕 错方坪</h2>
+              <div class="by-card-rule" aria-hidden="true"><span></span></div>
+              <p class="by-card-synopsis">2005年秋采药队误入山洞中毒，村中盛传「山草夜哭」。数字化复核老药铺旧方时，抄本与残页多处对不上。</p>
+              <p class="by-card-case">卷档 · CASE-BY-01 · 独立可开卷</p>
+              <span class="by-card-cta">启匣查方 <span aria-hidden="true">→</span></span>
+            </div>
+          </div>
+        </a>
+      </article>
+
+      <!-- Act 2 -->
+      <article class="by-card by-card--act" data-reel-card>
+        <a class="by-card-link" href="/mystery/baiyao/act-2/">
+          <div class="by-drawer-crown">
+            <span class="by-card-vol">卷贰 · ACT 02</span>
+            <span class="by-brass-ring" aria-hidden="true">
+              <svg viewBox="0 0 44 24" width="44" height="24" fill="none">
+                <rect x="6" y="4" width="32" height="10" rx="2" fill="#0A1410" stroke="#D7AE62" stroke-width="1.1"/>
+                <circle cx="13" cy="9" r="1.4" fill="#D7AE62"/>
+                <circle cx="31" cy="9" r="1.4" fill="#D7AE62"/>
+                <circle cx="22" cy="14" r="6.5" stroke="#D7AE62" stroke-width="1.8"/>
+                <circle cx="22" cy="9" r="2.2" fill="#D7AE62"/>
+              </svg>
+            </span>
+            <span class="by-card-pillar">灰火</span>
+          </div>
+          <div class="by-folio-spread">
+            <figure class="by-specimen-plate">
+              <div class="by-plate-frame">
+                <img
+                  class="by-specimen-photo"
+                  src="/static/mystery/assets/art/baiyao-act-2.webp"
+                  alt="百草溪炮制坊铜秤砝码与乌头等本草手绘图谱标本"
+                  width="720"
+                  height="540"
+                  loading="eager"
+                  decoding="sync"
+                >
+                <span class="by-plate-tape by-plate-tape--tl" aria-hidden="true"></span>
+                <span class="by-plate-tape by-plate-tape--br" aria-hidden="true"></span>
+              </div>
+              <figcaption class="by-plate-caption">
+                <span class="by-plate-code">标本 · BY-02</span>
+                <span class="by-plate-site">百草溪</span>
+              </figcaption>
+            </figure>
+
+            <div class="by-slip-column">
+              <div class="by-slip-head">
+                <span class="by-slip-seal" aria-hidden="true">签</span>
+                <p class="by-card-locality">百草溪 · 雷公坪炮制工坊与药监</p>
+              </div>
+              <h2 class="by-card-title">第二幕 灰火坊</h2>
+              <div class="by-card-rule" aria-hidden="true"><span></span></div>
+              <p class="by-card-synopsis">三号烘房夜班突生烟火昏厥，坊间谣传「阴火试药」。比对炮制工时台账与原料领用单，焦痕下另有隐情。</p>
+              <p class="by-card-case">卷档 · CASE-BY-02 · 独立可开卷</p>
+              <span class="by-card-cta">启匣查方 <span aria-hidden="true">→</span></span>
+            </div>
+          </div>
+        </a>
+      </article>
+
+      <!-- Act 3 -->
+      <article class="by-card by-card--act" data-reel-card>
+        <a class="by-card-link" href="/mystery/baiyao/act-3/">
+          <div class="by-drawer-crown">
+            <span class="by-card-vol">卷叁 · ACT 03</span>
+            <span class="by-brass-ring" aria-hidden="true">
+              <svg viewBox="0 0 44 24" width="44" height="24" fill="none">
+                <rect x="6" y="4" width="32" height="10" rx="2" fill="#0A1410" stroke="#D7AE62" stroke-width="1.1"/>
+                <circle cx="13" cy="9" r="1.4" fill="#D7AE62"/>
+                <circle cx="31" cy="9" r="1.4" fill="#D7AE62"/>
+                <circle cx="22" cy="14" r="6.5" stroke="#D7AE62" stroke-width="1.8"/>
+                <circle cx="22" cy="9" r="2.2" fill="#D7AE62"/>
+              </svg>
+            </span>
+            <span class="by-card-pillar">掺伪</span>
+          </div>
+          <div class="by-folio-spread">
+            <figure class="by-specimen-plate">
+              <div class="by-plate-frame">
+                <img
+                  class="by-specimen-photo"
+                  src="/static/mystery/assets/art/baiyao-act-3.webp"
+                  alt="药王谷药柜漆青抽屉铜环与铜戥秤、朱砂药钵"
+                  width="800"
+                  height="600"
+                  loading="eager"
+                  decoding="sync"
+                >
+                <span class="by-plate-tape by-plate-tape--tl" aria-hidden="true"></span>
+                <span class="by-plate-tape by-plate-tape--br" aria-hidden="true"></span>
+              </div>
+              <figcaption class="by-plate-caption">
+                <span class="by-plate-code">标本 · BY-03</span>
+                <span class="by-plate-site">药王谷</span>
+              </figcaption>
+            </figure>
+
+            <div class="by-slip-column">
+              <div class="by-slip-head">
+                <span class="by-slip-seal" aria-hidden="true">签</span>
+                <p class="by-card-locality">药王谷 · 春季药市与官药局旧账</p>
+              </div>
+              <h2 class="by-card-title">第三幕 药王庙会</h2>
+              <div class="by-card-rule" aria-hidden="true"><span></span></div>
+              <p class="by-card-synopsis">庙会夜间库房竟现已故旧商牌号领走上等川贝。翻开清末宣统官药局线装账册，残缺骑缝印指向暗箱调包。</p>
+              <p class="by-card-case">卷档 · CASE-BY-03 · 独立可开卷</p>
+              <span class="by-card-cta">启匣查方 <span aria-hidden="true">→</span></span>
+            </div>
+          </div>
+        </a>
+      </article>
+
+      <!-- Act 4 -->
+      <article class="by-card by-card--act" data-reel-card>
+        <a class="by-card-link" href="/mystery/baiyao/act-4/">
+          <div class="by-drawer-crown">
+            <span class="by-card-vol">卷肆 · ACT 04</span>
+            <span class="by-brass-ring" aria-hidden="true">
+              <svg viewBox="0 0 44 24" width="44" height="24" fill="none">
+                <rect x="6" y="4" width="32" height="10" rx="2" fill="#0A1410" stroke="#D7AE62" stroke-width="1.1"/>
+                <circle cx="13" cy="9" r="1.4" fill="#D7AE62"/>
+                <circle cx="31" cy="9" r="1.4" fill="#D7AE62"/>
+                <circle cx="22" cy="14" r="6.5" stroke="#D7AE62" stroke-width="1.8"/>
+                <circle cx="22" cy="9" r="2.2" fill="#D7AE62"/>
+              </svg>
+            </span>
+            <span class="by-card-pillar">暗柜</span>
+          </div>
+          <div class="by-folio-spread">
+            <figure class="by-specimen-plate">
+              <div class="by-plate-frame">
+                <img
+                  class="by-specimen-photo"
+                  src="/static/mystery/assets/art/baiyao-act-4.webp"
+                  alt="崇宁县医院中药房朱砂研钵、干制根茎与宣纸药方拓页"
+                  width="696"
+                  height="522"
+                  loading="eager"
+                  decoding="sync"
+                >
+                <span class="by-plate-tape by-plate-tape--tl" aria-hidden="true"></span>
+                <span class="by-plate-tape by-plate-tape--br" aria-hidden="true"></span>
+              </div>
+              <figcaption class="by-plate-caption">
+                <span class="by-plate-code">标本 · BY-04</span>
+                <span class="by-plate-site">崇宁县</span>
+              </figcaption>
+            </figure>
+
+            <div class="by-slip-column">
+              <div class="by-slip-head">
+                <span class="by-slip-seal" aria-hidden="true">签</span>
+                <p class="by-card-locality">崇宁县 · 县中医院药房百子柜</p>
+              </div>
+              <h2 class="by-card-title">第四幕 暗柜账</h2>
+              <div class="by-card-rule" aria-hidden="true"><span></span></div>
+              <p class="by-card-synopsis">中药房百子柜频频深夜自动退方，药斗微开散落霉味。追查阴凉库温湿度曲线与配伍报文，答案藏在旧账底单。</p>
+              <p class="by-card-case">卷档 · CASE-BY-04 · 独立可开卷</p>
+              <span class="by-card-cta">启匣查方 <span aria-hidden="true">→</span></span>
+            </div>
+          </div>
+        </a>
+      </article>
+
+      <!-- Act 5 -->
+      <article class="by-card by-card--act" data-reel-card>
+        <a class="by-card-link" href="/mystery/baiyao/act-5/">
+          <div class="by-drawer-crown">
+            <span class="by-card-vol">卷伍 · ACT 05</span>
+            <span class="by-brass-ring" aria-hidden="true">
+              <svg viewBox="0 0 44 24" width="44" height="24" fill="none">
+                <rect x="6" y="4" width="32" height="10" rx="2" fill="#0A1410" stroke="#D7AE62" stroke-width="1.1"/>
+                <circle cx="13" cy="9" r="1.4" fill="#D7AE62"/>
+                <circle cx="31" cy="9" r="1.4" fill="#D7AE62"/>
+                <circle cx="22" cy="14" r="6.5" stroke="#D7AE62" stroke-width="1.8"/>
+                <circle cx="22" cy="9" r="2.2" fill="#D7AE62"/>
+              </svg>
+            </span>
+            <span class="by-card-pillar">正源</span>
+          </div>
+          <div class="by-folio-spread">
+            <figure class="by-specimen-plate">
+              <div class="by-plate-frame">
+                <img
+                  class="by-specimen-photo"
+                  src="/static/mystery/assets/art/baiyao-act-5.webp"
+                  alt="省本草标本所木柜内麻绳捆扎并加盖青绿蜡封的干草药与旧方册"
+                  width="800"
+                  height="600"
+                  loading="eager"
+                  decoding="sync"
+                >
+                <span class="by-plate-tape by-plate-tape--tl" aria-hidden="true"></span>
+                <span class="by-plate-tape by-plate-tape--br" aria-hidden="true"></span>
+              </div>
+              <figcaption class="by-plate-caption">
+                <span class="by-plate-code">标本 · BY-05</span>
+                <span class="by-plate-site">省标本所</span>
+              </figcaption>
+            </figure>
+
+            <div class="by-slip-column">
+              <div class="by-slip-head">
+                <span class="by-slip-seal" aria-hidden="true">签</span>
+                <p class="by-card-locality">省城 · 省本草标本所馆藏库</p>
+              </div>
+              <h2 class="by-card-title">第五幕 标本所</h2>
+              <div class="by-card-rule" aria-hidden="true"><span></span></div>
+              <p class="by-card-synopsis">2026年非遗本草图谱上线终检前夕，馆藏百年腊叶标本与电子词条突现偏移，停职十八年的采集签重现日志。</p>
+              <p class="by-card-case">卷档 · CASE-BY-05 · 独立可开卷</p>
+              <span class="by-card-cta">启匣查方 <span aria-hidden="true">→</span></span>
+            </div>
+          </div>
+        </a>
+      </article>
+
+      <!-- Card 6: Sealed Continuation & Reading Room Entry -->
+      <article class="by-card by-card--sealed" data-reel-card>
+        <div class="by-drawer-crown by-drawer-crown--sealed">
+          <span class="by-card-vol">后续卷 · VAULT</span>
+          <span class="by-brass-ring" aria-hidden="true">
+            <svg viewBox="0 0 44 24" width="44" height="24" fill="none">
+              <rect x="6" y="4" width="32" height="10" rx="2" fill="#0A1410" stroke="#B84436" stroke-width="1.1"/>
+              <circle cx="22" cy="14" r="6.5" stroke="#D7AE62" stroke-width="1.6" stroke-dasharray="3 2"/>
+              <circle cx="22" cy="9" r="2.2" fill="#B84436"/>
+            </svg>
+          </span>
+          <span class="by-card-pillar">封匣</span>
+        </div>
+        <div class="by-folio-spread by-folio-spread--sealed">
+          <figure class="by-specimen-plate by-specimen-plate--sealed">
+            <div class="by-plate-frame">
+              <img
+                class="by-specimen-photo"
+                src="/static/mystery/assets/art/baiyao-sealed-vault.webp"
+                alt="暗漆百子药柜铁锁封存的古方册与青瓷蜡封药捆"
+                width="800"
+                height="597"
+                loading="eager"
+                decoding="sync"
+              >
+              <span class="by-plate-seal-band" aria-hidden="true">封柜留缺</span>
+            </div>
+            <figcaption class="by-plate-caption">
+              <span class="by-plate-code">总录 · BY-00</span>
+              <span class="by-plate-site">09号恒温柜</span>
+            </figcaption>
+          </figure>
+
+          <div class="by-slip-column by-slip-column--sealed">
+            <div class="by-slip-head">
+              <span class="by-slip-seal by-slip-seal--muted" aria-hidden="true">合</span>
+              <p class="by-card-locality">总录合匣 · 五签待验</p>
+            </div>
+            <h2 class="by-card-title">未完待续 · 药签合验与后续方志</h2>
+            <p class="by-sealed-note">五幕本草档案末尾均留有朱砂验签。集齐五地验签后，可由此启封合验《百药总录》正源密档。</p>
+            <details id="continuation" class="by-continuation">
+              <summary class="by-continuation-summary">
+                <span class="by-continuation-title">未完待续</span>
+                <span class="by-continuation-action">启封</span>
+              </summary>
+              <p class="by-continuation-copy">此柜留待后续地方本草方志校勘完成。集齐五幕本草验签的读者可赴<a href="/mystery/baiyao/reading-room/">药签合验阅览室</a>核对五签。</p>
+            </details>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <!-- Bottom Apothecary Stage HUD -->
+    <footer class="reel-hud">
+      <p class="by-colophon">《百药图》为虚构作品 · 卷内网址为站内模拟旧网</p>
+      <div class="reel-controls">
+        <span class="reel-counter" data-reel-counter aria-live="polite">01 / 06</span>
+        <div class="reel-progress-track" aria-hidden="true">
+          <span class="reel-progress-fill" data-reel-progress></span>
+        </div>
+        <div class="reel-buttons">
+          <button type="button" class="reel-nav-btn" data-reel-prev aria-label="上一幕">
+            <svg viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+              <path d="M12.5 4.5L7 10L12.5 15.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <button type="button" class="reel-nav-btn" data-reel-next aria-label="下一幕">
+            <svg viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true">
+              <path d="M7.5 4.5L13 10L7.5 15.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

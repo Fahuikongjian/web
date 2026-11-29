@@ -248,6 +248,18 @@ def build_sitemap_xml(
         ("/mystery/shiyin/act-3/", latest_date, "0.7"),
         ("/mystery/shiyin/act-4/", latest_date, "0.7"),
         ("/mystery/shiyin/act-5/", latest_date, "0.7"),
+        ("/mystery/baiyao/", latest_date, "0.8"),
+        ("/mystery/baiyao/act-1/", latest_date, "0.7"),
+        ("/mystery/baiyao/act-2/", latest_date, "0.7"),
+        ("/mystery/baiyao/act-3/", latest_date, "0.7"),
+        ("/mystery/baiyao/act-4/", latest_date, "0.7"),
+        ("/mystery/baiyao/act-5/", latest_date, "0.7"),
+        ("/mystery/zhenzhai/", latest_date, "0.8"),
+        ("/mystery/zhenzhai/act-1/", latest_date, "0.7"),
+        ("/mystery/zhenzhai/act-2/", latest_date, "0.7"),
+        ("/mystery/zhenzhai/act-3/", latest_date, "0.7"),
+        ("/mystery/zhenzhai/act-4/", latest_date, "0.7"),
+        ("/mystery/zhenzhai/act-5/", latest_date, "0.7"),
         ("/about/", latest_date, "0.7"),
     ]
     for route, lastmod, priority in static_routes:

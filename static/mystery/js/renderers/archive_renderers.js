@@ -20,6 +20,10 @@
     const url = escapeHtml(target);
     const cls = className ? ' class="' + escapeHtml(className) + '"' : "";
     const cur = isCurrent ? ' aria-current="page"' : "";
+    if (url.startsWith("/mystery/")) {
+      const basePath = window.document.querySelector('meta[name="site-base-path"]')?.content || "";
+      return '<a' + cls + cur + ' href="' + escapeHtml(basePath) + url + '">' + escapeHtml(label) + "</a>";
+    }
     return '<a' + cls + cur + ' data-mystery-link="' + url + '" href="' + url + '">' + escapeHtml(label) + "</a>";
   }
 
@@ -68,7 +72,23 @@
     }).join("") + "</ul>";
   }
 
-  function renderBbsFloors(view, record, links) {
+  function evidenceMedia(view, record, context) {
+    const media = view && view.media;
+    if (!media || !media.src) return "";
+    const src = context && typeof context.resolveAssetUrl === "function"
+      ? context.resolveAssetUrl(media.src)
+      : media.src;
+    const alt = media.alt || media.caption || view.title || (record && record.title) || "物证附图";
+    const caption = media.caption
+      ? "<figcaption>" + escapeHtml(media.caption) + "</figcaption>"
+      : "";
+    return '<figure class="arch-evidence-photo">' +
+      '<img src="' + escapeHtml(src) + '" alt="' + escapeHtml(alt) + '" loading="lazy">' +
+      caption +
+      "</figure>";
+  }
+
+  function renderBbsFloors(view, record, links, mediaHtml = "") {
     const postDate = view.date || record.date || "";
     const notes = view.notes || [];
     const opFloor =
@@ -82,6 +102,7 @@
         '<div class="arch-bbs-body">' +
           '<div class="arch-bbs-floor-head"><time class="archive-date">' + escapeHtml(postDate) + "</time><span>#1F</span></div>" +
           paragraphs(view.paragraphs) +
+          mediaHtml +
           (view.table ? table(view.table.columns, view.table.rows) : "") +
         "</div>" +
       "</article>";
@@ -111,16 +132,18 @@
     const links = view.links?.filter(item => !item.requiresGate || context.isGateUnlocked(item.requiresGate));
     const style = site?.style || "";
     const dateText = view.date || record.date || "";
+    const mediaHtml = evidenceMedia(view, record, context);
     let html = "";
 
     if (style === "community") {
-      html = renderBbsFloors(view, record, links);
+      html = renderBbsFloors(view, record, links, mediaHtml);
     } else if (style === "library") {
       const notesHtml = (view.notes || []).length
         ? '<blockquote class="arch-folio-quote">' + paragraphs(view.notes) + "</blockquote>"
         : "";
       html = '<time class="archive-date">' + escapeHtml(dateText) + "</time>" +
         paragraphs(view.paragraphs) +
+        mediaHtml +
         (view.table ? table(view.table.columns, view.table.rows) : "") +
         notesHtml +
         attachments(links);
@@ -132,12 +155,14 @@
       html = logHead +
         '<time class="archive-date">' + escapeHtml(dateText) + "</time>" +
         paragraphs(view.paragraphs) +
+        mediaHtml +
         (view.table ? table(view.table.columns, view.table.rows) : "") +
         paragraphs(view.notes) +
         attachments(links);
     } else {
       html = '<time class="archive-date">' + escapeHtml(dateText) + "</time>" +
         paragraphs(view.paragraphs) +
+        mediaHtml +
         (view.table ? table(view.table.columns, view.table.rows) : "") +
         paragraphs(view.notes) +
         attachments(links);
@@ -326,11 +351,13 @@
     const stepsHeader = renderReviewSteps(route, site, context);
 
     if (route.path === "/") {
+      const siteRecords = listedRecordsForSite(site, context);
       return {
         title: site.heading,
         reviewHeader: stepsHeader,
         html: paragraphs(site.intro) + table(["待办件", "收件记录"], queue) +
-          attachments([{ url: reviewUrl(site, conclusion.id), label: conclusion.title }], "汇总件")
+          attachments([{ url: reviewUrl(site, conclusion.id), label: conclusion.title }], "汇总件") +
+          attachments(siteRecords.map(r => ({ url: recordUrl(r), label: r.title })), "本站公文与补充档")
       };
     }
     if (route.path === "/" + conclusion.id) {
@@ -551,8 +578,12 @@
     const home = "https://" + site.domain + "/";
     const record = context.chapter.records.find(item => item.site === site.domain && route.path === "/" + item.id);
     let page;
-    if (site.kind === "review") page = renderReview(route, site, context);
-    else if (site.kind === "entry" && route.path === "/") {
+    if (site.kind === "review") {
+      page = renderReview(route, site, context);
+      if (!page && record && (!record.requiresGate || context.isGateUnlocked(record.requiresGate))) {
+        page = renderRecord(record, context, site);
+      }
+    } else if (site.kind === "entry" && route.path === "/") {
       const entry = context.chapter.entry;
       page = reviewForm(entry, context,
         '<div class="archive-receipt">' + paragraphs(entry.receipt) + "</div>" +

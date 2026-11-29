@@ -1,0 +1,1202 @@
+{
+  "snapshotButtonLabels": {
+    "enter": "调阅纸本影印",
+    "exit": "返回公开转录"
+  },
+  "seriesKey": "zhenzhai",
+  "archiveBrand": "镇宅经营造档案",
+  "caseId": "CASE-ZJ-01",
+  "storageKey": "zhenzhai_save_v1_ch01",
+  "homeUrl": "https://index.qingzao.lh/",
+  "search": {
+    "domain": "search.zhenzhai.lh",
+    "siteName": "临河营造旧站检索",
+    "tagline": "清枣巷 · 修缮公示与纸本档案",
+    "hotQueries": [
+      "清枣巷",
+      "QZ-07",
+      "黑凹刻",
+      "挑水巷"
+    ],
+    "syntaxTips": [
+      "按原件题名、档号或旧地名检索。部分附件只在所属站点的检索范围内开放，可用 site:域名 关键词。"
+    ],
+    "quickDomains": [
+      "zhi.qingzao.lh",
+      "zuo.qingzao.lh",
+      "linli.qingzao.lh",
+      "gongshi.qingzao.lh"
+    ],
+    "entries": []
+  },
+  "sites": [
+    {
+      "domain": "index.qingzao.lh",
+      "title": "清枣巷旧站备份目录",
+      "heading": "第一幕 门尺错刻",
+      "style": "directory",
+      "strap": "街巷修缮档案 · ZJ-01",
+      "intro": [
+        "一把门尺有两个起点。一张待签的量尺表，只容得下其中一个。",
+        "从修缮公示的《未签件移交单》查起。街坊留言可以追查门响的时刻。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.qingzao.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.qingzao.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "清枣巷旧站备份目录 · ZJ-01",
+      "links": [
+        {
+          "url": "https://gongshi.qingzao.lh/notice",
+          "label": "清枣巷未签件移交单"
+        },
+        {
+          "url": "https://zhi.qingzao.lh/",
+          "label": "清枣巷地方志资料室"
+        },
+        {
+          "url": "https://zuo.qingzao.lh/",
+          "label": "清枣巷营造所移交站"
+        },
+        {
+          "url": "https://linli.qingzao.lh/",
+          "label": "清枣巷街坊留言存档"
+        },
+        {
+          "url": "https://gongshi.qingzao.lh/",
+          "label": "清枣巷修缮信息办公室"
+        },
+        {
+          "url": "https://shoujian.qingzao.lh/",
+          "label": "清枣巷纸本复核处"
+        }
+      ]
+    },
+    {
+      "domain": "zhi.qingzao.lh",
+      "title": "清枣巷地方志资料室",
+      "heading": "清枣巷纸本目录",
+      "style": "library",
+      "strap": "街巷旧志 · 手绘底图 · 纸本移交",
+      "intro": [
+        "清枣巷纸本备份。旧称、方位采用各件原记，无统一沿用的年代请看件内说明。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.qingzao.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.qingzao.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "清枣巷地方志资料室 · ZJ-01"
+    },
+    {
+      "domain": "zuo.qingzao.lh",
+      "title": "清枣巷营造所移交站",
+      "heading": "清枣巷营造所移交目录",
+      "style": "registry",
+      "strap": "工地交接 · 照片 · 料签",
+      "intro": [
+        "请按件号查阅。搬运号、构件号与档案号分栏登记。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.qingzao.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.qingzao.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "清枣巷营造所移交站 · ZJ-01"
+    },
+    {
+      "domain": "linli.qingzao.lh",
+      "title": "清枣巷街坊留言存档",
+      "heading": "清枣巷街坊留言存档",
+      "style": "community",
+      "strap": "居民传话 · 访谈摘记",
+      "intro": [
+        "本页保留原发言顺序，楼内转帖的发布日期可晚于所引材料。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.qingzao.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.qingzao.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "清枣巷街坊留言存档 · ZJ-01"
+    },
+    {
+      "domain": "gongshi.qingzao.lh",
+      "title": "清枣巷修缮信息办公室",
+      "heading": "清枣巷修缮公示与更正",
+      "style": "public",
+      "strap": "目录公示 · 图表更正 · 会勘通知",
+      "intro": [
+        "网页转录供查阅。印有「纸本影印」的附件可切换至入库时的副页。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.qingzao.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.qingzao.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "清枣巷修缮信息办公室 · ZJ-01"
+    },
+    {
+      "domain": "shoujian.qingzao.lh",
+      "title": "清枣巷纸本复核处",
+      "heading": "清枣巷复核收件处",
+      "style": "office",
+      "strap": "分件核验 · 公开转录更正",
+      "intro": [
+        "按队列逐项比对后提交汇总回执。编号、方向与人物应按原件所记填写。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.qingzao.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.qingzao.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "清枣巷纸本复核处 · ZJ-01",
+      "kind": "review"
+    }
+  ],
+  "records": [
+    {
+      "site": "gongshi.qingzao.lh",
+      "id": "notice",
+      "title": "清枣巷未签件移交单",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "清枣巷测绘图送签那日，魏如英照例推着咸菜筐从旧门东侧抄近路。到了墙前，测量员说图上已经没有那条巷，请她往正街绕。她把筐放在门口，坐到天黑。",
+        "次日公示栏收到木匠许成矩所交门尺一把，包纸注明「两头虽都有色，只能从一头起」。来件夹在第七包，登记员以为说的是门尺的贵贱字。"
+      ],
+      "keywords": [
+        "清枣巷",
+        "QZ-07",
+        "黑凹刻",
+        "挑水巷"
+      ],
+      "links": [
+        {
+          "url": "https://zuo.qingzao.lh/intake",
+          "label": "门尺收存簿"
+        },
+        {
+          "url": "https://linli.qingzao.lh/door-post",
+          "label": "夜半门响留言"
+        }
+      ],
+      "media": {
+        "src": "/static/mystery/assets/art/zhenzhai-act-1.webp",
+        "alt": "旧门尺搁在门槛处，黑凹刻与红漆位置不同",
+        "caption": "附图 · 旧门尺搁在门槛处，黑凹刻与红漆位置不同。档案数值与文字以转录为准。"
+      }
+    },
+    {
+      "site": "zuo.qingzao.lh",
+      "id": "intake",
+      "title": "门尺收存簿",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "三尺分装入库。旧柿木尺系青绳，收在木匣第三格。袋上写的是收存号；呈文号另查收件流水。"
+      ],
+      "table": {
+        "columns": [
+          "收存号",
+          "装入物",
+          "绳色"
+        ],
+        "rows": [
+          [
+            "QZ-05",
+            "临时铝尺",
+            "白"
+          ],
+          [
+            "QZ-07",
+            "旧柿木门尺",
+            "青"
+          ],
+          [
+            "QZ-09",
+            "新木直板",
+            "红"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "shoujian.qingzao.lh",
+      "id": "mail-log",
+      "title": "异议来件逐日流水",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "送签前两日有人反映旧巷还通。许成矩是次日才把尺送到的。他把材料交给收件员陆雨声时特地要求，收件单别写「择吉」。"
+      ],
+      "table": {
+        "columns": [
+          "来件",
+          "附件号",
+          "交件人"
+        ],
+        "rows": [
+          [
+            "Y-16",
+            "无",
+            "魏如英"
+          ],
+          [
+            "Y-17",
+            "QZ-07",
+            "许成矩"
+          ],
+          [
+            "Y-18",
+            "QZ-09",
+            "董福顺"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "zuo.qingzao.lh",
+      "id": "rubbing",
+      "title": "尺身拓纸",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "校核照片有两道记号：黑凹刻里有多层旧纸纤维，红漆在木面最上层。红漆中心在拓纸第 8 格，黑凹刻在第 3 格。两道痕一直存在，木头的左端曾经修短。"
+      ],
+      "keywords": [
+        "QZ-07",
+        "尺身拓纸"
+      ]
+    },
+    {
+      "site": "zhi.qingzao.lh",
+      "id": "handbook",
+      "title": "店规簿《量净口》",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "清枣木匠以凹刻对门里边缘。尺头崩落时磨去毛刺，量尺起点仍照旧凹刻。红漆可以任搬运人点在木面，只有与旧工序单对上才知道用途。"
+      ]
+    },
+    {
+      "site": "gongshi.qingzao.lh",
+      "id": "worksheet",
+      "title": "复测坐标转录表",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "公开表把所见第一道红漆记成零点。写表人留有计量方式一栏：从门内边缘起算。"
+      ],
+      "table": {
+        "columns": [
+          "净口记数",
+          "零位",
+          "外边坐标"
+        ],
+        "rows": [
+          [
+            "118",
+            "红漆",
+            "126"
+          ]
+        ]
+      },
+      "snapshot": {
+        "bannerText": "入库时纸本影印 · 以下保留原栏位",
+        "paragraphs": [
+          "纸本所记为同一把尺上的坐标，坐标应先减去起点再填净口。页面上的计算格未填写。"
+        ],
+        "table": {
+          "columns": [
+            "对象",
+            "左坐标",
+            "右坐标"
+          ],
+          "rows": [
+            [
+              "旧定位凹刻",
+              "3",
+              "3"
+            ],
+            [
+              "红色漆线",
+              "8",
+              "8"
+            ],
+            [
+              "门外沿",
+              "126",
+              "126"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "site": "zuo.qingzao.lh",
+      "id": "shipping",
+      "title": "装车色记例行单",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "回库车按点漆辨卸货位置，红漆卸东库台，黄漆卸南边临时棚。QZ-07 上那点红是去东库前新添的。停车票写的是东台，不涉及门洞尺寸。"
+      ],
+      "keywords": [
+        "红线",
+        "装车色记",
+        "东库台"
+      ],
+      "index": "site",
+      "listed": false
+    },
+    {
+      "site": "zuo.qingzao.lh",
+      "id": "tray",
+      "title": "东库清点贴",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "打包人把“红线”写进次页题名。旧站清点员回话说，附件只在营造所域名范围内开放，查 红线 两字即可。"
+      ],
+      "source": "移交员留注：仅站内件，检索用 site:zuo.qingzao.lh 红线。"
+    },
+    {
+      "site": "zhi.qingzao.lh",
+      "id": "street-names",
+      "title": "街巷名沿革摘页",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "五十年前的《挑水巷》后来叫井脚路，公示图统一作“东侧余地”。旧挑水巷从清枣门槛外向北到井，旧井封盖后仍然有人借这条路到北边早市。"
+      ],
+      "table": {
+        "columns": [
+          "旧称",
+          "后记",
+          "出口"
+        ],
+        "rows": [
+          [
+            "挑水巷",
+            "井脚路",
+            "北井口"
+          ],
+          [
+            "棉线弄",
+            "窄弄",
+            "西石阶"
+          ],
+          [
+            "小祠埕",
+            "祠地",
+            "封闭"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "gongshi.qingzao.lh",
+      "id": "plan",
+      "title": "送签总平面摘录",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "图号 P-04。沿东门到北井一带标着“东侧余地”。改图建议拟与东院同框。旧底图上，门框与街线之间另有双虚线，转绘时双虚线只留下一道。"
+      ]
+    },
+    {
+      "site": "linli.qingzao.lh",
+      "id": "door-post",
+      "title": "夜半门响留言",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "魏如英：「门不靠住就会响三下。到了半夜还有个响声，听着像隔了两户。」",
+        "董福顺回复：「你说的是倒菜那天。那晚我陪守到十点，没看见人走。」",
+        "第三楼贴了门房出入簿的扫描件。看发帖时间不能确定门是哪天响的。"
+      ],
+      "links": [
+        {
+          "url": "https://zuo.qingzao.lh/watch",
+          "label": "门房出入簿"
+        }
+      ]
+    },
+    {
+      "site": "zuo.qingzao.lh",
+      "id": "watch",
+      "title": "门房出入簿",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "门卫当晚以西电箱报时。簿上三次时间各有不同对象。留言里的后半夜单声，有一声保养铃正好与之相合。"
+      ],
+      "table": {
+        "columns": [
+          "时间",
+          "当班记录",
+          "器物"
+        ],
+        "rows": [
+          [
+            "19:40",
+            "门送回后一阵阵回碰",
+            "东门门扇"
+          ],
+          [
+            "22:15",
+            "例行保养通报一声",
+            "井泵铃"
+          ],
+          [
+            "23:50",
+            "西窗挂钩松落",
+            "仓窗"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "zhi.qingzao.lh",
+      "id": "contracts",
+      "title": "北井口四家通行清单",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "北井边三处弄口各有一张收条。原册 C-11 只画四个挑水户，文字另写「街坊走井皆可」。第四户落印的位置在纸背，没有过户条文。"
+      ],
+      "table": {
+        "columns": [
+          "件号",
+          "范围"
+        ],
+        "rows": [
+          [
+            "C-08",
+            "棉线弄照明费"
+          ],
+          [
+            "C-11",
+            "挑水巷共用"
+          ],
+          [
+            "C-13",
+            "小祠埕防漏"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "linli.qingzao.lh",
+      "id": "basket",
+      "title": "走井口的访谈摘要",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "魏如英：「我借它走了四十年。你问钥匙？井给封了我还有钥匙做什么？我只要到我弟屋，把筐递进去。」",
+        "她在访谈记录上按了手印，又推走筐去试巷口。"
+      ]
+    },
+    {
+      "site": "gongshi.qingzao.lh",
+      "id": "change-log",
+      "title": "转绘更动登记",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "界线第一次从双虚线画成单实线是在“礼序测绘”批次 L-03。之后两个批次只勘误名号和颜色，公示沿用了 L-03 的边界结果。"
+      ],
+      "table": {
+        "columns": [
+          "批次",
+          "改动",
+          "经手"
+        ],
+        "rows": [
+          [
+            "L-02",
+            "扫描归档",
+            "吕沅"
+          ],
+          [
+            "L-03",
+            "两条巷线并为房界",
+            "礼序测绘"
+          ],
+          [
+            "L-04",
+            "修字和图例",
+            "陆雨声"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "zuo.qingzao.lh",
+      "id": "transfer-copy",
+      "title": "随尺退库的底图",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "许成矩退尺时分开了两样东西：木尺上有被磨出来的岁月，转绘图上有笔画。两者编在同一包，陆雨声把它们拆成实物和图纸两栏登记。"
+      ]
+    },
+    {
+      "site": "linli.qingzao.lh",
+      "id": "route-try",
+      "title": "街坊两次试走记录",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "魏如英挑了同一只筐，第一次按公示图走东院，遇门锁；第二次沿原双虚线到北井口，路还在。巷中没有院门。"
+      ],
+      "table": {
+        "columns": [
+          "起点",
+          "图示路线",
+          "实地终点"
+        ],
+        "rows": [
+          [
+            "东门",
+            "向东入院",
+            "锁门"
+          ],
+          [
+            "东门",
+            "沿墙向北",
+            "北井口"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "zhi.qingzao.lh",
+      "id": "gate-inventory",
+      "title": "东门雨后清点页",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "门轴滴水时，门扇受风在门挡前回碰。修复试验只记所听频率与风向，末格记「门挡松动」。关于那日夜里的另一声，不归同一试验。"
+      ]
+    },
+    {
+      "site": "gongshi.qingzao.lh",
+      "id": "correction-draft",
+      "title": "两套更正草案",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "D-1 新添家主姓名，D-2 恢复通行并重新量取净口，D-3 仅更正标题。录入员把 D-1 撕去签字栏后，草案中仍有一块空白，像井旁给人留的位置。"
+      ],
+      "table": {
+        "columns": [
+          "案号",
+          "调整范围"
+        ],
+        "rows": [
+          [
+            "D-1",
+            "补署家主"
+          ],
+          [
+            "D-2",
+            "恢复通行、重填净口"
+          ],
+          [
+            "D-3",
+            "改公示标题"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "shoujian.qingzao.lh",
+      "id": "handoff",
+      "title": "异地来件预编号",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "陆雨声在 QZ 卷背面发现一个铅笔写的外件号 TD-12，后注「修门东榫」。清枣纸本无东榫来件，预归棠渡待复函。"
+      ]
+    },
+    {
+      "site": "gongshi.qingzao.lh",
+      "id": "corner-calque",
+      "title": "同号底图纸边复验",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "魏如英拿来诸户传看的一张纸。纸上是两条灰线，包过咸菜的右下角还写着铺号。工作人员收下后另记「街坊留存」，没有把它当签约件。",
+        "公示室于当年收进两张同号 P-04 底图，分别以 A、B 登记。送公示的摹本保留被穿孔打缺的一角。只有一份对应缺口位置。",
+        "陆雨声找不到原来负责贴图的同事，只能在画图日志中核查第一个有并线记录的批次。纸角能确认摆在面前的是哪一张图，日志能确认谁动了笔。"
+      ],
+      "table": {
+        "columns": [
+          "查阅代号",
+          "缺口",
+          "来源附注"
+        ],
+        "rows": [
+          [
+            "P-04A",
+            "右上缺角",
+            "沿两条线走井"
+          ],
+          [
+            "P-04B",
+            "右下缺角",
+            "并线以后送签"
+          ],
+          [
+            "送签摹本",
+            "右下缺角",
+            "抄件"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "shoujian.qingzao.lh",
+      "id": "closing-note",
+      "title": "结案附记 · 清枣巷",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "次日收件前，许成矩把门尺退回抽屉。陆雨声问他为什么不把黑凹刻旁的红线刮掉。",
+        "「刮了就没人知道他们从哪里量错了。」",
+        "东门的门挡当天装牢。第二天有人还来说夜里听见一声，这次他能说清，是从井口方向传来的。"
+      ],
+      "requiresGate": "filed:receipt",
+      "listed": false,
+      "index": false,
+      "links": [
+        {
+          "url": "/mystery/zhenzhai/act-2/",
+          "label": "进入第二幕《燕口藏简》"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "intake-check",
+      "title": "辨认呈交材料",
+      "intro": [
+        "找出这一把尺的收存号码，同时核对异议送尺人。"
+      ],
+      "fields": [
+        {
+          "label": "收存号",
+          "accept": [
+            "QZ-07"
+          ]
+        },
+        {
+          "label": "送尺人",
+          "accept": [
+            "许成矩"
+          ]
+        }
+      ],
+      "hints": [
+        "来件号与库号分属不同账。"
+      ],
+      "receipt": [
+        "来件 Y-17 与实物 QZ-07 已并卷。"
+      ],
+      "leads": [
+        {
+          "url": "https://zuo.qingzao.lh/intake",
+          "label": "门尺收存簿"
+        },
+        {
+          "url": "https://shoujian.qingzao.lh/mail-log",
+          "label": "异议来件逐日流水"
+        }
+      ]
+    },
+    {
+      "id": "zero-check",
+      "title": "确定旧尺起点",
+      "intro": [
+        "请辨认木匠实际参照的记号及拓纸起点坐标。"
+      ],
+      "fields": [
+        {
+          "label": "起点记号",
+          "accept": [
+            "黑凹刻",
+            "凹刻"
+          ]
+        },
+        {
+          "label": "坐标",
+          "accept": [
+            "3"
+          ]
+        }
+      ],
+      "hints": [
+        "一件记录材料，一件解释旧用法。"
+      ],
+      "receipt": [
+        "取黑凹刻为量取起点。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:intake-check",
+          "label": "辨认呈交材料"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://zuo.qingzao.lh/rubbing",
+          "label": "尺身拓纸"
+        },
+        {
+          "url": "https://zhi.qingzao.lh/handbook",
+          "label": "店规簿《量净口》"
+        }
+      ]
+    },
+    {
+      "id": "gap-check",
+      "title": "找回旧净口",
+      "intro": [
+        "切换纸本，用外沿坐标与旧起点之差填写净口。"
+      ],
+      "fields": [
+        {
+          "label": "旧净口（格）",
+          "accept": [
+            "123"
+          ]
+        }
+      ],
+      "hints": [
+        "外沿坐标是 126。不要照录现行表的 118。"
+      ],
+      "receipt": [
+        "净口更正为 123 格。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:zero-check",
+          "label": "确定旧尺起点"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://gongshi.qingzao.lh/worksheet",
+          "label": "复测坐标转录表"
+        },
+        {
+          "url": "https://zuo.qingzao.lh/rubbing",
+          "label": "尺身拓纸"
+        }
+      ]
+    },
+    {
+      "id": "paint-check",
+      "title": "辨认红线",
+      "intro": [
+        "在营造所筛出只进站内索引的附件，查红漆代表的卸货位置。"
+      ],
+      "fields": [
+        {
+          "label": "卸货位置",
+          "accept": [
+            "东库台",
+            "东台"
+          ]
+        }
+      ],
+      "hints": [
+        "清点贴有具体检索词。"
+      ],
+      "receipt": [
+        "红漆标记东库台。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:gap-check",
+          "label": "找回旧净口"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://zuo.qingzao.lh/tray",
+          "label": "东库清点贴"
+        }
+      ]
+    },
+    {
+      "id": "alley-check",
+      "title": "对出巷的旧名",
+      "intro": [
+        "比对公示图的“东侧余地”和街巷沿革，填原名与井口方位。"
+      ],
+      "fields": [
+        {
+          "label": "旧巷名",
+          "accept": [
+            "挑水巷"
+          ]
+        },
+        {
+          "label": "出口",
+          "accept": [
+            "北井口"
+          ]
+        }
+      ],
+      "hints": [
+        "井脚路是后来的名字。"
+      ],
+      "receipt": [
+        "公示图重新标出挑水巷。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:paint-check",
+          "label": "辨认红线"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://zhi.qingzao.lh/street-names",
+          "label": "街巷名沿革摘页"
+        },
+        {
+          "url": "https://gongshi.qingzao.lh/plan",
+          "label": "送签总平面摘录"
+        }
+      ]
+    },
+    {
+      "id": "sound-check",
+      "title": "分开两种声音",
+      "intro": [
+        "确定 19:40 回碰的器物及 22:15 的单声。"
+      ],
+      "fields": [
+        {
+          "label": "回碰器物",
+          "accept": [
+            "东门门扇",
+            "东门"
+          ]
+        },
+        {
+          "label": "22:15 器物",
+          "accept": [
+            "井泵铃"
+          ]
+        }
+      ],
+      "hints": [
+        "对话和门房簿所用的时段不同。"
+      ],
+      "receipt": [
+        "晚间两类声音分别登记。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:alley-check",
+          "label": "对出巷的旧名"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://linli.qingzao.lh/door-post",
+          "label": "夜半门响留言"
+        },
+        {
+          "url": "https://zuo.qingzao.lh/watch",
+          "label": "门房出入簿"
+        },
+        {
+          "url": "https://zhi.qingzao.lh/gate-inventory",
+          "label": "东门雨后清点页"
+        }
+      ]
+    },
+    {
+      "id": "use-check",
+      "title": "找出共用约定",
+      "intro": [
+        "找一份能支持居民照旧通行的共用纸本。"
+      ],
+      "fields": [
+        {
+          "label": "纸本编号",
+          "accept": [
+            "C-11"
+          ]
+        },
+        {
+          "label": "使用范围",
+          "accept": [
+            "挑水巷共用",
+            "共用",
+            "街坊走井皆可"
+          ]
+        }
+      ],
+      "hints": [
+        "把照明和防漏两份收条剔除。"
+      ],
+      "receipt": [
+        "登记共用巷道，不新增产权人。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:sound-check",
+          "label": "分开两种声音"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://zhi.qingzao.lh/contracts",
+          "label": "北井口四家通行清单"
+        },
+        {
+          "url": "https://linli.qingzao.lh/basket",
+          "label": "走井口的访谈摘要"
+        }
+      ]
+    },
+    {
+      "id": "copy-check",
+      "title": "定位首次并线",
+      "intro": [
+        "比对同号底图的缺口，辨认所用副本。再报首次并线的批次与经手单位。"
+      ],
+      "fields": [
+        {
+          "label": "批次",
+          "accept": [
+            "L-03"
+          ]
+        },
+        {
+          "label": "经手单位",
+          "accept": [
+            "礼序测绘"
+          ]
+        },
+        {
+          "label": "与送签摹本相合的底图",
+          "accept": [
+            "P-04B"
+          ]
+        }
+      ],
+      "hints": [
+        "颜色与图例是更晚版本的改动。"
+      ],
+      "receipt": [
+        "L-03 的改动已留取证副页。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:use-check",
+          "label": "找出共用约定"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://gongshi.qingzao.lh/change-log",
+          "label": "转绘更动登记"
+        },
+        {
+          "url": "https://zuo.qingzao.lh/transfer-copy",
+          "label": "随尺退库的底图"
+        },
+        {
+          "url": "https://gongshi.qingzao.lh/corner-calque",
+          "label": "同号底图纸边复验"
+        }
+      ]
+    },
+    {
+      "id": "route-check",
+      "title": "验证原路仍在",
+      "intro": [
+        "以清枣东门为起点，不穿院门到达哪一处？走哪一个方向？"
+      ],
+      "fields": [
+        {
+          "label": "行进方向",
+          "accept": [
+            "北",
+            "向北",
+            "沿墙向北"
+          ]
+        },
+        {
+          "label": "终点",
+          "accept": [
+            "北井口"
+          ]
+        }
+      ],
+      "hints": [
+        "两次试走的第一条按的是送签图。"
+      ],
+      "receipt": [
+        "原巷口未被实地围封。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:copy-check",
+          "label": "定位首次并线"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://linli.qingzao.lh/route-try",
+          "label": "街坊两次试走记录"
+        },
+        {
+          "url": "https://gongshi.qingzao.lh/plan",
+          "label": "送签总平面摘录"
+        }
+      ]
+    },
+    {
+      "id": "draft-check",
+      "title": "选定退签草案",
+      "intro": [
+        "哪份草案同时解决尺寸和通行记录？备注异地外件号。"
+      ],
+      "fields": [
+        {
+          "label": "草案编号",
+          "accept": [
+            "D-2"
+          ]
+        },
+        {
+          "label": "外件号",
+          "accept": [
+            "TD-12"
+          ]
+        }
+      ],
+      "hints": [
+        "异地号出自卷背，不能当成本地证据。"
+      ],
+      "receipt": [
+        "D-2 送更正，外件另行移交。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:route-check",
+          "label": "验证原路仍在"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://gongshi.qingzao.lh/correction-draft",
+          "label": "两套更正草案"
+        },
+        {
+          "url": "https://shoujian.qingzao.lh/handoff",
+          "label": "异地来件预编号"
+        }
+      ]
+    }
+  ],
+  "conclusion": {
+    "title": "门尺错刻 · 汇总回执",
+    "intro": [
+      "把复测结果与纸本约定合在一处，退回遗漏通行线的公示图。"
+    ],
+    "fields": [
+      {
+        "label": "旧净口（格）",
+        "accept": [
+          "123"
+        ]
+      },
+      {
+        "label": "共用纸本",
+        "accept": [
+          "C-11"
+        ]
+      },
+      {
+        "label": "更正草案",
+        "accept": [
+          "D-2"
+        ]
+      }
+    ],
+    "hints": [
+      "三项分别是尺寸、旧用依据和拟更正办法。"
+    ],
+    "receipt": [
+      "清枣巷更正公示通过。净口重填为 123 格，恢复挑水巷共用通行线，L-03 留存为差异件。魏如英在复核当日，从北井口把筐交到她弟弟手里。",
+      "卷背只剩 TD-12 和「修门东榫」两行。陆雨声把来件送往棠渡，请对方查一查东门。",
+      "本卷匠签：MC。"
+    ],
+    "id": "receipt",
+    "leads": [
+      {
+        "url": "https://gongshi.qingzao.lh/worksheet",
+        "label": "复测坐标转录表"
+      },
+      {
+        "url": "https://zhi.qingzao.lh/contracts",
+        "label": "北井口四家通行清单"
+      },
+      {
+        "url": "https://gongshi.qingzao.lh/correction-draft",
+        "label": "两套更正草案"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://shoujian.qingzao.lh/closing-note",
+        "label": "结案附记 · 清枣巷",
+        "requiresGate": "filed:receipt"
+      }
+    ]
+  }
+}

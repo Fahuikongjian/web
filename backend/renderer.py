@@ -824,6 +824,20 @@ def render_site(
         ("mystery/shiyin/act-4", "mystery.html", "第四幕 · 漏更鼓", "更鼓巷城建公示、夜间噪测台账与民俗方志存档。", "/static/mystery/data/shiyin-act-4.json", "/mystery/shiyin/"),
         ("mystery/shiyin/act-5", "mystery.html", "第五幕 · 封盘室", "省音像资料馆调度通告、母带并网监测与典籍库档案。", "/static/mystery/data/shiyin-act-5.json", "/mystery/shiyin/"),
         ("mystery/shiyin/reading-room", "mystery.html", "十音旧网 · 音签合验", "青溪戏路五幕工尺音签核验窗口。", "/static/mystery/data/shiyin-reading-room.json", "/mystery/shiyin/"),
+        ("mystery/baiyao", "mystery_baiyao.html", "百药图 · 医方档案", "《百药图》民间采药与旧医方志异五幕网页档案。", "", "/mystery/baiyao/"),
+        ("mystery/baiyao/act-1", "mystery.html", "第一幕 · 采药旧簿", "民间采药志、地方本草图录与山野药铺旧档。", "/static/mystery/data/baiyao-act-1.json", "/mystery/baiyao/"),
+        ("mystery/baiyao/act-2", "mystery.html", "第二幕 · 药铺方签", "老药堂方签抄本、炮制台账与医案摘录档案。", "/static/mystery/data/baiyao-act-2.json", "/mystery/baiyao/"),
+        ("mystery/baiyao/act-3", "mystery.html", "第三幕 · 医馆病历", "地方旧医馆诊录、行医公示与药材出入库存档。", "/static/mystery/data/baiyao-act-3.json", "/mystery/baiyao/"),
+        ("mystery/baiyao/act-4", "mystery.html", "第四幕 · 风物抄本", "地方风物志异、山村药会口述与民间验方辑录。", "/static/mystery/data/baiyao-act-4.json", "/mystery/baiyao/"),
+        ("mystery/baiyao/act-5", "mystery.html", "第五幕 · 封方密匣", "医方比对总录、药柜封存清册与古方复核存档。", "/static/mystery/data/baiyao-act-5.json", "/mystery/baiyao/"),
+        ("mystery/baiyao/reading-room", "mystery.html", "百药旧网 · 药签合验", "《百药图》五幕医方药签核验窗口。", "/static/mystery/data/baiyao-reading-room.json", "/mystery/baiyao/"),
+        ("mystery/zhenzhai", "mystery_zhenzhai.html", "镇宅经 · 营造档案", "《镇宅经》五处老宅修缮档案、五幕原件与匠签合验。", "", "/mystery/zhenzhai/"),
+        ("mystery/zhenzhai/act-1", "mystery.html", "第一幕 · 门尺错刻", "清枣巷修缮公示、尺身拓纸与共用巷道。", "/static/mystery/data/zhenzhai-act-1.json", "/mystery/zhenzhai/"),
+        ("mystery/zhenzhai/act-2", "mystery.html", "第二幕 · 燕口藏简", "棠渡东门折简、木作移交与代管旧约。", "/static/mystery/data/zhenzhai-act-2.json", "/mystery/zhenzhai/"),
+        ("mystery/zhenzhai/act-3", "mystery.html", "第三幕 · 换梁借户", "檀溪换梁料牌、借住票与纸本同意书。", "/static/mystery/data/zhenzhai-act-3.json", "/mystery/zhenzhai/"),
+        ("mystery/zhenzhai/act-4", "mystery.html", "第四幕 · 影壁移界", "鸣溪影壁借路图、通行旧契及现场复走记录。", "/static/mystery/data/zhenzhai-act-4.json", "/mystery/zhenzhai/"),
+        ("mystery/zhenzhai/act-5", "mystery.html", "第五幕 · 合匠旧契", "泉口合匠契、会签底稿与纸本存根。", "/static/mystery/data/zhenzhai-act-5.json", "/mystery/zhenzhai/"),
+        ("mystery/zhenzhai/reading-room", "mystery.html", "镇宅经 · 匠签合验", "《镇宅经》五卷匠签核验。", "/static/mystery/data/zhenzhai-reading-room.json", "/mystery/zhenzhai/"),
     )
     for route, template, title, description, archive_config, series_catalogue_url in mystery_pages:
         mystery_html = engine.render(template, {

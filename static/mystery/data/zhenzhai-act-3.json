@@ -1,0 +1,1163 @@
+{
+  "snapshotButtonLabels": {
+    "enter": "调阅纸本影印",
+    "exit": "返回公开转录"
+  },
+  "seriesKey": "zhenzhai",
+  "archiveBrand": "镇宅经营造档案",
+  "caseId": "CASE-ZJ-03",
+  "storageKey": "zhenzhai_save_v1_ch03",
+  "homeUrl": "https://index.tanxi.lh/",
+  "search": {
+    "domain": "search.zhenzhai.lh",
+    "siteName": "临河营造旧站检索",
+    "tagline": "檀溪 · 修缮公示与纸本档案",
+    "hotQueries": [
+      "TX-33",
+      "叶春生",
+      "换梁",
+      "借住票"
+    ],
+    "syntaxTips": [
+      "按原件题名、档号或旧地名检索。部分附件只在所属站点的检索范围内开放，可用 site:域名 关键词。"
+    ],
+    "quickDomains": [
+      "zhi.tanxi.lh",
+      "zuo.tanxi.lh",
+      "linli.tanxi.lh",
+      "gongshi.tanxi.lh"
+    ],
+    "entries": []
+  },
+  "sites": [
+    {
+      "domain": "index.tanxi.lh",
+      "title": "檀溪旧站备份目录",
+      "heading": "第三幕 换梁借户",
+      "style": "directory",
+      "strap": "街巷修缮档案 · ZJ-03",
+      "intro": [
+        "旧梁归了库，新梁上墙。两块号牌都写着同一户人的姓。",
+        "檀溪复核的第一件事是把木料号、住户号和临时安置票拆回三本账。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.tanxi.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.tanxi.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "檀溪旧站备份目录 · ZJ-03",
+      "links": [
+        {
+          "url": "https://gongshi.tanxi.lh/exchange",
+          "label": "TX-33 换梁申报"
+        },
+        {
+          "url": "https://zhi.tanxi.lh/",
+          "label": "檀溪地方志资料室"
+        },
+        {
+          "url": "https://zuo.tanxi.lh/",
+          "label": "檀溪营造所移交站"
+        },
+        {
+          "url": "https://linli.tanxi.lh/",
+          "label": "檀溪街坊留言存档"
+        },
+        {
+          "url": "https://gongshi.tanxi.lh/",
+          "label": "檀溪修缮信息办公室"
+        },
+        {
+          "url": "https://shoujian.tanxi.lh/",
+          "label": "檀溪纸本复核处"
+        }
+      ]
+    },
+    {
+      "domain": "zhi.tanxi.lh",
+      "title": "檀溪地方志资料室",
+      "heading": "檀溪纸本目录",
+      "style": "library",
+      "strap": "街巷旧志 · 手绘底图 · 纸本移交",
+      "intro": [
+        "檀溪纸本备份。旧称、方位采用各件原记，无统一沿用的年代请看件内说明。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.tanxi.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.tanxi.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "檀溪地方志资料室 · ZJ-03"
+    },
+    {
+      "domain": "zuo.tanxi.lh",
+      "title": "檀溪营造所移交站",
+      "heading": "檀溪营造所移交目录",
+      "style": "registry",
+      "strap": "工地交接 · 照片 · 料签",
+      "intro": [
+        "请按件号查阅。搬运号、构件号与档案号分栏登记。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.tanxi.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.tanxi.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "檀溪营造所移交站 · ZJ-03"
+    },
+    {
+      "domain": "linli.tanxi.lh",
+      "title": "檀溪街坊留言存档",
+      "heading": "檀溪街坊留言存档",
+      "style": "community",
+      "strap": "居民传话 · 访谈摘记",
+      "intro": [
+        "本页保留原发言顺序，楼内转帖的发布日期可晚于所引材料。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.tanxi.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.tanxi.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "檀溪街坊留言存档 · ZJ-03"
+    },
+    {
+      "domain": "gongshi.tanxi.lh",
+      "title": "檀溪修缮信息办公室",
+      "heading": "檀溪修缮公示与更正",
+      "style": "public",
+      "strap": "目录公示 · 图表更正 · 会勘通知",
+      "intro": [
+        "网页转录供查阅。印有「纸本影印」的附件可切换至入库时的副页。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.tanxi.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.tanxi.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "檀溪修缮信息办公室 · ZJ-03"
+    },
+    {
+      "domain": "shoujian.tanxi.lh",
+      "title": "檀溪纸本复核处",
+      "heading": "檀溪复核收件处",
+      "style": "office",
+      "strap": "分件核验 · 公开转录更正",
+      "intro": [
+        "按队列逐项比对后提交汇总回执。编号、方向与人物应按原件所记填写。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.tanxi.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.tanxi.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "檀溪纸本复核处 · ZJ-03",
+      "kind": "review"
+    }
+  ],
+  "records": [
+    {
+      "site": "gongshi.tanxi.lh",
+      "id": "exchange",
+      "title": "TX-33 换梁申报",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "檀溪雨后有一声长响。一根旧梁被送进库房，隔天村里人发现，补贴公示也把住主叶春生的名字挪进了“已退回”一栏。新来的木料牌上，还是写着叶。",
+        "叶春生是留在屋里看漏的人。他同意换梁那天，把钓竿和旧帽都留在廊下。"
+      ],
+      "keywords": [
+        "TX-33",
+        "叶春生",
+        "换梁",
+        "借住票"
+      ],
+      "links": [
+        {
+          "url": "https://zuo.tanxi.lh/loadbook",
+          "label": "旧梁卸车账"
+        },
+        {
+          "url": "https://gongshi.tanxi.lh/form",
+          "label": "修缮同意书"
+        }
+      ],
+      "media": {
+        "src": "/static/mystery/assets/art/zhenzhai-act-3.webp",
+        "alt": "旧木梁、样品标签与未填姓名的工作单",
+        "caption": "附图 · 旧木梁、样品标签与未填姓名的工作单。档案数值与文字以转录为准。"
+      }
+    },
+    {
+      "site": "zuo.tanxi.lh",
+      "id": "loadbook",
+      "title": "旧梁卸车账",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "车先停到南窑库，再卸两根练手材。只有 TX-33 的卸车联合单跨了两个地方：旧料记卸车，新料记发工棚。"
+      ],
+      "table": {
+        "columns": [
+          "料牌",
+          "方向",
+          "备注"
+        ],
+        "rows": [
+          [
+            "O-33",
+            "入库",
+            "旧梁送南窑库"
+          ],
+          [
+            "N-33",
+            "出库",
+            "新料送檀溪工棚"
+          ],
+          [
+            "N-34",
+            "出库",
+            "练手料"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "zhi.tanxi.lh",
+      "id": "grain-card",
+      "title": "旧木档头拓样卡",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "老梁端头有成对的旧方钉孔，宽纹群之间夹一条细黑缝。新梁是窄纹，双孔仅见铅笔试写。样图均保持朝向原屋南面。"
+      ]
+    },
+    {
+      "site": "zuo.tanxi.lh",
+      "id": "stock-pics",
+      "title": "工前工后料签对照",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "夜里更换完毕后，工头把旧料牌的户姓照抄到新料牌。圆章旁的字才用来区分两批。"
+      ],
+      "table": {
+        "columns": [
+          "牌号",
+          "端面",
+          "批印"
+        ],
+        "rows": [
+          [
+            "O-33",
+            "双方孔、宽纹黑缝",
+            "旧送库"
+          ],
+          [
+            "N-33",
+            "窄纹、铅笔试孔",
+            "新发工"
+          ],
+          [
+            "N-34",
+            "圆孔、黄蜡",
+            "练手"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "gongshi.tanxi.lh",
+      "id": "form",
+      "title": "修缮同意书网页摘要",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "页眉：叶春生。公开摘要称“同意调换”，范围写为“换出并退户”。数字照片截到左侧件号栏为止。"
+      ],
+      "keywords": [
+        "换出并退户",
+        "叶春生"
+      ],
+      "snapshot": {
+        "bannerText": "入库时纸本影印 · 以下保留原栏位",
+        "paragraphs": [
+          "纸本骑缝连续：勾选“临时借住”，勾选“仅同意换梁”，未勾“迁出原址”。印在住户格里的复写墨一直压到旧样品移交栏，与数字版的裁边相吻合。"
+        ],
+        "table": {
+          "columns": [
+            "栏",
+            "状态"
+          ],
+          "rows": [
+            [
+              "仅同意换梁",
+              "勾"
+            ],
+            [
+              "临时借住",
+              "勾"
+            ],
+            [
+              "迁出原址",
+              "空"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "site": "zhi.tanxi.lh",
+      "id": "tenant-roll",
+      "title": "住户号码沿革",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "叶家两处檐下都挂过姓牌。谷仓叫叶栈，常住房叫叶屋。常住房的户籍互助号 T-19，门柱号为 33。两组号自二期检修起分别使用。"
+      ],
+      "table": {
+        "columns": [
+          "地点",
+          "互助号",
+          "构件前缀"
+        ],
+        "rows": [
+          [
+            "叶屋",
+            "T-19",
+            "33"
+          ],
+          [
+            "叶栈",
+            "T-21",
+            "37"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "linli.tanxi.lh",
+      "id": "wall-sound",
+      "title": "南屋夜响记录",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "叶春生说响声“长一下，随后短一下”。巡夜同伴只听到其后短一下。帖子后来把两人补注的时间合在了一行。",
+        "维修领班回信说南侧当夜有一次棚布脱扣。"
+      ],
+      "links": [
+        {
+          "url": "https://zuo.tanxi.lh/rain-sheet",
+          "label": "雨夜值班表"
+        }
+      ]
+    },
+    {
+      "site": "zuo.tanxi.lh",
+      "id": "rain-sheet",
+      "title": "雨夜值班表",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "两处同用对讲报时。22:08 分东面调梁作业收工后，有一列空白。23:11 分南廊有棚布脱扣的照片存档，23:12 分西窗挂栓回位一声。"
+      ],
+      "table": {
+        "columns": [
+          "时间",
+          "地点",
+          "记录"
+        ],
+        "rows": [
+          [
+            "22:08",
+            "工棚",
+            "收工"
+          ],
+          [
+            "23:11",
+            "南廊",
+            "棚布脱扣"
+          ],
+          [
+            "23:12",
+            "西窗",
+            "挂栓回位"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "shoujian.tanxi.lh",
+      "id": "ticket-guide",
+      "title": "安置票的查阅口径",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "居民安置副联只收入复核站索引。复核员在存档标题用“借住票”三字。互助号不要输到票号栏。"
+      ],
+      "source": "副联检索可用 site:shoujian.tanxi.lh 借住票。"
+    },
+    {
+      "site": "shoujian.tanxi.lh",
+      "id": "stay-ticket",
+      "title": "檀溪借住票 · 第二联",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "临时过夜票 ST-19 开给叶春生。寄住地为溪西茶房空阁，钥匙须在四月十九日归还。第一联留房东，无代签迁出事项。"
+      ],
+      "keywords": [
+        "借住票",
+        "ST-19",
+        "溪西茶房"
+      ],
+      "index": "site",
+      "listed": false
+    },
+    {
+      "site": "gongshi.tanxi.lh",
+      "id": "audit",
+      "title": "“退回”状态写入时间表",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "料单 C-12 送出以后，转录第 H-6 批扫描了蓝票，默认把“旧料已返”复制到住户“退回”格。H-7 批仅补缺扫描，未改该格。"
+      ],
+      "table": {
+        "columns": [
+          "批次",
+          "录入",
+          "移交方"
+        ],
+        "rows": [
+          [
+            "H-5",
+            "工前样片",
+            "营造所"
+          ],
+          [
+            "H-6",
+            "蓝票与安置栏",
+            "礼序测绘"
+          ],
+          [
+            "H-7",
+            "补图",
+            "檀溪档案室"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "zhi.tanxi.lh",
+      "id": "paper-index",
+      "title": "三本账原用语",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "工房写旧料“返”，茶房写钥匙“还”，住户办理迁出另写“销住”。三句都曾被数据字典归入同一个“退回”值。"
+      ]
+    },
+    {
+      "site": "zuo.tanxi.lh",
+      "id": "bindery",
+      "title": "清点员馆内便条",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "顾青芷把《百药图》的药签和标本分格保管。陆雨声听完，给檀溪三本账也改了箱签。箱内一项对一格，户头和料牌间放硬纸隔开。"
+      ]
+    },
+    {
+      "site": "linli.tanxi.lh",
+      "id": "hat",
+      "title": "叶春生归家访谈",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "叶春生：「借住茶房的时候，响只有雨停才听得见。我两只鞋都朝那扇门摆着，谁说我要走？」",
+        "采访者补注：他确在四月十九日交还茶房钥匙。帽子仍挂在旧屋南廊。"
+      ]
+    },
+    {
+      "site": "gongshi.tanxi.lh",
+      "id": "receipt-roll",
+      "title": "钥匙归还与常住复查",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "安置员查 ST-19 后确认钥匙已还，现场慈助会在 T-19 写回常住。常住复查分“已返屋”“暂住”“未见”三类，叶一栏有本人指印。"
+      ],
+      "table": {
+        "columns": [
+          "票号",
+          "还钥匙日",
+          "复查"
+        ],
+        "rows": [
+          [
+            "ST-19",
+            "04-19",
+            "已返屋"
+          ],
+          [
+            "ST-20",
+            "04-20",
+            "暂住"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "gongshi.tanxi.lh",
+      "id": "remedies",
+      "title": "户料分档修订",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "动议有三种：不使用料牌更换住户、暂扣其屋号、直接给新梁立另一个户名。只有 6B 同时保存旧料去向和常住复查。"
+      ],
+      "table": {
+        "columns": [
+          "修订号",
+          "动作"
+        ],
+        "rows": [
+          [
+            "6A",
+            "暂扣屋号"
+          ],
+          [
+            "6B",
+            "料户分档"
+          ],
+          [
+            "6C",
+            "随梁立户"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "zuo.tanxi.lh",
+      "id": "vault-shelf",
+      "title": "南窑库格位清单",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "旧梁由南窑库保管，落在第三排 4 格。与新件验收分开。陆雨声在封签底下注明待当地复核提供同意书原页。"
+      ]
+    },
+    {
+      "site": "shoujian.tanxi.lh",
+      "id": "tracing",
+      "title": "旧册脱页移交",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "许成矩携来一角复写副页。正面是“准换料”，背面拓到二字“借路”。纸背角号 MX-04，登记员打算移给鸣溪看。"
+      ]
+    },
+    {
+      "site": "zhi.tanxi.lh",
+      "id": "listed-house",
+      "title": "屋名与门前相邻示意",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "一座老屋长期以屋主名作檐号，街线则随门前共用范围标。屋名不会消去往井、往渡口各自的窄路。缺测时先查当年使用单。"
+      ]
+    },
+    {
+      "site": "shoujian.tanxi.lh",
+      "id": "case-memo",
+      "title": "叶屋结案前电话纪要",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "叶春生问能不能把梁归库又让家留在原地。陆雨声说两桩可以各记一桩。在电话那头，他轻轻把落下来的那顶帽子捏回钩上。"
+      ]
+    },
+    {
+      "site": "zuo.tanxi.lh",
+      "id": "key-register",
+      "title": "茶房交匙房牌与现场复核便签",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "茶房看门人说常住复核前存盘里有三把钥匙。09 是备用，01 和 04 还附着借住票的背签。钥匙还到茶房后，与暂住地门牌合照，未转交檀溪原屋。",
+        "交匙簿只登记人来了几次。四月十九日那一行有叶家的旧互助号，工作人员抄录时特意避开梁牌的 33。另一本复查簿记录还钥匙的人后来是否返屋。",
+        "叶春生补注：归还茶房钥匙只说明离开茶房。是邻里来过原屋，才让他们写“已返屋”。"
+      ],
+      "table": {
+        "columns": [
+          "钥匙牌",
+          "借住票背签",
+          "地点"
+        ],
+        "rows": [
+          [
+            "01",
+            "ST-20",
+            "溪西茶房南侧"
+          ],
+          [
+            "04",
+            "ST-19",
+            "溪西茶房空阁"
+          ],
+          [
+            "09",
+            "未领用",
+            "备用"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "shoujian.tanxi.lh",
+      "id": "closing-note",
+      "title": "结案附记 · 檀溪",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "库里的旧梁搬过一次。压在柜底的那张票还在，掉出一片叶春生早年夹进去的竹叶。",
+        "许成矩顺着纹理给它找了个旧压痕，没把它粘死。陆雨声把保存人写回票背的第一格。"
+      ],
+      "requiresGate": "filed:receipt",
+      "listed": false,
+      "index": false,
+      "links": [
+        {
+          "url": "/mystery/zhenzhai/act-4/",
+          "label": "进入第四幕《影壁移界》"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "old-wood",
+      "title": "核对旧料卸车",
+      "intro": [
+        "哪枚料牌落在南窑库？新梁是哪枚？"
+      ],
+      "fields": [
+        {
+          "label": "旧料牌",
+          "accept": [
+            "O-33"
+          ]
+        },
+        {
+          "label": "新料牌",
+          "accept": [
+            "N-33"
+          ]
+        }
+      ],
+      "hints": [
+        "卸与发是相反方向。"
+      ],
+      "receipt": [
+        "两批料牌各随一件。"
+      ],
+      "leads": [
+        {
+          "url": "https://zuo.tanxi.lh/loadbook",
+          "label": "旧梁卸车账"
+        },
+        {
+          "url": "https://gongshi.tanxi.lh/exchange",
+          "label": "TX-33 换梁申报"
+        }
+      ]
+    },
+    {
+      "id": "endgrain",
+      "title": "核查端面样片",
+      "intro": [
+        "老梁的孔形与批印是什么？"
+      ],
+      "fields": [
+        {
+          "label": "孔形",
+          "accept": [
+            "双方孔",
+            "方孔",
+            "成对旧方钉孔"
+          ]
+        },
+        {
+          "label": "批印",
+          "accept": [
+            "旧送库"
+          ]
+        }
+      ],
+      "hints": [
+        "不要把新件铅笔试孔当成实孔。"
+      ],
+      "receipt": [
+        "端面样片与 O-33 相合。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:old-wood",
+          "label": "核对旧料卸车"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://zhi.tanxi.lh/grain-card",
+          "label": "旧木档头拓样卡"
+        },
+        {
+          "url": "https://zuo.tanxi.lh/stock-pics",
+          "label": "工前工后料签对照"
+        }
+      ]
+    },
+    {
+      "id": "consent",
+      "title": "查明授权范围",
+      "intro": [
+        "看同意书纸本，抄录与工程和安置两项相关的勾选语。"
+      ],
+      "fields": [
+        {
+          "label": "工程勾选",
+          "accept": [
+            "仅同意换梁"
+          ]
+        },
+        {
+          "label": "安置勾选",
+          "accept": [
+            "临时借住"
+          ]
+        }
+      ],
+      "hints": [
+        "第三项没有勾。"
+      ],
+      "receipt": [
+        "同意范围为换梁、临时借住。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:endgrain",
+          "label": "核查端面样片"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://gongshi.tanxi.lh/form",
+          "label": "修缮同意书网页摘要"
+        }
+      ]
+    },
+    {
+      "id": "tenancy",
+      "title": "确认叶屋住户",
+      "intro": [
+        "比对现户与叶栈，填常住互助号码及持有人。"
+      ],
+      "fields": [
+        {
+          "label": "互助号",
+          "accept": [
+            "T-19"
+          ]
+        },
+        {
+          "label": "姓名",
+          "accept": [
+            "叶春生"
+          ]
+        }
+      ],
+      "hints": [
+        "33 是构件前缀。"
+      ],
+      "receipt": [
+        "叶屋常住互助号 T-19。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:consent",
+          "label": "查明授权范围"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://zhi.tanxi.lh/tenant-roll",
+          "label": "住户号码沿革"
+        },
+        {
+          "url": "https://gongshi.tanxi.lh/exchange",
+          "label": "TX-33 换梁申报"
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "title": "核对南廊响动",
+      "intro": [
+        "对照夜班表分别填 23:11、23:12 的留档原因。"
+      ],
+      "fields": [
+        {
+          "label": "23:11",
+          "accept": [
+            "棚布脱扣"
+          ]
+        },
+        {
+          "label": "23:12",
+          "accept": [
+            "挂栓回位"
+          ]
+        }
+      ],
+      "hints": [
+        "22:08 记收工并非夜响。"
+      ],
+      "receipt": [
+        "两声区分归档。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:tenancy",
+          "label": "确认叶屋住户"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://linli.tanxi.lh/wall-sound",
+          "label": "南屋夜响记录"
+        },
+        {
+          "url": "https://zuo.tanxi.lh/rain-sheet",
+          "label": "雨夜值班表"
+        }
+      ]
+    },
+    {
+      "id": "ticket",
+      "title": "调阅借住副联",
+      "intro": [
+        "从站内索引找安置票，填票号与借住地点。"
+      ],
+      "fields": [
+        {
+          "label": "安置票号",
+          "accept": [
+            "ST-19"
+          ]
+        },
+        {
+          "label": "寄住地",
+          "accept": [
+            "溪西茶房",
+            "溪西茶房空阁"
+          ]
+        }
+      ],
+      "hints": [
+        "查阅口径有搜索办法。"
+      ],
+      "receipt": [
+        "临时借住地点已核。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:sound",
+          "label": "核对南廊响动"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://shoujian.tanxi.lh/ticket-guide",
+          "label": "安置票的查阅口径"
+        }
+      ]
+    },
+    {
+      "id": "audit",
+      "title": "定位误写批次",
+      "intro": [
+        "首次把“旧料已返”带入住户栏的是哪批、哪单位？"
+      ],
+      "fields": [
+        {
+          "label": "批次",
+          "accept": [
+            "H-6"
+          ]
+        },
+        {
+          "label": "移交方",
+          "accept": [
+            "礼序测绘"
+          ]
+        }
+      ],
+      "hints": [
+        "H-7 只是补图。"
+      ],
+      "receipt": [
+        "保全 H-6 当时的账页。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:ticket",
+          "label": "调阅借住副联"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://gongshi.tanxi.lh/audit",
+          "label": "“退回”状态写入时间表"
+        },
+        {
+          "url": "https://zhi.tanxi.lh/paper-index",
+          "label": "三本账原用语"
+        },
+        {
+          "url": "https://zuo.tanxi.lh/bindery",
+          "label": "清点员馆内便条"
+        }
+      ]
+    },
+    {
+      "id": "presence",
+      "title": "核对返屋记录",
+      "intro": [
+        "先按借住票查交还的是哪块钥匙牌，再用两簿分别核对归还日与返屋结论。"
+      ],
+      "fields": [
+        {
+          "label": "还钥匙日",
+          "accept": [
+            "04-19",
+            "4月19日",
+            "四月十九日"
+          ]
+        },
+        {
+          "label": "复查状态",
+          "accept": [
+            "已返屋"
+          ]
+        },
+        {
+          "label": "本次交还的茶房钥匙牌",
+          "accept": [
+            "04"
+          ]
+        }
+      ],
+      "hints": [
+        "两项留在同一张现住复查表中。"
+      ],
+      "receipt": [
+        "住户亲签见证已返屋。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:audit",
+          "label": "定位误写批次"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://gongshi.tanxi.lh/receipt-roll",
+          "label": "钥匙归还与常住复查"
+        },
+        {
+          "url": "https://linli.tanxi.lh/hat",
+          "label": "叶春生归家访谈"
+        },
+        {
+          "url": "https://zuo.tanxi.lh/key-register",
+          "label": "茶房交匙房牌与现场复核便签"
+        }
+      ]
+    },
+    {
+      "id": "repair",
+      "title": "保留两路记录",
+      "intro": [
+        "哪个修订号同时恢复住户及料牌的独立记录？旧梁留哪里？"
+      ],
+      "fields": [
+        {
+          "label": "修订号",
+          "accept": [
+            "6B"
+          ]
+        },
+        {
+          "label": "旧梁库房",
+          "accept": [
+            "南窑库"
+          ]
+        }
+      ],
+      "hints": [
+        "保留旧料实物流向。"
+      ],
+      "receipt": [
+        "以 6B 执行分档。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:presence",
+          "label": "核对返屋记录"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://gongshi.tanxi.lh/remedies",
+          "label": "户料分档修订"
+        },
+        {
+          "url": "https://zuo.tanxi.lh/vault-shelf",
+          "label": "南窑库格位清单"
+        }
+      ]
+    },
+    {
+      "id": "note",
+      "title": "受理外地脱页",
+      "intro": [
+        "抄录复写副页背面的提示和角号。"
+      ],
+      "fields": [
+        {
+          "label": "背注",
+          "accept": [
+            "借路"
+          ]
+        },
+        {
+          "label": "角号",
+          "accept": [
+            "MX-04"
+          ]
+        }
+      ],
+      "hints": [
+        "背注涉及通路，暂未证明属檀溪。"
+      ],
+      "receipt": [
+        "副页另封，送鸣溪辨认。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:repair",
+          "label": "保留两路记录"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://shoujian.tanxi.lh/tracing",
+          "label": "旧册脱页移交"
+        },
+        {
+          "url": "https://zhi.tanxi.lh/listed-house",
+          "label": "屋名与门前相邻示意"
+        }
+      ]
+    }
+  ],
+  "conclusion": {
+    "title": "换梁借户 · 汇总回执",
+    "intro": [
+      "以同意书、安置票和户料分档方案收束檀溪案。"
+    ],
+    "fields": [
+      {
+        "label": "原住户",
+        "accept": [
+          "叶春生"
+        ]
+      },
+      {
+        "label": "借住票",
+        "accept": [
+          "ST-19"
+        ]
+      },
+      {
+        "label": "修订号",
+        "accept": [
+          "6B"
+        ]
+      }
+    ],
+    "hints": [
+      "常住户和旧料各归一档。"
+    ],
+    "receipt": [
+      "檀溪依 6B 更正。旧梁留南窑库，户簿恢复叶屋 T-19 记载，不随换梁改变。入屋当日，叶春生把门口修缮告示折成扇子，坐回旧廊。",
+      "一联背拓送到鸣溪。纸角 MX-04 还看得清，中间的路径已经洇掉。",
+      "本卷匠签：JL。"
+    ],
+    "id": "receipt",
+    "leads": [
+      {
+        "url": "https://gongshi.tanxi.lh/form",
+        "label": "修缮同意书网页摘要"
+      },
+      {
+        "url": "https://gongshi.tanxi.lh/receipt-roll",
+        "label": "钥匙归还与常住复查"
+      },
+      {
+        "url": "https://gongshi.tanxi.lh/remedies",
+        "label": "户料分档修订"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://shoujian.tanxi.lh/closing-note",
+        "label": "结案附记 · 檀溪",
+        "requiresGate": "filed:receipt"
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "snapshotButtonLabels": {
+    "enter": "调阅纸本影印",
+    "exit": "返回公开转录"
+  },
+  "seriesKey": "zhenzhai",
+  "archiveBrand": "镇宅经营造档案",
+  "caseId": "CASE-ZJ-00",
+  "storageKey": "zhenzhai_save_v1_finale",
+  "homeUrl": "https://heyan.zhenzhai.lh/",
+  "robots": "noindex",
+  "dossierUrl": "/static/mystery/data/zhenzhai-finale-dossier.json",
+  "records": [],
+  "sites": [
+    {
+      "domain": "heyan.zhenzhai.lh",
+      "title": "镇宅经 · 匠签合验",
+      "heading": "五卷匠签合验",
+      "style": "directory",
+      "kind": "entry",
+      "strap": "泉口营造档案室 · 启封入口",
+      "intro": [
+        "五处地方回执各印有一枚匠签。按卷次填入，以验收件。"
+      ],
+      "nav": [],
+      "footer": "镇宅经营造档案"
+    }
+  ],
+  "entry": {
+    "id": "collate-carpenters",
+    "title": "五卷匠签合验",
+    "intro": [
+      "从第一幕至第五幕，输入各卷结案回执末行的匠签。"
+    ],
+    "fields": [
+      {
+        "label": "第一幕 清枣巷 · 门尺错刻",
+        "accept": [
+          "MC"
+        ]
+      },
+      {
+        "label": "第二幕 棠渡 · 燕口藏简",
+        "accept": [
+          "YK"
+        ]
+      },
+      {
+        "label": "第三幕 檀溪 · 换梁借户",
+        "accept": [
+          "JL"
+        ]
+      },
+      {
+        "label": "第四幕 鸣溪 · 影壁移界",
+        "accept": [
+          "YB"
+        ]
+      },
+      {
+        "label": "第五幕 泉口 · 合匠旧契",
+        "accept": [
+          "HQ"
+        ]
+      }
+    ],
+    "hints": [
+      "回执以「本卷匠签」标示两位大写字母。"
+    ],
+    "receipt": [
+      "五卷匠签合验通过。可调阅《空榫册》。"
+    ],
+    "links": [
+      {
+        "url": "https://kong.sun.zhenzhai.lh/",
+        "label": "查阅镇宅总案 · 空榫册"
+      }
+    ]
+  }
+}

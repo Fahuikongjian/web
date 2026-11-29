@@ -316,7 +316,7 @@ def test_suojiang_data_integrity_and_solvability_gate() -> None:
         site_domains = {site["domain"] for site in sites}
         records = act["records"]
         route_pairs = {(record["site"], record["id"]) for record in records}
-        assert len(records) >= 20, f"{label} expected >=20 records, got {len(records)}"
+        assert len(records) >= 32, f"{label} expected >=32 records, got {len(records)}"
         assert len(route_pairs) == len(records), f"{label} has duplicate (site, id)"
         for record in records:
             assert record["site"] in site_domains, f"{label} invalid record site {record['site']}"
@@ -337,8 +337,8 @@ def test_suojiang_data_integrity_and_solvability_gate() -> None:
         assert len(hidden) >= 2, f"{label} expected >=2 unlisted index:'site' records"
 
         checks = act["checks"]
-        assert len(checks) == 6, f"{label} expected 6 checks"
-        assert len({c["id"] for c in checks}) == 6
+        assert len(checks) == 10, f"{label} expected 10 checks"
+        assert len({c["id"] for c in checks}) == 10
         conclusion = act["conclusion"]
         assert conclusion["id"] == "receipt"
         assert len(conclusion["fields"]) >= 4
@@ -374,7 +374,7 @@ def test_suojiang_data_integrity_and_solvability_gate() -> None:
     finale_domains = {site["domain"] for site in finale["sites"]}
     finale_records = finale["records"]
     finale_pairs = {(r["site"], r["id"]) for r in finale_records}
-    assert len(finale_records) >= 14
+    assert len(finale_records) >= 20
     assert len(finale_pairs) == len(finale_records)
     for record in finale_records:
         assert record["site"] in finale_domains
@@ -399,7 +399,7 @@ def test_suojiang_data_integrity_and_solvability_gate() -> None:
         for link in finale["conclusion"]["links"]
     )
 
-    assert len(finale["checks"]) == 4
+    assert len(finale["checks"]) == 6
     assert finale["conclusion"]["id"] == "receipt"
     finale_valid_urls = _valid_urls_for_dossier(finale)
     for loc, url in _iter_urls(finale):
@@ -429,8 +429,8 @@ def test_suojiang_two_level_gallery_wheel_themes_and_overflow(browser: Browser, 
     try:
         desktop.goto(site_url + "/mystery/", wait_until="networkidle")
         expect(desktop.locator('[data-mystery-level="hub"]')).to_have_count(1)
-        expect(desktop.locator(".hub-topbar-status")).to_contain_text("03 已开卷 / 01 筹备")
-        expect(desktop.locator("[data-reel-card]")).to_have_count(6)
+        expect(desktop.locator(".hub-topbar-status")).to_contain_text("05 已开卷")
+        expect(desktop.locator("[data-reel-card]")).to_have_count(7)
         expect(desktop.get_by_role("link", name="大闰录", exact=False)).to_be_visible()
         expect(desktop.get_by_role("link", name="锁江志", exact=False)).to_be_visible()
         expect(desktop.get_by_role("link", name="十音簿", exact=False)).to_be_visible()

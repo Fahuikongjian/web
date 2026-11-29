@@ -541,37 +541,16 @@
   /* ========================================================================
      2. 丰宁县非物质文化遗产保护中心: https://feiyi.fengning.gov.lh
      ======================================================================== */
-  function renderTroupePhoto(archive, isInternalScan) {
-    var count = isInternalScan ? 13 : 12;
-    var figures = [];
-    for (var i = 0; i < count; i++) {
-      var isThirteenth = isInternalScan && i === 12;
-      var coat = isThirteenth ? "#382a24" : ["#6d5e4e", "#58514a", "#7c6b56"][i % 3];
-      var frameStyle = isThirteenth
-        ? "display:inline-flex;flex-direction:column;align-items:center;padding:3px 4px;border:1px solid #8a7c6c;background:rgba(120,104,88,0.08);"
-        : "display:inline-flex;flex-direction:column;align-items:center;padding:3px 2px;";
-      var svg =
-        '<svg viewBox="0 0 40 56" width="38" height="52" aria-hidden="true">' +
-          '<path fill="' + coat + '" d="M4 55V43Q4 34 15 31H25Q36 34 36 43V55Z"/>' +
-          '<ellipse cx="20" cy="21" rx="8.5" ry="11.5" fill="' + (isThirteenth ? "#d6b89c" : "#c4a386") + '"/>' +
-          '<path fill="#342d27" d="M11 20Q10 6 21 7Q30 7 29 19L24 14L13 17Z"/>' +
-          '<path stroke="#43352c" stroke-width="1.2" fill="none" d="M15 21h3m4 0h3"/>' +
-          (isThirteenth
-            ? '<path stroke="#43352c" stroke-width="1.2" fill="none" d="M16 26.5q4 2.5 8 0"/>' +
-              '<circle cx="24.5" cy="24.5" r="1.5" fill="#140d09"/>' +
-              '<path d="M15 32l5 5 5-5m-5 5v15" stroke="#d6b89c" stroke-width="1.1" fill="none"/>'
-            : '<path stroke="#43352c" stroke-width="1.1" fill="none" d="M16.5 27h7"/>') +
-        "</svg>";
-      var label = isThirteenth
-        ? '<span style="display:inline-block;margin-top:2px;padding:1px 4px;background:#e6decb;border:1px solid #a89982;color:#3d3228;font-size:10px;font-weight:400;line-height:1.3;white-space:nowrap;">第13人·周延生</span>'
-        : '<span style="font-size:10px;color:#5c4d40;font-family:var(--font-mono, monospace);">#' + (i + 1) + "</span>";
-      figures.push('<span class="site-inst-photo-figure' + (isThirteenth ? " is-anomaly" : "") + '" style="' + frameStyle + '">' + svg + label + "</span>");
-    }
-
-    var row1 = '<div style="display:flex;justify-content:center;align-items:flex-end;flex-wrap:wrap;gap:6px;margin-bottom:6px;">' + figures.slice(0, 6).join("") + "</div>";
-    var row2 = '<div style="display:flex;justify-content:center;align-items:flex-end;flex-wrap:wrap;gap:6px;">' + figures.slice(6).join("") + "</div>";
+  function renderTroupePhoto(archive, isInternalScan, context) {
     var code = archive.archiveCode || archive.code || "FN-FY-1994-13";
     var badgeText = isInternalScan ? "未裁切底片高清扫件（实见 13 人 · 右缘附记）" : "公开裁边缩略件（原册登记 12 人）";
+    var photoPath = isInternalScan
+      ? "/static/mystery/assets/art/troupe-1994-uncut.webp"
+      : "/static/mystery/assets/art/troupe-1994-cropped.webp";
+    var photoSrc = resolveAsset(context, photoPath);
+    var photoAlt = isInternalScan
+      ? "1994年丰宁太平社戏班未裁切底片高清扫件（实见 13 人）"
+      : "1994年丰宁太平社戏班公开裁边缩略件（原册登记 12 人）";
 
     return (
       '<figure class="site-inst-photo-frame" style="margin:14px 0;">' +
@@ -580,7 +559,9 @@
             "<span>底片编号：" + escapeHtml(code) + " · 丰宁太平社</span>" +
             '<span style="font-weight:400;color:#4a3f35;">' + escapeHtml(badgeText) + "</span>" +
           "</div>" +
-          '<div class="site-inst-photo-figures" style="display:block;">' + row1 + row2 + "</div>" +
+          '<div class="site-inst-photo-figures" style="display:block;margin-bottom:0;">' +
+            '<img src="' + escapeHtml(photoSrc) + '" alt="' + escapeHtml(photoAlt) + '" loading="lazy" style="width:100%;height:auto;display:block;border-radius:3px;">' +
+          "</div>" +
         "</div>" +
         '<figcaption class="site-inst-photo-caption" style="margin-top:10px;">' + escapeHtml(code) + " · " + escapeHtml(archive.caption || "") + "</figcaption>" +
         (isInternalScan && archive.annotation
@@ -591,7 +572,10 @@
   }
 
   function renderInstShell(data, context, activePath, isInternalMode, bodyHtml) {
-    var logoSrc = resolveAsset(context, data.logoUrl || "/static/mystery/assets/institution-logo.svg");
+    var rawLogoUrl = typeof data.logoUrl === "string" && data.logoUrl.trim()
+      ? data.logoUrl.trim()
+      : "/static/mystery/assets/institution-logo.svg";
+    var logoSrc = data.logoUrl === false ? "" : resolveAsset(context, rawLogoUrl);
     var siteName = data.siteName || "丰宁县非物质文化遗产保护中心";
     var shortName = data.shortName || "丰宁非遗中心";
     var navItems = [
@@ -821,7 +805,7 @@
         return (
           '<section class="site-inst-section">' +
             '<h2 class="site-inst-section-title"><span>' + escapeHtml(item.title) + '</span><span class="site-inst-notice-badge">' + escapeHtml(item.code) + "</span></h2>" +
-            (item.code === "FN-FY-1994-13" ? renderTroupePhoto(item, false) : "") +
+            (item.code === "FN-FY-1994-13" ? renderTroupePhoto(item, false, ctx) : "") +
             '<div style="line-height:1.85;font-size:14px;color:#334155;">' + renderParagraphs(item.description, "margin:0 0 10px;") + "</div>" +
             (item.code === "FN-FY-1994-13"
               ? '<div style="margin-top:10px;font-size:12.5px;color:#64748b;">未裁切底片高清原件已移入特级封存库，' +
@@ -1002,7 +986,7 @@
                 "<span>归档日期：" + escapeHtml(doc.date) + "</span>" +
                 "<span>整理人：" + escapeHtml(doc.author) + "</span>" +
               "</div>" +
-              (doc.photoArchive ? renderTroupePhoto(doc.photoArchive, true) : "") +
+              (doc.photoArchive ? renderTroupePhoto(doc.photoArchive, true, ctx) : "") +
               '<div class="site-inst-dossier-body">' +
                 (Array.isArray(doc.sections) ? doc.sections : []).map(function (sec) {
                   return (
@@ -1108,7 +1092,7 @@
         ? '<section class="site-inst-section">' +
             '<h2 class="site-inst-section-title"><span>重点馆藏缩略件</span>' + renderLink(INST_BASE + "/archives", "查看全部馆藏 →", "", "font-size:12.5px;color:#1e40af;text-decoration:none;") + "</h2>" +
             '<h3 style="margin:0 0 8px;font-size:15px;color:#0f2036;">' + escapeHtml(featuredExhibit.title) + "</h3>" +
-            renderTroupePhoto(featuredExhibit, false) +
+            renderTroupePhoto(featuredExhibit, false, ctx) +
             '<div style="line-height:1.8;font-size:13.5px;color:#475569;">' + renderParagraphs(featuredExhibit.description, "margin:0;") + "</div>" +
           "</section>"
         : "");

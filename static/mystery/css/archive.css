@@ -2477,6 +2477,36 @@ button, summary { cursor: pointer; }
   color: #ffffff;
 }
 
+/* Archival Evidence Photograph Plate */
+.arch-evidence-photo {
+  margin: 14px 0 16px;
+  padding: 10px 10px 9px;
+  max-width: 100%;
+  background: #f7f3e8;
+  border: 1px solid #b8ab92;
+  box-shadow: inset 0 0 0 1px #fffdf8, 2px 2px 0 rgba(36, 46, 58, 0.1);
+}
+
+.arch-evidence-photo img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #8c7f68;
+  background: #e9e3d3;
+}
+
+.arch-evidence-photo figcaption {
+  margin-top: 8px;
+  padding-top: 6px;
+  border-top: 1px dashed #c8bba2;
+  color: #463d30;
+  font-family: Consolas, "Courier New", "SimSun", monospace;
+  font-size: 12px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
 /* ==========================================================================
    8. Structural Responsive Collapse (<= 768px) & Mobile Overflow Guards
    ========================================================================== */

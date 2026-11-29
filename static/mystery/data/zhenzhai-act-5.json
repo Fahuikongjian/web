@@ -1,0 +1,1157 @@
+{
+  "snapshotButtonLabels": {
+    "enter": "调阅纸本影印",
+    "exit": "返回公开转录"
+  },
+  "seriesKey": "zhenzhai",
+  "archiveBrand": "镇宅经营造档案",
+  "caseId": "CASE-ZJ-05",
+  "storageKey": "zhenzhai_save_v1_ch05",
+  "homeUrl": "https://index.quankou.lh/",
+  "search": {
+    "domain": "search.zhenzhai.lh",
+    "siteName": "临河营造旧站检索",
+    "tagline": "泉口 · 修缮公示与纸本档案",
+    "hotQueries": [
+      "QK-51",
+      "借修",
+      "两份存根",
+      "对合顺序"
+    ],
+    "syntaxTips": [
+      "按原件题名、档号或旧地名检索。部分附件只在所属站点的检索范围内开放，可用 site:域名 关键词。"
+    ],
+    "quickDomains": [
+      "zhi.quankou.lh",
+      "zuo.quankou.lh",
+      "linli.quankou.lh",
+      "gongshi.quankou.lh"
+    ],
+    "entries": []
+  },
+  "sites": [
+    {
+      "domain": "index.quankou.lh",
+      "title": "泉口旧站备份目录",
+      "heading": "第五幕 合匠旧契",
+      "style": "directory",
+      "strap": "街巷修缮档案 · ZJ-05",
+      "intro": [
+        "一册总契里，一张复写纸把五处老宅的借条都盖成了收条。",
+        "总契公示暂缓。请从收件时间戳开始，用两份存根和五地回函辨别正式条款。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.quankou.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.quankou.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "泉口旧站备份目录 · ZJ-05",
+      "links": [
+        {
+          "url": "https://gongshi.quankou.lh/charter",
+          "label": "QK-51 合匠契暂缓公告"
+        },
+        {
+          "url": "https://zhi.quankou.lh/",
+          "label": "泉口地方志资料室"
+        },
+        {
+          "url": "https://zuo.quankou.lh/",
+          "label": "泉口营造所移交站"
+        },
+        {
+          "url": "https://linli.quankou.lh/",
+          "label": "泉口街坊留言存档"
+        },
+        {
+          "url": "https://gongshi.quankou.lh/",
+          "label": "泉口修缮信息办公室"
+        },
+        {
+          "url": "https://shoujian.quankou.lh/",
+          "label": "泉口纸本复核处"
+        }
+      ]
+    },
+    {
+      "domain": "zhi.quankou.lh",
+      "title": "泉口地方志资料室",
+      "heading": "泉口纸本目录",
+      "style": "library",
+      "strap": "街巷旧志 · 手绘底图 · 纸本移交",
+      "intro": [
+        "泉口纸本备份。旧称、方位采用各件原记，无统一沿用的年代请看件内说明。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.quankou.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.quankou.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "泉口地方志资料室 · ZJ-05"
+    },
+    {
+      "domain": "zuo.quankou.lh",
+      "title": "泉口营造所移交站",
+      "heading": "泉口营造所移交目录",
+      "style": "registry",
+      "strap": "工地交接 · 照片 · 料签",
+      "intro": [
+        "请按件号查阅。搬运号、构件号与档案号分栏登记。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.quankou.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.quankou.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "泉口营造所移交站 · ZJ-05"
+    },
+    {
+      "domain": "linli.quankou.lh",
+      "title": "泉口街坊留言存档",
+      "heading": "泉口街坊留言存档",
+      "style": "community",
+      "strap": "居民传话 · 访谈摘记",
+      "intro": [
+        "本页保留原发言顺序，楼内转帖的发布日期可晚于所引材料。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.quankou.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.quankou.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "泉口街坊留言存档 · ZJ-05"
+    },
+    {
+      "domain": "gongshi.quankou.lh",
+      "title": "泉口修缮信息办公室",
+      "heading": "泉口修缮公示与更正",
+      "style": "public",
+      "strap": "目录公示 · 图表更正 · 会勘通知",
+      "intro": [
+        "网页转录供查阅。印有「纸本影印」的附件可切换至入库时的副页。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.quankou.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.quankou.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "泉口修缮信息办公室 · ZJ-05"
+    },
+    {
+      "domain": "shoujian.quankou.lh",
+      "title": "泉口纸本复核处",
+      "heading": "泉口复核收件处",
+      "style": "office",
+      "strap": "分件核验 · 公开转录更正",
+      "intro": [
+        "按队列逐项比对后提交汇总回执。编号、方向与人物应按原件所记填写。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.quankou.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.quankou.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "泉口纸本复核处 · ZJ-05",
+      "kind": "review"
+    }
+  ],
+  "records": [
+    {
+      "site": "gongshi.quankou.lh",
+      "id": "charter",
+      "title": "QK-51 合匠契暂缓公告",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "泉口总契原拟将旧街木件统一保管。公示一出，五处修缮人各自收到一本“收用”清单。清单最下面，屋主姓名一栏预填礼序测绘。",
+        "陆雨声沿着清单的流水号查到合匠会议，只找到一位代表在场签过字。那天签字的周月琴说，她只答应将东门横档带去展两天。"
+      ],
+      "keywords": [
+        "QK-51",
+        "借修",
+        "两份存根",
+        "对合顺序"
+      ],
+      "links": [
+        {
+          "url": "https://zuo.quankou.lh/intake",
+          "label": "总契包封交接流水"
+        },
+        {
+          "url": "https://zhi.quankou.lh/rules",
+          "label": "借修与收用二种契式"
+        }
+      ],
+      "media": {
+        "src": "/static/mystery/assets/art/zhenzhai-act-5.webp",
+        "alt": "旧契、蓝紫复写纸与并放的两份存根",
+        "caption": "附图 · 旧契、蓝紫复写纸与并放的两份存根。档案数值与文字以转录为准。"
+      }
+    },
+    {
+      "site": "zuo.quankou.lh",
+      "id": "intake",
+      "title": "总契包封交接流水",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "正、背两袋到达时间差了一小时。先到那袋收存两份存根。后到的那张纸没有签字组的骑缝。"
+      ],
+      "table": {
+        "columns": [
+          "时间",
+          "收存",
+          "来件"
+        ],
+        "rows": [
+          [
+            "09:10",
+            "QK-51A",
+            "两份存根及代表到会签到"
+          ],
+          [
+            "10:10",
+            "QK-51B",
+            "覆录单和统一收用清单"
+          ],
+          [
+            "10:43",
+            "QK-52",
+            "展品签收表"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "zhi.quankou.lh",
+      "id": "rules",
+      "title": "借修与收用二种契式",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "本地契式“借修”须写明允许做什么、多久送还；“收用”须单签受让、对价。到场签字栏只证明本人进过会场，不能代替任何一项同意。"
+      ]
+    },
+    {
+      "site": "gongshi.quankou.lh",
+      "id": "public-copy",
+      "title": "合匠总契现行转录",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "公示条款五件统一归“收用”。到场栏的周月琴一名下方自动铺了五格同色姓名框。五处归还栏未显示。"
+      ],
+      "keywords": [
+        "收用",
+        "QK-51B"
+      ],
+      "snapshot": {
+        "bannerText": "入库时纸本影印 · 以下保留原栏位",
+        "paragraphs": [
+          "最初暂定的五地共用文本标题为「借修」，归还与归路分别入格。签名栏抬头「到会」，按钮上方是后来补加的收用说明。五栏是五地备忘，未写同一所有权人。"
+        ],
+        "table": {
+          "columns": [
+            "栏",
+            "纸本头字"
+          ],
+          "rows": [
+            [
+              "保管关系",
+              "借修"
+            ],
+            [
+              "代表姓名",
+              "到会签名"
+            ],
+            [
+              "返还",
+              "按地约定"
+            ],
+            [
+              "受让",
+              "无此栏"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "site": "zuo.quankou.lh",
+      "id": "holes",
+      "title": "存根孔距清点",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "老封皮有三孔在第 2、5、9 格。灰白副联与封皮都有这三孔。紫蓝覆录纸用了第 2、5、10 格，最后一孔前挪一格会压着墨，所以两纸不可套订。"
+      ],
+      "table": {
+        "columns": [
+          "纸张",
+          "孔位"
+        ],
+        "rows": [
+          [
+            "老封皮",
+            "2 / 5 / 9"
+          ],
+          [
+            "灰白副联",
+            "2 / 5 / 9"
+          ],
+          [
+            "紫蓝覆录",
+            "2 / 5 / 10"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "zhi.quankou.lh",
+      "id": "fibre",
+      "title": "纸边纤维对照",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "馆里取纸边对读，不拆原束。老灰白副联边缘露出长麻丝，紫蓝覆录纸边缘木浆齐短。印局转录一律另装，旧存根原用途单独看。"
+      ]
+    },
+    {
+      "site": "linli.quankou.lh",
+      "id": "meeting",
+      "title": "签过字的人怎么说",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "周月琴：「他们请我签到了哪里。我照着第一行签。我愿意带门料去两天，写在我自己那一格。」",
+        "叶春生：「我当时在廊上，雨停了才过去。看见纸已摞整，没再摸它。」"
+      ]
+    },
+    {
+      "site": "gongshi.quankou.lh",
+      "id": "roll",
+      "title": "合匠会签名顺序",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "签到存根表上只有周月琴在代表栏签名。其他签名出现在值班员、送纸员栏。每栏只记录此人当日到场。"
+      ],
+      "table": {
+        "columns": [
+          "签名",
+          "栏"
+        ],
+        "rows": [
+          [
+            "周月琴",
+            "到会代表"
+          ],
+          [
+            "陆雨声",
+            "值班员"
+          ],
+          [
+            "秦越",
+            "送纸员"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "zuo.quankou.lh",
+      "id": "press",
+      "title": "印局覆录校样封套",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "出样员称取用统一收用稿是为“一次填满五格”。封帽中还有一本带“底稿收条”字样的序号存根，只许从复核站按题名查。"
+      ],
+      "source": "未上目录的入口：site:shoujian.quankou.lh 底稿收条。"
+    },
+    {
+      "site": "shoujian.quankou.lh",
+      "id": "proof",
+      "title": "QK-51 底稿收条",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "第三方出票联明示这是换模板试样，未交各地签署。应委托方礼序测绘请求，23:20 从借修预览换至收用，骑缝尚待验。作为样纸结算，不得登成有效契。"
+      ],
+      "keywords": [
+        "底稿收条",
+        "礼序测绘",
+        "23:20"
+      ],
+      "index": "site",
+      "listed": false
+    },
+    {
+      "site": "gongshi.quankou.lh",
+      "id": "revision-log",
+      "title": "总契转录批次纪事",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "23:20 的试样第一次被标成可供公示。23:43 复核员已批暂缓但批注没有随转录页同发。纸本签署清单并无新增。"
+      ],
+      "table": {
+        "columns": [
+          "批次",
+          "时间",
+          "动作"
+        ],
+        "rows": [
+          [
+            "K-08",
+            "19:00",
+            "借修预览"
+          ],
+          [
+            "K-09",
+            "23:20",
+            "收用样张推公示"
+          ],
+          [
+            "K-10",
+            "23:43",
+            "暂缓批注"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "zuo.quankou.lh",
+      "id": "caretaker",
+      "title": "料柜值夜日志",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "五隔料柜顺着坡面有轻微摆动，冬夜加上纸垫后不再响。空格仍不补件。许成矩把那只木塞装进另袋，免得临时顶上哪件的空。"
+      ]
+    },
+    {
+      "site": "linli.quankou.lh",
+      "id": "night-call",
+      "title": "夜里有人替我同意",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "守馆人说夜搁总契曾反复响，像连扣五次门闩。表格一行越写越清晰，盯了一会却只见六道纸托压痕。有人坚持那是复写残墨，有人认不出第六道。"
+      ],
+      "links": [
+        {
+          "url": "https://zuo.quankou.lh/caretaker",
+          "label": "料柜值夜日志"
+        }
+      ]
+    },
+    {
+      "site": "zhi.quankou.lh",
+      "id": "rubbings",
+      "title": "五地原件用语对读",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "前四地回函各留一条可独立验查的原文。泉口第五栏则仍是借修。"
+      ],
+      "table": {
+        "columns": [
+          "地点",
+          "附件",
+          "原用语"
+        ],
+        "rows": [
+          [
+            "清枣巷",
+            "C-11",
+            "共用"
+          ],
+          [
+            "棠渡",
+            "TD-12",
+            "原门归还"
+          ],
+          [
+            "檀溪",
+            "TX-33",
+            "仅同意换梁"
+          ],
+          [
+            "鸣溪",
+            "MX-04",
+            "行人通行"
+          ],
+          [
+            "泉口",
+            "QK-51A",
+            "借修"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "gongshi.quankou.lh",
+      "id": "delivery",
+      "title": "五地复函收发目录",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "总契受理处要求各地只回本地原件与授权，不代录其他地区的名字。四号封与四栏对应，暂把总契改印的事注明在全卷页边。"
+      ]
+    },
+    {
+      "site": "shoujian.quankou.lh",
+      "id": "notice-options",
+      "title": "总契修订三案",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "分地保留各自的原件和范围，无签约栏在合并时维持留空。若要续借，由原地按户补纸，合匠总契只列证据串。"
+      ],
+      "table": {
+        "columns": [
+          "案号",
+          "处置"
+        ],
+        "rows": [
+          [
+            "Q-1",
+            "五地统一收用"
+          ],
+          [
+            "Q-2",
+            "分地存契、空栏不补"
+          ],
+          [
+            "Q-3",
+            "只改公示标题"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "zhi.quankou.lh",
+      "id": "empty-legend",
+      "title": "空栏原用语备考",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "某些旧尺上，师傅不在木头空处画记，是为了给后来的人自己量。合匠契中归属未问到时，旧目录以前用「留空」，后随转录变为“以最近有效值补入”。"
+      ]
+    },
+    {
+      "site": "shoujian.quankou.lh",
+      "id": "cabinet",
+      "title": "空榫册交接指引",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "泉口木柜分五格放五地原件。尾页夹另一次复核使用的查阅单，每地回执末行有两字母匠签。柜中取件须按卷次从第一到第五格点收。"
+      ]
+    },
+    {
+      "site": "linli.quankou.lh",
+      "id": "homecoming",
+      "title": "会散后的录音摘抄",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "人快散完的时候，许成矩问，手印与构件能否放在一起照相。周月琴摇头，拎走东门的纸盒。她说，回家时关过一次门就是验收。"
+      ]
+    },
+    {
+      "site": "zuo.quankou.lh",
+      "id": "duplicate",
+      "title": "空箧与废样的分别入库",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "废样以 K-09 样纸封箱，不压在三孔原封上。原封各存一部，明示来件路径。空箧里有一只未落款的自填格，没有归入五地旧证。"
+      ]
+    },
+    {
+      "site": "zhi.quankou.lh",
+      "id": "proof-delivery",
+      "title": "印局次日结算过账票",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "印局另外递过一份清样。K-08 样张收件写“校对”，另一张盖红印的覆样写“送公示”。这张红印背面有一行手改，声明“见回件再装订”；后架收件并没有任何回件。",
+        "陆雨声在交接票上划线提醒分开用章：预算项目完成只表示付了样张的钱，泉口总契收到各地签署才能签契。礼序测绘让印局先走的那张票，用于认出公开稿的实物封样。"
+      ],
+      "table": {
+        "columns": [
+          "过账票",
+          "批次",
+          "印局记号"
+        ],
+        "rows": [
+          [
+            "印-18",
+            "K-08",
+            "校对"
+          ],
+          [
+            "印-19",
+            "K-09",
+            "红印：送公示"
+          ],
+          [
+            "印-20",
+            "K-10",
+            "更正一页说明"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "shoujian.quankou.lh",
+      "id": "closing-note",
+      "title": "结案附记 · 泉口",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "泉口来邮只带一片和柜门同色的木舌。背面没有刻字。",
+        "许成矩在信里问：“若把这个塞进去，空的就不是柜门，是哪一家了？”陆雨声将木舌另封，带去五卷匠签合验处。"
+      ],
+      "requiresGate": "filed:receipt",
+      "listed": false,
+      "index": false,
+      "links": [
+        {
+          "url": "/mystery/zhenzhai/reading-room/",
+          "label": "进入五卷匠签合验处"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "registered",
+      "title": "核对最先到件",
+      "intro": [
+        "最早收的是哪件？什么时候？"
+      ],
+      "fields": [
+        {
+          "label": "来件",
+          "accept": [
+            "QK-51A"
+          ]
+        },
+        {
+          "label": "时间",
+          "accept": [
+            "09:10"
+          ]
+        }
+      ],
+      "hints": [
+        "QK-51B 晚一小时。"
+      ],
+      "receipt": [
+        "两份存根出自先到包。"
+      ],
+      "leads": [
+        {
+          "url": "https://zuo.quankou.lh/intake",
+          "label": "总契包封交接流水"
+        },
+        {
+          "url": "https://gongshi.quankou.lh/charter",
+          "label": "QK-51 合匠契暂缓公告"
+        }
+      ]
+    },
+    {
+      "id": "holes",
+      "title": "对孔位与用纸",
+      "intro": [
+        "与封皮同孔的是哪纸，纸边可见哪种纤维？"
+      ],
+      "fields": [
+        {
+          "label": "纸品",
+          "accept": [
+            "灰白副联"
+          ]
+        },
+        {
+          "label": "纤维",
+          "accept": [
+            "长麻丝",
+            "麻丝"
+          ]
+        }
+      ],
+      "hints": [
+        "前两个孔一样，不足为凭。"
+      ],
+      "receipt": [
+        "灰白副联入原契组。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:registered",
+          "label": "核对最先到件"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://zuo.quankou.lh/holes",
+          "label": "存根孔距清点"
+        },
+        {
+          "url": "https://zhi.quankou.lh/fibre",
+          "label": "纸边纤维对照"
+        }
+      ]
+    },
+    {
+      "id": "text",
+      "title": "还原总契条款",
+      "intro": [
+        "切换纸本，提取保管关系及返还约定。"
+      ],
+      "fields": [
+        {
+          "label": "保管关系",
+          "accept": [
+            "借修"
+          ]
+        },
+        {
+          "label": "返还",
+          "accept": [
+            "按地约定"
+          ]
+        }
+      ],
+      "hints": [
+        "公示版隐藏了返还栏。"
+      ],
+      "receipt": [
+        "两项恢复到纸本原文。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:holes",
+          "label": "对孔位与用纸"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://gongshi.quankou.lh/public-copy",
+          "label": "合匠总契现行转录"
+        },
+        {
+          "url": "https://zhi.quankou.lh/rules",
+          "label": "借修与收用二种契式"
+        }
+      ]
+    },
+    {
+      "id": "signature",
+      "title": "分辨到场与授权",
+      "intro": [
+        "代表签过到的人及栏名是什么？"
+      ],
+      "fields": [
+        {
+          "label": "代表",
+          "accept": [
+            "周月琴"
+          ]
+        },
+        {
+          "label": "签名栏",
+          "accept": [
+            "到会代表",
+            "到会签名",
+            "到会"
+          ]
+        }
+      ],
+      "hints": [
+        "她对两天展期的承诺在另一格。"
+      ],
+      "receipt": [
+        "到会签到表不作收用授权。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:text",
+          "label": "还原总契条款"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://gongshi.quankou.lh/roll",
+          "label": "合匠会签名顺序"
+        },
+        {
+          "url": "https://linli.quankou.lh/meeting",
+          "label": "签过字的人怎么说"
+        }
+      ]
+    },
+    {
+      "id": "stub",
+      "title": "调取底稿收条",
+      "intro": [
+        "按印局封套指引搜存根，确定委托方和覆样时间。"
+      ],
+      "fields": [
+        {
+          "label": "委托方",
+          "accept": [
+            "礼序测绘"
+          ]
+        },
+        {
+          "label": "覆样时间",
+          "accept": [
+            "23:20"
+          ]
+        }
+      ],
+      "hints": [
+        "试样另在复核站题名索引。"
+      ],
+      "receipt": [
+        "试样未经各地授权。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:signature",
+          "label": "分辨到场与授权"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://zuo.quankou.lh/press",
+          "label": "印局覆录校样封套"
+        }
+      ]
+    },
+    {
+      "id": "first-push",
+      "title": "定位样张发布",
+      "intro": [
+        "比对经手批次与印局过账票，确定首次误发的样纸及暂缓批注。"
+      ],
+      "fields": [
+        {
+          "label": "推公示",
+          "accept": [
+            "K-09"
+          ]
+        },
+        {
+          "label": "暂缓",
+          "accept": [
+            "K-10"
+          ]
+        },
+        {
+          "label": "误发样张的过账票",
+          "accept": [
+            "印-19"
+          ]
+        }
+      ],
+      "hints": [
+        "两个动作隔了 23 分钟。"
+      ],
+      "receipt": [
+        "网页差异留存。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:stub",
+          "label": "调取底稿收条"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://gongshi.quankou.lh/revision-log",
+          "label": "总契转录批次纪事"
+        },
+        {
+          "url": "https://zuo.quankou.lh/duplicate",
+          "label": "空箧与废样的分别入库"
+        },
+        {
+          "url": "https://zhi.quankou.lh/proof-delivery",
+          "label": "印局次日结算过账票"
+        }
+      ]
+    },
+    {
+      "id": "care",
+      "title": "辨认五隔料柜",
+      "intro": [
+        "值夜用什么减轻箱响？哪种部位仍不补件？"
+      ],
+      "fields": [
+        {
+          "label": "减响物",
+          "accept": [
+            "纸垫"
+          ]
+        },
+        {
+          "label": "仍不补件",
+          "accept": [
+            "空格",
+            "空栏"
+          ]
+        }
+      ],
+      "hints": [
+        "窝内响动可有物理原因。未认出的压痕另记。"
+      ],
+      "receipt": [
+        "值夜观察另存，暂不推定第六格。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:first-push",
+          "label": "定位样张发布"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://zuo.quankou.lh/caretaker",
+          "label": "料柜值夜日志"
+        },
+        {
+          "url": "https://linli.quankou.lh/night-call",
+          "label": "夜里有人替我同意"
+        }
+      ]
+    },
+    {
+      "id": "cross-check",
+      "title": "汇对早期原约",
+      "intro": [
+        "填前两处本地所保留的原用语，按地分栏。"
+      ],
+      "fields": [
+        {
+          "label": "清枣巷",
+          "accept": [
+            "共用"
+          ]
+        },
+        {
+          "label": "棠渡",
+          "accept": [
+            "原门归还"
+          ]
+        }
+      ],
+      "hints": [
+        "看复函中的附件号。"
+      ],
+      "receipt": [
+        "前两地分别确认。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:care",
+          "label": "辨认五隔料柜"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://zhi.quankou.lh/rubbings",
+          "label": "五地原件用语对读"
+        },
+        {
+          "url": "https://gongshi.quankou.lh/delivery",
+          "label": "五地复函收发目录"
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "汇对后续原约",
+      "intro": [
+        "填檀溪工程与鸣溪用路所限。"
+      ],
+      "fields": [
+        {
+          "label": "檀溪",
+          "accept": [
+            "仅同意换梁"
+          ]
+        },
+        {
+          "label": "鸣溪",
+          "accept": [
+            "行人通行"
+          ]
+        }
+      ],
+      "hints": [
+        "两张票未改变其本地授权。"
+      ],
+      "receipt": [
+        "后两地分别确认。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:cross-check",
+          "label": "汇对早期原约"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://zhi.quankou.lh/rubbings",
+          "label": "五地原件用语对读"
+        },
+        {
+          "url": "https://gongshi.quankou.lh/public-copy",
+          "label": "合匠总契现行转录"
+        }
+      ]
+    },
+    {
+      "id": "strategy",
+      "title": "选用总契撤回案",
+      "intro": [
+        "哪项撤回统一收用，又让无签约栏维持原状态？"
+      ],
+      "fields": [
+        {
+          "label": "案号",
+          "accept": [
+            "Q-2"
+          ]
+        },
+        {
+          "label": "空栏处理",
+          "accept": [
+            "空栏不补",
+            "留空"
+          ]
+        }
+      ],
+      "hints": [
+        "看修订三案与旧目录用语。"
+      ],
+      "receipt": [
+        "Q-2 退样，原契按地附回。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:limits",
+          "label": "汇对后续原约"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://shoujian.quankou.lh/notice-options",
+          "label": "总契修订三案"
+        },
+        {
+          "url": "https://zhi.quankou.lh/empty-legend",
+          "label": "空栏原用语备考"
+        },
+        {
+          "url": "https://shoujian.quankou.lh/cabinet",
+          "label": "空榫册交接指引"
+        }
+      ]
+    }
+  ],
+  "conclusion": {
+    "title": "合匠旧契 · 汇总回执",
+    "intro": [
+      "确认借修总契原件、推发样张及撤回方案，签发泉口回执。"
+    ],
+    "fields": [
+      {
+        "label": "总契原件",
+        "accept": [
+          "QK-51A"
+        ]
+      },
+      {
+        "label": "错误推发批次",
+        "accept": [
+          "K-09"
+        ]
+      },
+      {
+        "label": "退回案号",
+        "accept": [
+          "Q-2"
+        ]
+      }
+    ],
+    "hints": [
+      "找签过字的是哪份，网上何时第一次出现收用试样，以及受理的更正案。"
+    ],
+    "receipt": [
+      "泉口撤回收用清单。QK-51A 按原件列「借修」，五地用各自的约定，K-09 样张单封留档。周月琴领走东门横档。陆雨声问第六格要怎么归，许成矩把柜门轻轻合上了。",
+      "五处地方都保有回执。取五枚匠签合验，才会看到他当日没有关上的那一格。",
+      "本卷匠签：HQ。"
+    ],
+    "id": "receipt",
+    "leads": [
+      {
+        "url": "https://zuo.quankou.lh/intake",
+        "label": "总契包封交接流水"
+      },
+      {
+        "url": "https://gongshi.quankou.lh/revision-log",
+        "label": "总契转录批次纪事"
+      },
+      {
+        "url": "https://shoujian.quankou.lh/notice-options",
+        "label": "总契修订三案"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://shoujian.quankou.lh/closing-note",
+        "label": "结案附记 · 泉口",
+        "requiresGate": "filed:receipt"
+      }
+    ]
+  }
+}

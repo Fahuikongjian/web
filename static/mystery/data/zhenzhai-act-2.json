@@ -1,0 +1,1185 @@
+{
+  "snapshotButtonLabels": {
+    "enter": "调阅纸本影印",
+    "exit": "返回公开转录"
+  },
+  "seriesKey": "zhenzhai",
+  "archiveBrand": "镇宅经营造档案",
+  "caseId": "CASE-ZJ-02",
+  "storageKey": "zhenzhai_save_v1_ch02",
+  "homeUrl": "https://index.tangdu.lh/",
+  "search": {
+    "domain": "search.zhenzhai.lh",
+    "siteName": "临河营造旧站检索",
+    "tagline": "棠渡 · 修缮公示与纸本档案",
+    "hotQueries": [
+      "TD-12",
+      "燕尾槽",
+      "东门",
+      "西门"
+    ],
+    "syntaxTips": [
+      "按原件题名、档号或旧地名检索。部分附件只在所属站点的检索范围内开放，可用 site:域名 关键词。"
+    ],
+    "quickDomains": [
+      "zhi.tangdu.lh",
+      "zuo.tangdu.lh",
+      "linli.tangdu.lh",
+      "gongshi.tangdu.lh"
+    ],
+    "entries": []
+  },
+  "sites": [
+    {
+      "domain": "index.tangdu.lh",
+      "title": "棠渡旧站备份目录",
+      "heading": "第二幕 燕口藏简",
+      "style": "directory",
+      "strap": "街巷修缮档案 · ZJ-02",
+      "intro": [
+        "夜里响的是西门。修门的人却在东门的旧榫里找到一张字条。",
+        "棠渡只公开了门料移交的第一页。应先比照片号与领还簿，再决定把折简归在哪道门下。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.tangdu.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.tangdu.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "棠渡旧站备份目录 · ZJ-02",
+      "links": [
+        {
+          "url": "https://gongshi.tangdu.lh/transfer",
+          "label": "TD-12 门料移交件"
+        },
+        {
+          "url": "https://zhi.tangdu.lh/",
+          "label": "棠渡地方志资料室"
+        },
+        {
+          "url": "https://zuo.tangdu.lh/",
+          "label": "棠渡营造所移交站"
+        },
+        {
+          "url": "https://linli.tangdu.lh/",
+          "label": "棠渡街坊留言存档"
+        },
+        {
+          "url": "https://gongshi.tangdu.lh/",
+          "label": "棠渡修缮信息办公室"
+        },
+        {
+          "url": "https://shoujian.tangdu.lh/",
+          "label": "棠渡纸本复核处"
+        }
+      ]
+    },
+    {
+      "domain": "zhi.tangdu.lh",
+      "title": "棠渡地方志资料室",
+      "heading": "棠渡纸本目录",
+      "style": "library",
+      "strap": "街巷旧志 · 手绘底图 · 纸本移交",
+      "intro": [
+        "棠渡纸本备份。旧称、方位采用各件原记，无统一沿用的年代请看件内说明。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.tangdu.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.tangdu.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "棠渡地方志资料室 · ZJ-02"
+    },
+    {
+      "domain": "zuo.tangdu.lh",
+      "title": "棠渡营造所移交站",
+      "heading": "棠渡营造所移交目录",
+      "style": "registry",
+      "strap": "工地交接 · 照片 · 料签",
+      "intro": [
+        "请按件号查阅。搬运号、构件号与档案号分栏登记。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.tangdu.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.tangdu.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "棠渡营造所移交站 · ZJ-02"
+    },
+    {
+      "domain": "linli.tangdu.lh",
+      "title": "棠渡街坊留言存档",
+      "heading": "棠渡街坊留言存档",
+      "style": "community",
+      "strap": "居民传话 · 访谈摘记",
+      "intro": [
+        "本页保留原发言顺序，楼内转帖的发布日期可晚于所引材料。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.tangdu.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.tangdu.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "棠渡街坊留言存档 · ZJ-02"
+    },
+    {
+      "domain": "gongshi.tangdu.lh",
+      "title": "棠渡修缮信息办公室",
+      "heading": "棠渡修缮公示与更正",
+      "style": "public",
+      "strap": "目录公示 · 图表更正 · 会勘通知",
+      "intro": [
+        "网页转录供查阅。印有「纸本影印」的附件可切换至入库时的副页。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.tangdu.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.tangdu.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "棠渡修缮信息办公室 · ZJ-02"
+    },
+    {
+      "domain": "shoujian.tangdu.lh",
+      "title": "棠渡纸本复核处",
+      "heading": "棠渡复核收件处",
+      "style": "office",
+      "strap": "分件核验 · 公开转录更正",
+      "intro": [
+        "按队列逐项比对后提交汇总回执。编号、方向与人物应按原件所记填写。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.tangdu.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.tangdu.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "棠渡纸本复核处 · ZJ-02",
+      "kind": "review"
+    }
+  ],
+  "records": [
+    {
+      "site": "gongshi.tangdu.lh",
+      "id": "transfer",
+      "title": "TD-12 门料移交件",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "棠渡关了西门修缮。更鼓响过，守屋人周月琴听见有人从旧街方向敲三下，次日便有工人来请她交出“本来就归修缮所”的东门。",
+        "两天后，许成矩托人送来一只纸封。纸封从构件上的燕尾槽里退出，写“门在，人还”。总表却只列一件叫「棠渡前门」。"
+      ],
+      "keywords": [
+        "TD-12",
+        "燕尾槽",
+        "东门",
+        "西门"
+      ],
+      "links": [
+        {
+          "url": "https://zuo.tangdu.lh/shoot-list",
+          "label": "工前两门照片目录"
+        },
+        {
+          "url": "https://linli.tangdu.lh/knocks",
+          "label": "谁借西门敲梆"
+        }
+      ],
+      "media": {
+        "src": "/static/mystery/assets/art/zhenzhai-act-2.webp",
+        "alt": "老门构件的燕尾槽里露出折纸一角",
+        "caption": "附图 · 老门构件的燕尾槽里露出折纸一角。档案数值与文字以转录为准。"
+      }
+    },
+    {
+      "site": "zuo.tangdu.lh",
+      "id": "shoot-list",
+      "title": "工前两门照片目录",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "取景者站在渡口街上。东门拍了正面与下横档，西门只有正面。下横档贴着“工前”纸条，照片刊印后该角被裁去。"
+      ],
+      "table": {
+        "columns": [
+          "照片号",
+          "所摄",
+          "外观特征"
+        ],
+        "rows": [
+          [
+            "T07",
+            "东门下横档",
+            "三枚旧钉孔"
+          ],
+          [
+            "T12",
+            "西门正面",
+            "成对门环"
+          ],
+          [
+            "T16",
+            "新料展样",
+            "无钉孔"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "zuo.tangdu.lh",
+      "id": "crating",
+      "title": "拆件木箱表",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "白麻绳捆的是新样，蓝棉绳绑的是从东门拿下来的旧横档。两箱曾在西门阶对调过摆放，箱名未改。"
+      ],
+      "table": {
+        "columns": [
+          "木箱",
+          "绑带",
+          "构件暂号"
+        ],
+        "rows": [
+          [
+            "B-2",
+            "蓝棉绳",
+            "TD-12"
+          ],
+          [
+            "B-3",
+            "白麻绳",
+            "TD-15"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "gongshi.tangdu.lh",
+      "id": "joinery",
+      "title": "门料剖面对照页",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "公开图用一套轮廓描述两扇门。标注认为老槽不过是一道直槽，折纸由后来工人随手塞进。"
+      ],
+      "snapshot": {
+        "bannerText": "入库时纸本影印 · 以下保留原栏位",
+        "paragraphs": [
+          "纸本是许成矩收工当夜按两件分别画下的。旧槽内开外收，入口窄；新料是等宽直槽。纸封最里面一道折棱藏在窄口后，现场只有拆下旧件才能完整退出。"
+        ],
+        "table": {
+          "columns": [
+            "构件",
+            "开口形态",
+            "内壁"
+          ],
+          "rows": [
+            [
+              "B-2",
+              "燕尾槽",
+              "有积灰边"
+            ],
+            [
+              "B-3",
+              "直槽",
+              "新铲痕"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "site": "zuo.tangdu.lh",
+      "id": "pin-test",
+      "title": "旧钉孔灰痕照录",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "蓝绳箱中横档三处空孔，最靠门心一枚孔被划成方形。12 号照片是同日另一扇门的正面照。只有 07 号能看见这枚方孔。"
+      ]
+    },
+    {
+      "site": "zhi.tangdu.lh",
+      "id": "paper-handling",
+      "title": "街坊折简送还法",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "棠渡借出旧料时，受托人把承诺写在长纸上。纸背先见街号。先打开无字外折，再打开标日期的内折；靠纸心一行才是具体约定。"
+      ]
+    },
+    {
+      "site": "zuo.tangdu.lh",
+      "id": "fold",
+      "title": "退件纸封转录",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "现行摘要只保留第一层“棠渡前门”和第二层“冬收”。“收”字后注明为资产入收。"
+      ],
+      "keywords": [
+        "冬收",
+        "门在，人还"
+      ],
+      "snapshot": {
+        "bannerText": "入库时纸本影印 · 以下保留原栏位",
+        "paragraphs": [
+          "展开前：纸面写棠渡前门。第一折：冬收修料，落点东门后檐。第二折：旧横档请代保管，补完以原门归还。纸心注明原提交人为周月琴，收件方签名在另页。"
+        ],
+        "table": {
+          "columns": [
+            "纸层",
+            "见字"
+          ],
+          "rows": [
+            [
+              "封面",
+              "棠渡前门"
+            ],
+            [
+              "第一折",
+              "东门后檐"
+            ],
+            [
+              "第二折",
+              "代保管、原门归还"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "site": "zhi.tangdu.lh",
+      "id": "old-name",
+      "title": "棠渡街名地图边注",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "“前门”在旧街口旧指东门。渡口改到西侧后，游客爱把临水的西门叫前门。1996 年整理老屋档案仍按旧街名索引。"
+      ]
+    },
+    {
+      "site": "linli.tangdu.lh",
+      "id": "knocks",
+      "title": "谁借西门敲梆",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "周月琴写：最先是两下，停一下又听到一下；有个孩子在渡口学打。值夜人说守门签只登记“东西两门共用铃”。一位邻居记得那年渡口停航前有统一试梆。"
+      ],
+      "links": [
+        {
+          "url": "https://zuo.tangdu.lh/watch-boat",
+          "label": "停航前试梆单"
+        }
+      ]
+    },
+    {
+      "site": "zuo.tangdu.lh",
+      "id": "watch-boat",
+      "title": "停航前试梆单",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "停航广播暂停期间，夜班曾在西渡阶试木梆。最后一声是木梆收回时碰到台面。门房没有在记录里登记有人敲门。"
+      ],
+      "table": {
+        "columns": [
+          "时刻",
+          "地点",
+          "物件"
+        ],
+        "rows": [
+          [
+            "21:00",
+            "渡口机房",
+            "铜铃"
+          ],
+          [
+            "22:30",
+            "西渡阶",
+            "木梆"
+          ],
+          [
+            "23:10",
+            "东街",
+            "钥匙交回"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "zuo.tangdu.lh",
+      "id": "signatures",
+      "title": "代管领还簿",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "老件借出、交回各走一栏。旧件领出时须留下领件人姓名，不得用拆件班组名称代签。纸封记载的旧横档有对应借件条，归还栏当时留白。"
+      ],
+      "table": {
+        "columns": [
+          "件号",
+          "地点",
+          "领件人",
+          "归还栏"
+        ],
+        "rows": [
+          [
+            "TD-12",
+            "东门",
+            "许成矩",
+            "空白"
+          ],
+          [
+            "TD-15",
+            "展样",
+            "何平",
+            "已还"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "shoujian.tangdu.lh",
+      "id": "number-legend",
+      "title": "站内争议旧附件规则",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "临时移交表上有“回执”水印的收件件只在本复核站索引。在检索站输入 site 地址，继续查「冬收回执」。"
+      ],
+      "source": "仅站内索引：site:shoujian.tangdu.lh 冬收回执"
+    },
+    {
+      "site": "shoujian.tangdu.lh",
+      "id": "private-stub",
+      "title": "冬收回执 · 构件条",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "卷宗差异查件保留盖章页第二联。返还责任由领件人履行，接收单位是棠渡门房，不录资产归属，不以现值入账。纸封有磨穿一角，第二联补作证实用。"
+      ],
+      "keywords": [
+        "冬收回执",
+        "棠渡门房",
+        "第二联"
+      ],
+      "listed": false,
+      "index": "site"
+    },
+    {
+      "site": "zhi.tangdu.lh",
+      "id": "winter-list",
+      "title": "冬修例簿《收》和《还》",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "棠渡例账把代管木器暂时收在工棚，修成要按门归还。在“冬收修料”里，“收”用于领料入棚。若移交所有，另外记明让出人、接手人和对价。"
+      ]
+    },
+    {
+      "site": "gongshi.tangdu.lh",
+      "id": "field-map",
+      "title": "录入栏位映射单",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "清理时将“领件人”错填到“受让方”。封面只有笼统的前门称号时，网页将近年流行的西门俗称作优先匹配。"
+      ],
+      "table": {
+        "columns": [
+          "原栏",
+          "旧网站转写",
+          "检查决定"
+        ],
+        "rows": [
+          [
+            "领件人",
+            "受让方",
+            "回退"
+          ],
+          [
+            "棠渡前门",
+            "西门",
+            "须核旧图"
+          ],
+          [
+            "拆件时间",
+            "拆件时间",
+            "保留"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "linli.tangdu.lh",
+      "id": "zhou-interview",
+      "title": "周月琴复谈",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "她给人拆东门时答应先去嫂子家住几晚，等门装好再回来。拆下来的横档里有一线老灰。她怕拿抹布的人看不出那条线是当年的屋面高度。"
+      ]
+    },
+    {
+      "site": "zuo.tangdu.lh",
+      "id": "trial-fit",
+      "title": "回配现场见证单",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "只把识别相符的旧横档送回东门待核，西门新样件另行编号。监看单位不在本页评定物权。"
+      ],
+      "table": {
+        "columns": [
+          "回配件",
+          "对应门",
+          "验收办法"
+        ],
+        "rows": [
+          [
+            "TD-12",
+            "东门",
+            "原件归还"
+          ],
+          [
+            "TD-15",
+            "展样",
+            "归库"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "gongshi.tangdu.lh",
+      "id": "drafts",
+      "title": "门料台账三份修订",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "棠渡要求将“受让”恢复为代管，同时保留归还到门的编号。王工提议改成“去向待查”，被陆雨声挡下：归库和归门去的是两处。"
+      ],
+      "table": {
+        "columns": [
+          "版本",
+          "记录"
+        ],
+        "rows": [
+          [
+            "TD-A",
+            "西门转让"
+          ],
+          [
+            "TD-B",
+            "东门代管、归还原门"
+          ],
+          [
+            "TD-C",
+            "拆件去向待查"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "shoujian.tangdu.lh",
+      "id": "delivery-list",
+      "title": "跨地退件信封名记",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "许成矩家未拆的信封里夹着写给檀溪营造所的退件通知。信封上只写了檀溪来件 TX-33，并提到“横梁不跟户头走”。"
+      ]
+    },
+    {
+      "site": "zhi.tangdu.lh",
+      "id": "short-note",
+      "title": "纸封仓内照录附记",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "复核时，周月琴问以后游客还叫不叫得清东门。档案员把旧名写在史料一栏，把东门写在现址一栏。她看了两次，把椅子向屋门面转过去。"
+      ]
+    },
+    {
+      "site": "zuo.tangdu.lh",
+      "id": "return-runs",
+      "title": "拆件班两日回程票",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "修缮班交回两张短途车票。票 A-7 勾选“送到东门后檐”，票 A-9 只署“原处”。帐中两票都写「B 箱」，暂不能凭箱名知道哪一车送的是原构件。",
+        "包装员在派车时照旧保留绑带色。周月琴的门口没处停大车，票 A-7 特另记到街口后须步行卸件。西渡阶前的回程票无此附注。",
+        "据装箱单，若两张票都勾“还”，应先按绑带颜色核回构件，再从回配记录确认归门。"
+      ],
+      "table": {
+        "columns": [
+          "途票",
+          "绑带",
+          "交付"
+        ],
+        "rows": [
+          [
+            "A-7",
+            "蓝棉绳",
+            "东门后檐"
+          ],
+          [
+            "A-9",
+            "白麻绳",
+            "原处"
+          ],
+          [
+            "A-12",
+            "无绑带",
+            "工具寄库"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "shoujian.tangdu.lh",
+      "id": "closing-note",
+      "title": "结案附记 · 棠渡",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "许成矩收工时想把折简仍塞进旧燕尾槽。周月琴让他等等。她从桌脚下抽出一只饼干盒，请他把纸平放进去。",
+        "「屋里有人住着，纸就不用躲回门里去了。」"
+      ],
+      "requiresGate": "filed:receipt",
+      "listed": false,
+      "index": false,
+      "links": [
+        {
+          "url": "/mystery/zhenzhai/act-3/",
+          "label": "进入第三幕《换梁借户》"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "box",
+      "title": "确认拆件箱",
+      "intro": [
+        "按收存表确认 TD-12 装在哪箱，绑的什么绳。"
+      ],
+      "fields": [
+        {
+          "label": "木箱号",
+          "accept": [
+            "B-2"
+          ]
+        },
+        {
+          "label": "绑带",
+          "accept": [
+            "蓝棉绳"
+          ]
+        }
+      ],
+      "hints": [
+        "摆放地曾换过，颜色未换。"
+      ],
+      "receipt": [
+        "B-2 确认为旧料木箱。"
+      ],
+      "leads": [
+        {
+          "url": "https://zuo.tangdu.lh/crating",
+          "label": "拆件木箱表"
+        },
+        {
+          "url": "https://gongshi.tangdu.lh/transfer",
+          "label": "TD-12 门料移交件"
+        }
+      ]
+    },
+    {
+      "id": "photo",
+      "title": "找到旧构件原照",
+      "intro": [
+        "对照工前目录与灰痕，找出能辨认方孔的照片并确认原门。"
+      ],
+      "fields": [
+        {
+          "label": "照片号",
+          "accept": [
+            "T07"
+          ]
+        },
+        {
+          "label": "原门",
+          "accept": [
+            "东门"
+          ]
+        }
+      ],
+      "hints": [
+        "方孔在下横档。"
+      ],
+      "receipt": [
+        "旧料归东门证据成立。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:box",
+          "label": "确认拆件箱"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://zuo.tangdu.lh/shoot-list",
+          "label": "工前两门照片目录"
+        },
+        {
+          "url": "https://zuo.tangdu.lh/pin-test",
+          "label": "旧钉孔灰痕照录"
+        }
+      ]
+    },
+    {
+      "id": "mortise",
+      "title": "复核槽形",
+      "intro": [
+        "在同一页面切回纸本，辨认旧横档与展样的槽形。"
+      ],
+      "fields": [
+        {
+          "label": "旧横档",
+          "accept": [
+            "燕尾槽"
+          ]
+        },
+        {
+          "label": "展样",
+          "accept": [
+            "直槽"
+          ]
+        }
+      ],
+      "hints": [
+        "以工地原分件图为准。"
+      ],
+      "receipt": [
+        "两件构件分栏登记。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:photo",
+          "label": "找到旧构件原照"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://gongshi.tangdu.lh/joinery",
+          "label": "门料剖面对照页"
+        },
+        {
+          "url": "https://zuo.tangdu.lh/crating",
+          "label": "拆件木箱表"
+        }
+      ]
+    },
+    {
+      "id": "fold",
+      "title": "按顺序展开纸封",
+      "intro": [
+        "纸封第一折指向什么位置？第二折对归还有什么要求？"
+      ],
+      "fields": [
+        {
+          "label": "位置",
+          "accept": [
+            "东门后檐"
+          ]
+        },
+        {
+          "label": "归还办法",
+          "accept": [
+            "原门归还",
+            "归还原门"
+          ]
+        }
+      ],
+      "hints": [
+        "正面是地点简称。"
+      ],
+      "receipt": [
+        "纸心条款录入为原门归还。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:mortise",
+          "label": "复核槽形"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://zuo.tangdu.lh/fold",
+          "label": "退件纸封转录"
+        },
+        {
+          "url": "https://zhi.tangdu.lh/paper-handling",
+          "label": "街坊折简送还法"
+        },
+        {
+          "url": "https://zhi.tangdu.lh/old-name",
+          "label": "棠渡街名地图边注"
+        }
+      ]
+    },
+    {
+      "id": "knock",
+      "title": "核对夜间声源",
+      "intro": [
+        "找出对应两短一散声的夜间物品与地点。"
+      ],
+      "fields": [
+        {
+          "label": "地点",
+          "accept": [
+            "西渡阶"
+          ]
+        },
+        {
+          "label": "物件",
+          "accept": [
+            "木梆"
+          ]
+        }
+      ],
+      "hints": [
+        "停航前试梆单比发帖时间更可靠。"
+      ],
+      "receipt": [
+        "声源记录为西渡阶木梆。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:fold",
+          "label": "按顺序展开纸封"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://linli.tangdu.lh/knocks",
+          "label": "谁借西门敲梆"
+        },
+        {
+          "url": "https://zuo.tangdu.lh/watch-boat",
+          "label": "停航前试梆单"
+        }
+      ]
+    },
+    {
+      "id": "custody",
+      "title": "确定领还经手",
+      "intro": [
+        "旧件 TD-12 领件是谁？纸封内原提交人是谁？"
+      ],
+      "fields": [
+        {
+          "label": "领件人",
+          "accept": [
+            "许成矩"
+          ]
+        },
+        {
+          "label": "原提交人",
+          "accept": [
+            "周月琴"
+          ]
+        }
+      ],
+      "hints": [
+        "纸心和领还簿记的是两个角色。"
+      ],
+      "receipt": [
+        "纸封移交角色厘清。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:knock",
+          "label": "核对夜间声源"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://zuo.tangdu.lh/signatures",
+          "label": "代管领还簿"
+        },
+        {
+          "url": "https://zuo.tangdu.lh/fold",
+          "label": "退件纸封转录"
+        },
+        {
+          "url": "https://linli.tangdu.lh/zhou-interview",
+          "label": "周月琴复谈"
+        }
+      ]
+    },
+    {
+      "id": "stub",
+      "title": "在站内找回执",
+      "intro": [
+        "找到只进复核站索引的第二联，抄录接收单位。"
+      ],
+      "fields": [
+        {
+          "label": "接收单位",
+          "accept": [
+            "棠渡门房"
+          ]
+        }
+      ],
+      "hints": [
+        "旧附件规则提供站域及关键词。"
+      ],
+      "receipt": [
+        "接收单位核实。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:custody",
+          "label": "确定领还经手"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://shoujian.tangdu.lh/number-legend",
+          "label": "站内争议旧附件规则"
+        }
+      ]
+    },
+    {
+      "id": "term",
+      "title": "还原借修款性",
+      "intro": [
+        "旧账中的“冬收”具体对应哪类文书关系？“受让方”栏本从哪一栏转来？"
+      ],
+      "fields": [
+        {
+          "label": "关系",
+          "accept": [
+            "代保管",
+            "代管",
+            "借修"
+          ]
+        },
+        {
+          "label": "旧栏",
+          "accept": [
+            "领件人"
+          ]
+        }
+      ],
+      "hints": [
+        "单是收件没有让出人和对价。"
+      ],
+      "receipt": [
+        "错误受让栏废止。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:stub",
+          "label": "在站内找回执"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://zhi.tangdu.lh/winter-list",
+          "label": "冬修例簿《收》和《还》"
+        },
+        {
+          "url": "https://gongshi.tangdu.lh/field-map",
+          "label": "录入栏位映射单"
+        }
+      ]
+    },
+    {
+      "id": "return-site",
+      "title": "交回原门",
+      "intro": [
+        "由回程票上的绑带认出旧件所用的途票，随后按回配见证填写归还地点及办法。"
+      ],
+      "fields": [
+        {
+          "label": "对应门",
+          "accept": [
+            "东门"
+          ]
+        },
+        {
+          "label": "验收办法",
+          "accept": [
+            "原件归还",
+            "归还原件"
+          ]
+        },
+        {
+          "label": "旧横档使用的回程票",
+          "accept": [
+            "A-7"
+          ]
+        }
+      ],
+      "hints": [
+        "展样另行编号。"
+      ],
+      "receipt": [
+        "归还完成，空白归还栏补录本次见证。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:term",
+          "label": "还原借修款性"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://zuo.tangdu.lh/trial-fit",
+          "label": "回配现场见证单"
+        },
+        {
+          "url": "https://zhi.tangdu.lh/short-note",
+          "label": "纸封仓内照录附记"
+        },
+        {
+          "url": "https://zuo.tangdu.lh/return-runs",
+          "label": "拆件班两日回程票"
+        }
+      ]
+    },
+    {
+      "id": "revision",
+      "title": "撤回误配版本",
+      "intro": [
+        "选择保留原门和代管的新版本，抄录新来件。"
+      ],
+      "fields": [
+        {
+          "label": "版本",
+          "accept": [
+            "TD-B"
+          ]
+        },
+        {
+          "label": "外件号",
+          "accept": [
+            "TX-33"
+          ]
+        }
+      ],
+      "hints": [
+        "外封只提示下一案。"
+      ],
+      "receipt": [
+        "TD-B 已送公示，TX-33 归檀溪预收。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:return-site",
+          "label": "交回原门"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://gongshi.tangdu.lh/drafts",
+          "label": "门料台账三份修订"
+        },
+        {
+          "url": "https://shoujian.tangdu.lh/delivery-list",
+          "label": "跨地退件信封名记"
+        }
+      ]
+    }
+  ],
+  "conclusion": {
+    "title": "燕口藏简 · 汇总回执",
+    "intro": [
+      "汇总折简条款、原构件归门和修订公示。"
+    ],
+    "fields": [
+      {
+        "label": "旧构件",
+        "accept": [
+          "TD-12"
+        ]
+      },
+      {
+        "label": "对应门",
+        "accept": [
+          "东门"
+        ]
+      },
+      {
+        "label": "公示版本",
+        "accept": [
+          "TD-B"
+        ]
+      }
+    ],
+    "hints": [
+      "卷内的“前门”在归还栏必须落实到一扇门。"
+    ],
+    "receipt": [
+      "旧横档 TD-12 回东门。棠渡公布 TD-B，撤回“受让方”录入值，材料交接由周月琴见证，纸封仍随旧构件装匣。周月琴试开一次，门闩在原先擦亮的位置。",
+      "檀溪托人送来第二只封，封面只写：TX-33。纸心有一句「人不跟木走」。",
+      "本卷匠签：YK。"
+    ],
+    "id": "receipt",
+    "leads": [
+      {
+        "url": "https://zuo.tangdu.lh/trial-fit",
+        "label": "回配现场见证单"
+      },
+      {
+        "url": "https://gongshi.tangdu.lh/drafts",
+        "label": "门料台账三份修订"
+      },
+      {
+        "url": "https://zuo.tangdu.lh/fold",
+        "label": "退件纸封转录"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://shoujian.tangdu.lh/closing-note",
+        "label": "结案附记 · 棠渡",
+        "requiresGate": "filed:receipt"
+      }
+    ]
+  }
+}

@@ -190,6 +190,12 @@ def test_first_act_archived_pages_and_completion(browser, site_url):
     expect(page.get_by_text("2024 年 12 月 2 日", exact=False)).to_be_visible()
     page.reload(wait_until="networkidle")
     expect(page.get_by_role("button", name="返回现行版")).to_have_attribute("aria-pressed", "true")
+    _navigate(page, FEIYI + "doc-paper-nuo")
+    cropped_img = page.locator(".site-inst-photo-frame img")
+    expect(cropped_img).to_be_visible()
+    expect(page.locator(".site-inst-photo-frame")).to_contain_text("公开裁边缩略件（原册登记 12 人）")
+    assert cropped_img.evaluate("el => el.complete && el.naturalWidth > 0 && el.src.includes('troupe-1994-cropped.webp')")
+
     _navigate(page, FEIYI + "internal")
     page.get_by_label("职工工号", exact=False).fill("FY2018061")
     page.get_by_label("个人馆藏口令", exact=False).fill("cyq081561")
@@ -197,6 +203,19 @@ def test_first_act_archived_pages_and_completion(browser, site_url):
     expect(page.get_by_role("heading", name="1994 太平社合影", exact=False)).to_be_visible()
     page.locator("a[data-mystery-link$='/doc-paper-nuo']").click()
     expect(page.locator(".site-inst-photo-frame")).to_be_visible()
+    expect(page.locator(".site-inst-photo-frame")).to_contain_text("未裁切底片高清扫件（实见 13 人 · 右缘附记）")
+    uncut_img = page.locator(".site-inst-photo-frame img")
+    assert uncut_img.evaluate("el => el.complete && el.naturalWidth > 0 && el.src.includes('troupe-1994-uncut.webp')")
+
+    _navigate(page, BLOG)
+    avatar = page.locator(".site-blog-avatar")
+    expect(avatar).to_be_visible()
+    assert avatar.evaluate("el => el.complete && el.naturalWidth > 0 && el.src.includes('blog-avatar.webp')")
+
+    _navigate(page, "https://ziliaoguan.fengning.lh/photo-register")
+    evidence_img = page.locator("figure.arch-evidence-photo img")
+    expect(evidence_img).to_be_visible()
+    assert evidence_img.evaluate("el => el.complete && el.naturalWidth > 0")
 
     _navigate(page, "https://wy.huaianli.lh/notice/building7-demolition")
     page.get_by_role("button", name="历史版本").click()
@@ -402,18 +421,59 @@ def _assert_wheel_scrolls_reel_horizontally(page, route_label: str) -> None:
     assert after["scrollY"] == 0, f"Expected window.scrollY === 0 on {route_label}, got {after['scrollY']}"
 
 
+def _assert_reel_cards_images_and_no_large_svg(page, route_label: str, expected_img_count: int) -> None:
+    cards = page.locator("[data-reel-card]")
+    count = cards.count()
+    assert count > 0, f"No reel cards on {route_label}"
+    for idx in range(count):
+        card = cards.nth(idx)
+        card.scroll_into_view_if_needed()
+        imgs = card.locator("img")
+        for img_idx in range(imgs.count()):
+            img = imgs.nth(img_idx)
+            img.scroll_into_view_if_needed()
+            page.wait_for_function(
+                "(el) => el.complete && el.naturalWidth > 0",
+                arg=img.element_handle(),
+                timeout=8000,
+            )
+    stats = page.evaluate(
+        """() => {
+            const imgs = Array.from(document.querySelectorAll('[data-reel-card] img'));
+            const broken = imgs.filter(img => !img.complete || img.naturalWidth <= 0).map(img => img.getAttribute('src'));
+            const largeSvgs = Array.from(document.querySelectorAll('[data-reel-card] svg')).filter(svg => {
+                const r = svg.getBoundingClientRect();
+                return r.width > 120 && r.height > 120;
+            }).length;
+            return { totalImgs: imgs.length, broken, largeSvgs };
+        }"""
+    )
+    assert stats["totalImgs"] >= expected_img_count, f"Expected >= {expected_img_count} card images on {route_label}, got {stats}"
+    assert not stats["broken"], f"Broken card images on {route_label}: {stats['broken']}"
+    assert stats["largeSvgs"] == 0, f"Found large placeholder SVG inside cards on {route_label}: {stats['largeSvgs']}"
+
+
 def test_two_level_gallery_wheel_themes_and_responsive_layout(browser, site_url):
     desktop = browser.new_page(viewport={"width": 1440, "height": 900})
     desktop_errors = _attach_error_collectors(desktop)
     try:
         desktop.goto(site_url + "/mystery/", wait_until="networkidle")
         expect(desktop.locator('[data-mystery-level="hub"]')).to_have_count(1)
-        expect(desktop.locator(".hub-topbar-status")).to_contain_text("03 已开卷 / 01 筹备")
-        expect(desktop.locator("[data-reel-card]")).to_have_count(6)
+        expect(desktop.locator(".hub-topbar-status")).to_contain_text("05 已开卷")
+        expect(desktop.locator("[data-reel-card]")).to_have_count(7)
+        expect(desktop.locator(".reel-counter")).to_have_text("01 / 07")
         expect(desktop.get_by_role("link", name="大闰录", exact=False)).to_be_visible()
         expect(desktop.get_by_role("link", name="锁江志", exact=False)).to_be_visible()
         expect(desktop.get_by_role("link", name="十音簿", exact=False)).to_be_visible()
+        baiyao_link = desktop.get_by_role("link", name="百药图", exact=False)
+        expect(baiyao_link).to_be_visible()
+        expect(baiyao_link).to_have_attribute("href", "/mystery/baiyao/")
+        zhenzhai_link = desktop.get_by_role("link", name="进入镇宅经", exact=False)
+        expect(zhenzhai_link).to_be_visible()
+        expect(zhenzhai_link).to_have_attribute("href", "/mystery/zhenzhai/")
         expect(desktop.get_by_text("敬请期待", exact=True)).to_be_visible()
+        _assert_reel_cards_images_and_no_large_svg(desktop, "/mystery/", 5)
+        desktop.evaluate("document.querySelector('[data-horizontal-reel]').scrollLeft = 0")
         _assert_no_horizontal_overflow(desktop, "/mystery/", "1440x900")
         _assert_wheel_scrolls_reel_horizontally(desktop, "/mystery/")
 
@@ -443,6 +503,8 @@ def test_two_level_gallery_wheel_themes_and_responsive_layout(browser, site_url)
         ):
             expect(desktop.get_by_role("link", name=act_title, exact=False)).to_be_visible()
         expect(desktop.get_by_text("未完待续", exact=True)).to_be_visible()
+        _assert_reel_cards_images_and_no_large_svg(desktop, "/mystery/darun/", 6)
+        desktop.evaluate("document.querySelector('[data-horizontal-reel]').scrollLeft = 0")
         _assert_no_horizontal_overflow(desktop, "/mystery/darun/", "1440x900")
         _assert_wheel_scrolls_reel_horizontally(desktop, "/mystery/darun/")
 
@@ -471,6 +533,11 @@ def test_two_level_gallery_wheel_themes_and_responsive_layout(browser, site_url)
         expect(desktop).to_have_url(site_url + "/mystery/reading-room/")
         desktop.get_by_role("link", name="分卷目录").click()
         expect(desktop).to_have_url(site_url + "/mystery/darun/")
+
+        for gallery_path in ("/mystery/suojiang/", "/mystery/shiyin/", "/mystery/baiyao/"):
+            desktop.goto(site_url + gallery_path, wait_until="networkidle")
+            _assert_reel_cards_images_and_no_large_svg(desktop, gallery_path, 6)
+
         _assert_clean_page(desktop_errors, "mystery two-level desktop")
     finally:
         desktop.close()
@@ -479,10 +546,13 @@ def test_two_level_gallery_wheel_themes_and_responsive_layout(browser, site_url)
     mobile_errors = _attach_error_collectors(mobile)
     try:
         mobile.goto(site_url + "/mystery/", wait_until="networkidle")
-        expect(mobile.locator("[data-reel-card]")).to_have_count(6)
+        expect(mobile.locator("[data-reel-card]")).to_have_count(7)
+        expect(mobile.locator(".hub-topbar-status")).to_contain_text("05 已开卷")
+        expect(mobile.locator(".reel-counter")).to_have_text("01 / 07")
         expect(mobile.get_by_role("link", name="大闰录", exact=False)).to_be_visible()
         expect(mobile.get_by_role("link", name="锁江志", exact=False)).to_be_visible()
         expect(mobile.get_by_role("link", name="十音簿", exact=False)).to_be_visible()
+        expect(mobile.get_by_role("link", name="百药图", exact=False)).to_be_visible()
         expect(mobile.get_by_text("敬请期待", exact=True)).to_be_visible()
         _assert_no_horizontal_overflow(mobile, "/mystery/", "390x844")
 
@@ -499,6 +569,15 @@ def test_two_level_gallery_wheel_themes_and_responsive_layout(browser, site_url)
 def _assert_darun_reader_layout(page, selector, viewport):
     reader = page.locator("[data-viewport]")
     expect(reader.locator(selector).first).to_be_visible()
+    imgs = reader.locator("img")
+    for idx in range(imgs.count()):
+        el = imgs.nth(idx)
+        el.scroll_into_view_if_needed()
+        page.wait_for_function(
+            "(img) => img.complete && img.naturalWidth > 0",
+            arg=el.element_handle(),
+            timeout=8000,
+        )
     visible_text = reader.inner_text()
     assert not any(icon in visible_text for icon in ("⚠", "⏱")), page.url
     _assert_no_horizontal_overflow(page, page.url, viewport)

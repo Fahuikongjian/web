@@ -1,0 +1,1159 @@
+/* ==========================================================================
+   百药图 · 五幕本草标本画廊
+   Level 2 — 深松烟墨绿 × 药柜漆青 × 石青翡翠光晕 × 熏金铜戥子色 × 象牙宣纸缃 × 丹砂验签红
+   Pure offline CSS (zero external references, zero CDN fonts).
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+  overflow-x: clip;
+  background-color: #0A1410;
+  color: #F4ECE0;
+  font-family: var(--font-sans, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", sans-serif);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.baiyao-stage[data-mystery-level="baiyao"] {
+  --by-bg-pine: #0A1410;
+  --by-bg-cabinet: #10211A;
+  --by-bg-drawer: #0D1B15;
+  --by-bg-well: #060D0A;
+
+  --by-jade: #4AA884;
+  --by-jade-deep: #245B46;
+  --by-jade-soft: rgba(74, 168, 132, 0.16);
+
+  --by-brass: #D7AE62;
+  --by-brass-deep: #967335;
+  --by-brass-soft: rgba(215, 174, 98, 0.14);
+
+  --by-xuan: #F4ECE0;
+  --by-xuan-muted: #CFC4B2;
+  --by-xuan-dim: #8D8B7E;
+
+  --by-cinnabar: #B84436;
+  --by-cinnabar-bright: #D15849;
+  --by-cinnabar-soft: rgba(184, 68, 54, 0.24);
+
+  --by-hairline: rgba(74, 168, 132, 0.34);
+  --by-brass-line: rgba(215, 174, 98, 0.38);
+
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  height: 100dvh;
+  min-height: 540px;
+  display: grid;
+  grid-template-rows: 64px minmax(0, 1fr) 64px;
+  overflow: hidden;
+  background: var(--by-bg-pine);
+  color: var(--by-xuan);
+  isolation: isolate;
+}
+
+/* --------------------------------------------------------------------------
+   Pure-CSS Pine-Soot Cabinet Depth & Rotating Botanical Dial
+   -------------------------------------------------------------------------- */
+.baiyao-backdrop {
+  position: fixed;
+  inset: 0;
+  overflow: clip;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.baiyao-cabinet-depth {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      ellipse 68% 54% at 50% 48%,
+      rgba(16, 33, 26, 0.94) 0%,
+      rgba(10, 20, 16, 0.97) 58%,
+      #060D0A 100%
+    ),
+    radial-gradient(
+      ellipse 52% 28% at 50% 0%,
+      rgba(74, 168, 132, 0.13) 0%,
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse 42% 22% at 84% 88%,
+      rgba(215, 174, 98, 0.08) 0%,
+      transparent 72%
+    );
+}
+
+/* Apothecary hundred-drawer (百子柜) subtle lattice */
+.baiyao-apothecary-grid {
+  position: absolute;
+  inset: 0;
+  background:
+    repeating-linear-gradient(
+      0deg,
+      rgba(74, 168, 132, 0.032) 0 1px,
+      transparent 1px 64px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(215, 174, 98, 0.024) 0 1px,
+      transparent 1px 96px
+    );
+}
+
+.baiyao-botanical-dial {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(86vmin, 740px);
+  height: min(86vmin, 740px);
+  transform: translate(-50%, -50%);
+  opacity: 0.24;
+}
+
+.by-dial-outer {
+  transform-origin: 320px 320px;
+  animation: by-spin-cw 160s linear infinite;
+}
+
+.by-dial-inner {
+  transform-origin: 320px 320px;
+  animation: by-spin-ccw 112s linear infinite;
+}
+
+@keyframes by-spin-cw {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes by-spin-ccw {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Top Imperial Apothecary Cabinet Navigation Bar
+   -------------------------------------------------------------------------- */
+.baiyao-topbar {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 0 36px;
+  min-width: 0;
+  border-bottom: 1px solid var(--by-hairline);
+  background-image: linear-gradient(
+    180deg,
+    rgba(10, 20, 16, 0.96) 0%,
+    rgba(16, 33, 26, 0.9) 100%
+  );
+  box-shadow: 0 1px 0 rgba(215, 174, 98, 0.18);
+}
+
+.by-breadcrumbs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  min-width: 0;
+}
+
+.by-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 4px 12px;
+  border-radius: 4px;
+  border: 1px solid rgba(74, 168, 132, 0.42);
+  background: rgba(16, 33, 26, 0.72);
+  color: var(--by-xuan-muted);
+  font-size: 0.84rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    color var(--transition-fast, 150ms ease),
+    border-color var(--transition-fast, 150ms ease),
+    background-color var(--transition-fast, 150ms ease);
+}
+
+.by-back-link:hover {
+  color: var(--by-xuan);
+  border-color: var(--by-brass);
+  background: rgba(36, 91, 70, 0.56);
+}
+
+.by-back-link:focus-visible {
+  outline: 2px solid var(--by-brass);
+  outline-offset: 2px;
+}
+
+.by-crumb-sep {
+  color: var(--by-jade);
+  font-size: 0.76rem;
+  line-height: 1;
+}
+
+.by-crumb-slash {
+  color: var(--by-xuan-dim);
+  font-size: 0.9rem;
+}
+
+.by-topbar-title {
+  margin: 0;
+  font-family: var(--font-serif, "Songti SC", Georgia, serif);
+  font-size: 1.14rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--by-xuan);
+  white-space: nowrap;
+}
+
+.by-topbar-meta {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.by-archive-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border: 1px solid var(--by-brass-line);
+  border-radius: 4px;
+  background: var(--by-bg-well);
+  color: var(--by-brass);
+  font-family: var(--font-mono, Consolas, monospace);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  white-space: nowrap;
+}
+
+/* --------------------------------------------------------------------------
+   Horizontal Apothecary Specimen-Drawer Track
+   -------------------------------------------------------------------------- */
+.baiyao-reel[data-horizontal-reel] {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 26px;
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  padding-left: 44px;
+  padding-right: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  cursor: grab;
+}
+
+.baiyao-reel[data-horizontal-reel]::-webkit-scrollbar {
+  display: none;
+}
+
+.baiyao-reel[data-horizontal-reel]::after {
+  content: "";
+  flex: 0 0 24px;
+  height: 1px;
+  pointer-events: none;
+}
+
+/* --------------------------------------------------------------------------
+   Horizontal Herbarium Drawer Card Geometry
+   百子柜抽屉铜环镶框 + 左页腊叶本草标本贴页 + 右页药签行楷栏
+   Distinct bodyBg (#0A1410), borderColor (jade), borderRadius (6px 18px 6px 18px)
+   -------------------------------------------------------------------------- */
+.by-card {
+  position: relative;
+  flex: 0 0 560px;
+  width: 560px;
+  height: min(392px, calc(100dvh - 196px));
+  min-height: 364px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 6px 18px 6px 18px;
+  border: 1px solid rgba(74, 168, 132, 0.52);
+  background-color: var(--by-bg-cabinet);
+  background-image:
+    radial-gradient(circle at 22% 28%, rgba(74, 168, 132, 0.14), transparent 54%),
+    linear-gradient(156deg, #132820 0%, #0D1D17 52%, #091410 100%);
+  box-shadow:
+    inset 0 0 0 5px var(--by-bg-pine),
+    inset 0 0 0 6px rgba(215, 174, 98, 0.26),
+    0 24px 48px -14px rgba(0, 0, 0, 0.85);
+  overflow: hidden;
+  transition:
+    transform var(--transition-base, 220ms ease),
+    border-color var(--transition-base, 220ms ease),
+    box-shadow var(--transition-base, 220ms ease);
+}
+
+.by-card.is-active {
+  border-color: var(--by-brass);
+  box-shadow:
+    inset 0 0 0 5px var(--by-bg-pine),
+    inset 0 0 0 6px rgba(74, 168, 132, 0.44),
+    0 28px 56px -12px rgba(0, 0, 0, 0.9),
+    0 0 28px -8px rgba(74, 168, 132, 0.26);
+}
+
+@media (hover: hover) {
+  .by-card--act:hover {
+    transform: translateY(-4px);
+    border-color: var(--by-xuan);
+  }
+}
+
+.by-card-link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.by-card-link:focus-visible {
+  outline: 2px solid var(--by-brass);
+  outline-offset: -3px;
+}
+
+/* Apothecary Drawer Front Header with Brass Ring Pull */
+.by-drawer-crown {
+  flex: 0 0 46px;
+  height: 46px;
+  margin: 6px 6px 0;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-radius: 4px 12px 0 0;
+  border-bottom: 1px solid rgba(215, 174, 98, 0.34);
+  background: linear-gradient(
+    180deg,
+    rgba(215, 174, 98, 0.14) 0%,
+    rgba(16, 33, 26, 0.9) 100%
+  );
+  box-shadow: 0 2px 0 rgba(74, 168, 132, 0.2);
+}
+
+.by-card-vol {
+  font-family: var(--font-mono, Consolas, monospace);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--by-brass);
+}
+
+.by-brass-ring {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.92;
+  transition: transform var(--transition-base, 220ms ease);
+}
+
+@media (hover: hover) {
+  .by-card--act:hover .by-brass-ring {
+    transform: translateY(1px) scale(1.04);
+  }
+}
+
+.by-card-pillar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 10px;
+  border: 1px solid rgba(184, 68, 54, 0.8);
+  border-radius: 3px;
+  background: var(--by-cinnabar-soft);
+  color: var(--by-xuan);
+  font-family: var(--font-serif, "Songti SC", Georgia, serif);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+}
+
+/* Two-Page Specimen Spread */
+.by-folio-spread {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  margin: 0 6px 6px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  gap: 18px;
+  background: linear-gradient(
+    90deg,
+    rgba(6, 13, 10, 0.32) 0%,
+    rgba(16, 33, 26, 0.18) 49%,
+    rgba(244, 236, 224, 0.03) 50%,
+    rgba(10, 20, 16, 0.35) 100%
+  );
+}
+
+/* Subtle vertical binding stitch down the center spread */
+.by-folio-spread::before {
+  content: "";
+  position: absolute;
+  top: 14px;
+  bottom: 14px;
+  left: 277px;
+  width: 1px;
+  background: repeating-linear-gradient(
+    180deg,
+    rgba(215, 174, 98, 0.34) 0 6px,
+    transparent 6px 12px
+  );
+  pointer-events: none;
+}
+
+/* Left Page: Mounted Herbarium Specimen Plate (AI Artwork Frame) */
+.by-specimen-plate {
+  position: relative;
+  flex: 0 0 250px;
+  width: 250px;
+  margin: 0;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  border-radius: 4px;
+  border: 1px solid rgba(215, 174, 98, 0.34);
+  background:
+    linear-gradient(
+      90deg,
+      rgba(215, 174, 98, 0.24) 0 1px,
+      transparent 1px
+    ) 10px calc(100% - 48px) / 100% 7px repeat-x,
+    linear-gradient(
+      165deg,
+      rgba(244, 236, 224, 0.08) 0%,
+      rgba(6, 13, 10, 0.86) 100%
+    );
+  box-shadow:
+    inset 0 0 0 1px rgba(74, 168, 132, 0.18),
+    0 8px 18px -6px rgba(0, 0, 0, 0.72);
+}
+
+/* Herbarium mm-scale bar between photo and label */
+.by-specimen-plate::after {
+  content: "";
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 48px;
+  height: 10px;
+  border-top: 1px solid rgba(74, 168, 132, 0.36);
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(215, 174, 98, 0.48) 0 1px,
+      transparent 1px 10px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(74, 168, 132, 0.28) 0 1px,
+      transparent 1px 5px
+    );
+  opacity: 0.78;
+  pointer-events: none;
+}
+
+.by-plate-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 2px;
+  border: 1px solid rgba(215, 174, 98, 0.44);
+  background: var(--by-bg-well);
+}
+
+.by-specimen-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: contrast(1.03) saturate(0.96);
+  transition: transform var(--transition-base, 220ms ease), filter var(--transition-base, 220ms ease);
+}
+
+@media (hover: hover) {
+  .by-card--act:hover .by-specimen-photo {
+    transform: scale(1.035);
+    filter: contrast(1.06) saturate(1.02);
+  }
+}
+
+/* Corner herbarium paper mounting strips */
+.by-plate-tape {
+  position: absolute;
+  width: 22px;
+  height: 8px;
+  background: rgba(244, 236, 224, 0.62);
+  border: 1px solid rgba(215, 174, 98, 0.72);
+  pointer-events: none;
+}
+
+.by-plate-tape--tl {
+  top: 4px;
+  left: -5px;
+  transform: rotate(-34deg);
+}
+
+.by-plate-tape--br {
+  bottom: 4px;
+  right: -5px;
+  transform: rotate(-34deg);
+}
+
+.by-plate-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 2px;
+  border: 1px dashed rgba(74, 168, 132, 0.34);
+  background: rgba(6, 13, 10, 0.72);
+  font-family: var(--font-mono, Consolas, monospace);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+}
+
+.by-plate-code {
+  color: var(--by-brass);
+}
+
+.by-plate-site {
+  color: var(--by-jade);
+  font-family: var(--font-serif, "Songti SC", Georgia, serif);
+  font-weight: 600;
+}
+
+/* Right Page: Medicine-Slip Column (药签行楷栏) */
+.by-slip-column {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 0;
+  padding: 2px 4px 2px 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.by-slip-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+.by-slip-seal {
+  flex: 0 0 auto;
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  border-radius: 3px;
+  border: 1px solid var(--by-cinnabar-bright);
+  background: var(--by-cinnabar);
+  color: var(--by-xuan);
+  font-family: var(--font-serif, "Songti SC", Georgia, serif);
+  font-size: 0.74rem;
+  font-weight: 700;
+  box-shadow: 0 2px 6px rgba(184, 68, 54, 0.35);
+}
+
+.by-card-locality {
+  margin: 0;
+  font-size: 0.74rem;
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: 0.05em;
+  color: var(--by-jade);
+}
+
+.by-card-title {
+  margin: 0;
+  font-family: var(--font-serif, "Songti SC", Georgia, serif);
+  font-size: clamp(1.2rem, 1.5vw, 1.42rem);
+  font-weight: 700;
+  line-height: 1.28;
+  letter-spacing: 0.06em;
+  color: var(--by-xuan);
+}
+
+.by-card-rule {
+  position: relative;
+  width: 100%;
+  height: 10px;
+  margin: 9px 0 10px;
+  display: flex;
+  align-items: center;
+}
+
+.by-card-rule::before {
+  content: "";
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(215, 174, 98, 0.76) 0%,
+    rgba(74, 168, 132, 0.45) 58%,
+    transparent 100%
+  );
+}
+
+.by-card-rule span {
+  position: absolute;
+  left: 0;
+  width: 6px;
+  height: 6px;
+  transform: rotate(45deg);
+  background: var(--by-jade);
+  border: 1px solid var(--by-brass);
+}
+
+.by-card-synopsis {
+  margin: 0 0 auto;
+  font-size: 0.84rem;
+  line-height: 1.65;
+  color: var(--by-xuan-muted);
+}
+
+.by-card-case {
+  width: 100%;
+  margin: 10px 0 0;
+  padding-top: 8px;
+  border-top: 1px dashed rgba(215, 174, 98, 0.28);
+  font-family: var(--font-mono, Consolas, monospace);
+  font-size: 0.69rem;
+  letter-spacing: 0.05em;
+  color: var(--by-xuan-dim);
+}
+
+.by-card-cta {
+  margin-top: 10px;
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 4px;
+  border: 1px solid rgba(74, 168, 132, 0.58);
+  background: rgba(36, 91, 70, 0.34);
+  color: var(--by-xuan);
+  font-family: var(--font-serif, "Songti SC", Georgia, serif);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  transition:
+    background var(--transition-fast, 150ms ease),
+    color var(--transition-fast, 150ms ease),
+    border-color var(--transition-fast, 150ms ease),
+    box-shadow var(--transition-fast, 150ms ease);
+}
+
+@media (hover: hover) {
+  .by-card--act:hover .by-card-cta {
+    border-color: var(--by-xuan);
+    background: linear-gradient(135deg, #F4ECE0 0%, #D7AE62 100%);
+    color: #0A1410;
+    box-shadow: 0 0 20px rgba(215, 174, 98, 0.35);
+  }
+}
+
+.by-card-link:focus-visible .by-card-cta,
+.by-card-link:active .by-card-cta {
+  border-color: var(--by-xuan);
+  background: linear-gradient(135deg, #F4ECE0 0%, #D7AE62 100%);
+  color: #0A1410;
+  box-shadow: 0 0 20px rgba(215, 174, 98, 0.35);
+}
+
+/* --------------------------------------------------------------------------
+   Card 6: Sealed Continuation & Reading Room Entry (未完待续 · 封匣)
+   -------------------------------------------------------------------------- */
+.by-card--sealed {
+  flex: 0 0 536px;
+  width: 536px;
+  border-color: rgba(184, 68, 54, 0.68);
+  background-image:
+    radial-gradient(circle at 24% 26%, rgba(184, 68, 54, 0.18), transparent 56%),
+    linear-gradient(160deg, #16221C 0%, #0D1813 55%, #070F0C 100%);
+}
+
+.by-drawer-crown--sealed {
+  background: repeating-linear-gradient(
+    -45deg,
+    rgba(184, 68, 54, 0.22) 0 8px,
+    rgba(215, 174, 98, 0.07) 8px 16px
+  );
+  border-bottom-color: rgba(184, 68, 54, 0.45);
+}
+
+.by-card--sealed .by-card-pillar {
+  border-color: var(--by-brass);
+  background: rgba(16, 33, 26, 0.84);
+  color: var(--by-brass);
+}
+
+.by-specimen-plate--sealed {
+  flex: 0 0 232px;
+  width: 232px;
+  border-style: dashed;
+  border-color: rgba(184, 68, 54, 0.52);
+}
+
+.by-card--sealed .by-folio-spread::before {
+  left: 259px;
+}
+
+.by-plate-seal-band {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  padding: 2px 7px;
+  border: 1px solid rgba(215, 174, 98, 0.72);
+  border-radius: 2px;
+  background: rgba(184, 68, 54, 0.88);
+  color: var(--by-xuan);
+  font-family: var(--font-serif, "Songti SC", Georgia, serif);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.by-slip-seal--muted {
+  border-color: var(--by-brass);
+  background: rgba(36, 91, 70, 0.85);
+}
+
+.by-slip-column--sealed {
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+
+.by-card--sealed .by-card-title {
+  font-size: 1.08rem;
+  line-height: 1.38;
+  margin-bottom: 8px;
+}
+
+.by-sealed-note {
+  margin: 0 0 12px;
+  font-size: 0.81rem;
+  line-height: 1.58;
+  color: var(--by-xuan-muted);
+}
+
+.by-continuation {
+  width: 100%;
+  margin-top: auto;
+  text-align: left;
+}
+
+.by-continuation-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 42px;
+  padding: 8px 12px;
+  border: 1px solid rgba(215, 174, 98, 0.52);
+  border-radius: 4px;
+  background: linear-gradient(
+    180deg,
+    rgba(36, 91, 70, 0.44) 0%,
+    rgba(6, 13, 10, 0.92) 100%
+  );
+  color: var(--by-xuan);
+  cursor: pointer;
+  list-style: none;
+  transition:
+    border-color var(--transition-fast, 150ms ease),
+    background-color var(--transition-fast, 150ms ease);
+}
+
+.by-continuation-summary::-webkit-details-marker {
+  display: none;
+}
+
+.by-continuation-summary:hover {
+  border-color: var(--by-xuan);
+}
+
+.by-continuation-summary:focus-visible {
+  outline: 2px solid var(--by-brass);
+  outline-offset: 2px;
+}
+
+.by-continuation-title {
+  font-family: var(--font-serif, "Songti SC", Georgia, serif);
+  font-size: 0.96rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--by-xuan);
+}
+
+.by-continuation-action {
+  padding: 2px 8px;
+  border: 1px solid rgba(215, 174, 98, 0.52);
+  border-radius: 3px;
+  color: var(--by-brass);
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+}
+
+.by-continuation[open] .by-continuation-action {
+  border-color: var(--by-xuan);
+  background: var(--by-cinnabar);
+  color: var(--by-xuan);
+}
+
+.by-continuation-copy {
+  margin: 8px 0 0;
+  padding: 10px 11px;
+  border: 1px dashed rgba(74, 168, 132, 0.58);
+  border-radius: 4px;
+  background: rgba(6, 13, 10, 0.94);
+  font-size: 0.79rem;
+  line-height: 1.58;
+  color: var(--by-xuan-muted);
+}
+
+.by-continuation-copy a {
+  color: var(--by-brass);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.by-continuation-copy a:hover {
+  color: var(--by-xuan);
+}
+
+.by-continuation-copy a:focus-visible {
+  outline: 2px solid var(--by-brass);
+  outline-offset: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   Bottom Apothecary Stage HUD
+   -------------------------------------------------------------------------- */
+.reel-hud {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 0 36px;
+  min-width: 0;
+  border-top: 1px solid var(--by-hairline);
+  background: linear-gradient(
+    0deg,
+    rgba(10, 20, 16, 0.96) 0%,
+    rgba(16, 33, 26, 0.88) 100%
+  );
+}
+
+.by-colophon {
+  margin: 0;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  color: var(--by-xuan-dim);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.reel-controls {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.reel-counter {
+  font-family: var(--font-mono, Consolas, monospace);
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.08em;
+  color: var(--by-xuan);
+  min-width: 58px;
+}
+
+.reel-progress-track {
+  position: relative;
+  width: clamp(96px, 16vw, 220px);
+  height: 3px;
+  border-radius: 999px;
+  background: rgba(74, 168, 132, 0.24);
+  overflow: hidden;
+}
+
+.reel-progress-fill {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #B84436 0%, #4AA884 52%, #D7AE62 100%);
+  transform-origin: left center;
+  transform: scaleX(0.1667);
+  will-change: transform;
+}
+
+.reel-buttons {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.reel-nav-btn {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid rgba(74, 168, 132, 0.5);
+  border-radius: 50%;
+  background: rgba(6, 13, 10, 0.88);
+  color: var(--by-xuan);
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast, 150ms ease),
+    border-color var(--transition-fast, 150ms ease),
+    color var(--transition-fast, 150ms ease),
+    opacity var(--transition-fast, 150ms ease);
+}
+
+.reel-nav-btn:hover:not(:disabled):not(.disabled) {
+  border-color: var(--by-brass);
+  background: rgba(36, 91, 70, 0.58);
+  color: var(--by-brass);
+}
+
+.reel-nav-btn:focus-visible {
+  outline: 2px solid var(--by-brass);
+  outline-offset: 2px;
+}
+
+.reel-nav-btn:disabled,
+.reel-nav-btn.disabled {
+  opacity: 0.34;
+  cursor: not-allowed;
+}
+
+/* --------------------------------------------------------------------------
+   Mobile & Narrow Viewport Horizontal Reel (<= 959px, e.g. 390x844)
+   Stacks specimen photo above medicine-slip column inside each horizontal card
+   -------------------------------------------------------------------------- */
+@media (max-width: 959px) {
+  .baiyao-stage[data-mystery-level="baiyao"] {
+    height: auto;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: visible;
+    overflow-x: clip;
+  }
+
+  .baiyao-botanical-dial {
+    width: min(84vw, 340px);
+    height: min(84vw, 340px);
+    opacity: 0.2;
+  }
+
+  .baiyao-topbar {
+    min-height: 52px;
+    padding: 10px 16px;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+  }
+
+  .by-breadcrumbs {
+    flex: 1 1 auto;
+    gap: 6px 8px;
+  }
+
+  .by-back-link {
+    min-height: 34px;
+    padding: 4px 10px;
+    font-size: 0.78rem;
+  }
+
+  .by-topbar-title {
+    font-size: 1rem;
+    letter-spacing: 0.08em;
+  }
+
+  .by-archive-badge {
+    font-size: 0.66rem;
+    padding: 3px 9px;
+  }
+
+  .baiyao-reel[data-horizontal-reel] {
+    flex: 1 1 auto;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 0 18px 20px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .baiyao-reel[data-horizontal-reel]::after {
+    flex: 0 0 4px;
+  }
+
+  .by-card,
+  .by-card--sealed {
+    flex: 0 0 min(334px, calc(100vw - 40px));
+    width: min(334px, calc(100vw - 40px));
+    height: auto;
+    min-height: 492px;
+  }
+
+  .by-drawer-crown {
+    height: 42px;
+    flex-basis: 42px;
+    padding: 0 12px;
+  }
+
+  .by-folio-spread {
+    flex-direction: column;
+    gap: 12px;
+    padding: 12px 14px 14px;
+    background: linear-gradient(
+      180deg,
+      rgba(6, 13, 10, 0.3) 0%,
+      rgba(16, 33, 26, 0.16) 44%,
+      rgba(10, 20, 16, 0.35) 100%
+    );
+  }
+
+  .by-folio-spread::before {
+    display: none;
+  }
+
+  .by-specimen-plate,
+  .by-specimen-plate--sealed {
+    flex: 0 0 auto;
+    width: 100%;
+    padding: 8px;
+  }
+
+  .by-specimen-plate::after {
+    display: none;
+  }
+
+  .by-plate-frame {
+    aspect-ratio: 16 / 10;
+  }
+
+  .by-slip-column {
+    padding: 0 2px;
+  }
+
+  .by-slip-column--sealed {
+    overflow-y: visible;
+  }
+
+  .by-card-title {
+    font-size: 1.18rem;
+  }
+
+  .by-card--sealed .by-card-title {
+    font-size: 1.04rem;
+  }
+
+  .reel-hud {
+    flex-wrap: wrap;
+    gap: 10px 12px;
+    padding: 10px 16px 14px;
+  }
+
+  .reel-controls {
+    order: 1;
+    width: 100%;
+    margin-left: 0;
+    justify-content: space-between;
+  }
+
+  .reel-progress-track {
+    flex: 1 1 auto;
+    width: auto;
+  }
+
+  .reel-nav-btn {
+    width: 40px;
+    height: 40px;
+  }
+
+  .by-colophon {
+    order: 2;
+    width: 100%;
+    text-align: center;
+    font-size: 0.7rem;
+    white-space: normal;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Reduced Motion
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .by-dial-outer,
+  .by-dial-inner {
+    animation: none;
+  }
+
+  .by-card,
+  .by-brass-ring,
+  .by-specimen-photo,
+  .by-card-cta,
+  .by-back-link,
+  .by-continuation-summary,
+  .reel-nav-btn {
+    transition: none;
+  }
+}

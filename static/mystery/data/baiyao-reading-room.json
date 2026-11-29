@@ -1,0 +1,81 @@
+{
+  "caseId": "CASE-BY-00",
+  "storageKey": "baiyao_save_v1_finale",
+  "homeUrl": "https://yaoqian.baiyao.lh/",
+  "seriesKey": "baiyao",
+  "archiveBrand": "百药图本草档案",
+  "snapshotButtonLabels": {
+    "enter": "切至原始药方",
+    "exit": "返回现行抄本"
+  },
+  "dossierUrl": "/static/mystery/data/baiyao-finale-dossier.json",
+  "robots": "noindex",
+  "records": [],
+  "sites": [
+    {
+      "domain": "yaoqian.baiyao.lh",
+      "title": "百药旧网 · 五卷药签合验",
+      "heading": "五卷本草药签合验",
+      "style": "directory",
+      "strap": "百药图本草档案 · 五地验签总汇",
+      "intro": [
+        "自青芝坪错方坪起，经百草溪灰火坊、药王谷庙市、崇宁县医院暗柜账，至省本草标本所终勘封柜，五卷结案回执末行各留一枚二字本草验签。五签相合，方可启封《百药总录 · 本草正源密档》。",
+        "请按第一幕至第五幕的先后次序，逐格填入各卷回执所载之本草验签。"
+      ],
+      "nav": [],
+      "footer": "百药图本草档案",
+      "kind": "entry"
+    }
+  ],
+  "entry": {
+    "id": "collate-herb",
+    "title": "五卷本草药签合验",
+    "intro": [
+      "请依青芝坪、百草溪、药王谷、崇宁县医院、省本草标本所之次序，抄录五卷结案回执末行的大写验签。"
+    ],
+    "fields": [
+      {
+        "label": "第一幕本草验签（青芝坪 · 错方坪）",
+        "accept": [
+          "QZ"
+        ]
+      },
+      {
+        "label": "第二幕本草验签（百草溪 · 灰火坊）",
+        "accept": [
+          "PZ"
+        ]
+      },
+      {
+        "label": "第三幕本草验签（药王谷 · 药王庙会）",
+        "accept": [
+          "YW"
+        ]
+      },
+      {
+        "label": "第四幕本草验签（崇宁县医院 · 暗柜账）",
+        "accept": [
+          "YG"
+        ]
+      },
+      {
+        "label": "第五幕本草验签（省本草标本所 · 标本所）",
+        "accept": [
+          "BB"
+        ]
+      }
+    ],
+    "hints": [
+      "每卷结案回执末句均以「本卷本草验签：」起首，后接两位大写字母。"
+    ],
+    "receipt": [
+      "五卷本草验签（QZ、PZ、YW、YG、BB）合验无讹，省本草标本所恒温标本柜 09 号封条已核对开启，《百药总录 · 本草正源密档》现已调出。"
+    ],
+    "links": [
+      {
+        "url": "https://zonglu.baiyao.lh/",
+        "label": "百药总录 · 本草正源密档"
+      }
+    ]
+  }
+}

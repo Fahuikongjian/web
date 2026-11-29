@@ -162,12 +162,14 @@ def test_shiyin_data_integrity_and_solvability_gate(dossiers):
     for volume in range(1, 6):
         data = _case(dossiers, volume)
         assert data["storageKey"] == f"shiyin_save_v1_ch{volume:02}"
-        assert len(data["checks"]) == 6
+        assert len(data["records"]) >= 32
+        assert len(data["checks"]) == 10
         assert any(record.get("index") == "site" for record in data["records"])
         assert any(record.get("snapshot") for record in data["records"])
         assert any(SHIYIN_SOURCE in (record.get("source") or "") for record in data["records"])
         assert f"本卷工尺音签：{SLIPS[volume - 1]}。" in data["conclusion"]["receipt"][-1]
-    assert len(finale["checks"]) == 4
+    assert len(finale["records"]) >= 20
+    assert len(finale["checks"]) == 6
     assert any(record.get("snapshot") for record in finale["records"])
     assert any(SHIYIN_SOURCE in (record.get("source") or "") for record in finale["records"])
     assert FINISH in "\n".join(_strings(finale["conclusion"]))
@@ -196,12 +198,13 @@ def test_shiyin_two_level_gallery_and_theme(open_page, site_url):
     page = open_page(1440, 900)
     errors = _attach_error_collectors(page)
     page.goto(site_url + "/mystery/", wait_until="networkidle")
-    expect(page.locator("[data-reel-card]")).to_have_count(6)
-    expect(page.locator(".hub-topbar-status")).to_contain_text("03 已开卷 / 01 筹备")
-    cards = page.locator("[data-reel-card]")
-    veiled = cards.filter(has_text="百药图")
-    expect(veiled).to_be_visible()
-    expect(veiled.locator("a[href]")).to_have_count(0)
+    expect(page.locator("[data-reel-card]")).to_have_count(7)
+    expect(page.locator(".hub-topbar-status")).to_contain_text("05 已开卷")
+    expect(page.locator(".reel-counter")).to_have_text("01 / 07")
+    expect(page.get_by_role("link", name="百药图", exact=False)).to_be_visible()
+    expect(page.get_by_role("link", name="进入镇宅经", exact=False)).to_have_attribute(
+        "href", "/mystery/zhenzhai/"
+    )
     hub = _theme(page)
 
     page.get_by_role("link", name="十音簿", exact=False).click()
@@ -316,7 +319,7 @@ def _walk_act(page, base: str, volume: int, data: dict, *, reload: bool = False,
     link.click()
     expect(page.locator(".archive-document")).to_contain_text(keyword)
 
-    # Complete all 6 checks + conclusion
+    # Complete all 10 checks + conclusion
     review_base = _review_base(data)
     _navigate(page, review_base + data["checks"][0]["id"])
     for index, work in enumerate(data["checks"]):

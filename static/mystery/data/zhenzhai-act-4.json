@@ -1,0 +1,1156 @@
+{
+  "snapshotButtonLabels": {
+    "enter": "调阅纸本影印",
+    "exit": "返回公开转录"
+  },
+  "seriesKey": "zhenzhai",
+  "archiveBrand": "镇宅经营造档案",
+  "caseId": "CASE-ZJ-04",
+  "storageKey": "zhenzhai_save_v1_ch04",
+  "homeUrl": "https://index.mingxi.lh/",
+  "search": {
+    "domain": "search.zhenzhai.lh",
+    "siteName": "临河营造旧站检索",
+    "tagline": "鸣溪 · 修缮公示与纸本档案",
+    "hotQueries": [
+      "MX-04",
+      "影壁",
+      "双虚线",
+      "旧借路联"
+    ],
+    "syntaxTips": [
+      "按原件题名、档号或旧地名检索。部分附件只在所属站点的检索范围内开放，可用 site:域名 关键词。"
+    ],
+    "quickDomains": [
+      "zhi.mingxi.lh",
+      "zuo.mingxi.lh",
+      "linli.mingxi.lh",
+      "gongshi.mingxi.lh"
+    ],
+    "entries": []
+  },
+  "sites": [
+    {
+      "domain": "index.mingxi.lh",
+      "title": "鸣溪旧站备份目录",
+      "heading": "第四幕 影壁移界",
+      "style": "directory",
+      "strap": "街巷修缮档案 · ZJ-04",
+      "intro": [
+        "影壁一直没动。公示图上的过巷人，却一夜之间全走到了院子里。",
+        "借路底图的正向不统一。先找制图基准，再按今天能走的现场路线回填。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.mingxi.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.mingxi.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "鸣溪旧站备份目录 · ZJ-04",
+      "links": [
+        {
+          "url": "https://gongshi.mingxi.lh/plan",
+          "label": "MX-04 影壁周边公示图"
+        },
+        {
+          "url": "https://zhi.mingxi.lh/",
+          "label": "鸣溪地方志资料室"
+        },
+        {
+          "url": "https://zuo.mingxi.lh/",
+          "label": "鸣溪营造所移交站"
+        },
+        {
+          "url": "https://linli.mingxi.lh/",
+          "label": "鸣溪街坊留言存档"
+        },
+        {
+          "url": "https://gongshi.mingxi.lh/",
+          "label": "鸣溪修缮信息办公室"
+        },
+        {
+          "url": "https://shoujian.mingxi.lh/",
+          "label": "鸣溪纸本复核处"
+        }
+      ]
+    },
+    {
+      "domain": "zhi.mingxi.lh",
+      "title": "鸣溪地方志资料室",
+      "heading": "鸣溪纸本目录",
+      "style": "library",
+      "strap": "街巷旧志 · 手绘底图 · 纸本移交",
+      "intro": [
+        "鸣溪纸本备份。旧称、方位采用各件原记，无统一沿用的年代请看件内说明。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.mingxi.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.mingxi.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "鸣溪地方志资料室 · ZJ-04"
+    },
+    {
+      "domain": "zuo.mingxi.lh",
+      "title": "鸣溪营造所移交站",
+      "heading": "鸣溪营造所移交目录",
+      "style": "registry",
+      "strap": "工地交接 · 照片 · 料签",
+      "intro": [
+        "请按件号查阅。搬运号、构件号与档案号分栏登记。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.mingxi.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.mingxi.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "鸣溪营造所移交站 · ZJ-04"
+    },
+    {
+      "domain": "linli.mingxi.lh",
+      "title": "鸣溪街坊留言存档",
+      "heading": "鸣溪街坊留言存档",
+      "style": "community",
+      "strap": "居民传话 · 访谈摘记",
+      "intro": [
+        "本页保留原发言顺序，楼内转帖的发布日期可晚于所引材料。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.mingxi.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.mingxi.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "鸣溪街坊留言存档 · ZJ-04"
+    },
+    {
+      "domain": "gongshi.mingxi.lh",
+      "title": "鸣溪修缮信息办公室",
+      "heading": "鸣溪修缮公示与更正",
+      "style": "public",
+      "strap": "目录公示 · 图表更正 · 会勘通知",
+      "intro": [
+        "网页转录供查阅。印有「纸本影印」的附件可切换至入库时的副页。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.mingxi.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.mingxi.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "鸣溪修缮信息办公室 · ZJ-04"
+    },
+    {
+      "domain": "shoujian.mingxi.lh",
+      "title": "鸣溪纸本复核处",
+      "heading": "鸣溪复核收件处",
+      "style": "office",
+      "strap": "分件核验 · 公开转录更正",
+      "intro": [
+        "按队列逐项比对后提交汇总回执。编号、方向与人物应按原件所记填写。"
+      ],
+      "nav": [
+        {
+          "url": "https://index.mingxi.lh/",
+          "label": "本卷目录"
+        },
+        {
+          "url": "https://search.zhenzhai.lh/",
+          "label": "旧网检索"
+        },
+        {
+          "url": "https://shoujian.mingxi.lh/",
+          "label": "复核收件"
+        }
+      ],
+      "footer": "鸣溪纸本复核处 · ZJ-04",
+      "kind": "review"
+    }
+  ],
+  "records": [
+    {
+      "site": "gongshi.mingxi.lh",
+      "id": "plan",
+      "title": "MX-04 影壁周边公示图",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "鸣溪的影壁十年没有挪过。公示图公布那天，好几户照图收到通知，往桥头早市得先穿高院门，再折回街上。高院的门常年锁着。",
+        "守门的胡望川把通知贴在影壁上。黄昏时他出门一看，贴纸上凭空多出一行湿印：「借路至桥，余者不计。」"
+      ],
+      "keywords": [
+        "MX-04",
+        "影壁",
+        "双虚线",
+        "旧借路联"
+      ],
+      "links": [
+        {
+          "url": "https://zhi.mingxi.lh/legend",
+          "label": "旧借路图校向说明"
+        },
+        {
+          "url": "https://linli.mingxi.lh/footsteps",
+          "label": "墙后脚步留言"
+        }
+      ],
+      "media": {
+        "src": "/static/mystery/assets/art/zhenzhai-act-4.webp",
+        "alt": "灰砖影壁与门外砖面上被踩亮的转角",
+        "caption": "附图 · 灰砖影壁与门外砖面上被踩亮的转角。档案数值与文字以转录为准。"
+      }
+    },
+    {
+      "site": "zhi.mingxi.lh",
+      "id": "legend",
+      "title": "旧借路图校向说明",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "鸣溪旧图以前向井的方向作纸上方。影壁处的井在街东。面朝旧图纸上方的人，左手指北，右手指南。新版以北在上。"
+      ],
+      "table": {
+        "columns": [
+          "图纸方向",
+          "实地方位"
+        ],
+        "rows": [
+          [
+            "上",
+            "东"
+          ],
+          [
+            "左",
+            "北"
+          ],
+          [
+            "下",
+            "西"
+          ],
+          [
+            "右",
+            "南"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "gongshi.mingxi.lh",
+      "id": "map",
+      "title": "影壁拐角线路转绘",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "公示图从巷南依次画到影壁、高院门、石桥。它把旧图左转照着搬到北向上的图里。图中以“高院便道”一笔跨过界柱。"
+      ],
+      "snapshot": {
+        "bannerText": "入库时纸本影印 · 以下保留原栏位",
+        "paragraphs": [
+          "旧拓上从影壁向纸左转到方井台，经过双虚线，再通石桥。高院门在纸下端，另有实线收边。纸边写着先校方向。"
+        ],
+        "table": {
+          "columns": [
+            "从影壁看",
+            "纸上位置",
+            "地物"
+          ],
+          "rows": [
+            [
+              "上",
+              "旧井前",
+              "井口封石"
+            ],
+            [
+              "左",
+              "双虚线处",
+              "方井台"
+            ],
+            [
+              "下",
+              "实线旁",
+              "高院门"
+            ],
+            [
+              "再向左",
+              "早市入口",
+              "石桥"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "site": "zuo.mingxi.lh",
+      "id": "corner-marks",
+      "title": "影壁墙脚压痕",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "墙脚西角有一条脚手架红粉线，雨后容易滴红。在方井台侧才有一列磨亮的贴墙砖。两种痕迹在各自记录中早有照片。"
+      ]
+    },
+    {
+      "site": "zuo.mingxi.lh",
+      "id": "red-line",
+      "title": "外墙维护交底表",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "旧街灯外接线需在人不踩的墙根留出余位。施工用红粉识别脚手架临时区，撤架即清，不能代替街线。"
+      ],
+      "table": {
+        "columns": [
+          "线色",
+          "工具",
+          "记录用途"
+        ],
+        "rows": [
+          [
+            "红",
+            "红粉绳",
+            "脚手架临时线"
+          ],
+          [
+            "灰",
+            "旧灰绳",
+            "砖面维护区"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "zhi.mingxi.lh",
+      "id": "symbol-list",
+      "title": "借路图的线形",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "原图中实线用于门、墙与院界；双虚线用于能共走的一段。后来印缩以后，线端经常只剩一边。高院与共路从未共用一个图号。"
+      ]
+    },
+    {
+      "site": "linli.mingxi.lh",
+      "id": "footsteps",
+      "title": "墙后脚步留言",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "每天傍晚墙北侧先响两下，接着响一声铃。孩童说墙自己挪到了院子里。值日笔录里同一时刻有菜车走过砖缝；铃声发生在桥口。"
+      ],
+      "links": [
+        {
+          "url": "https://zuo.mingxi.lh/field-hours",
+          "label": "鸣溪早市交班记录"
+        }
+      ]
+    },
+    {
+      "site": "zuo.mingxi.lh",
+      "id": "field-hours",
+      "title": "鸣溪早市交班记录",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "小贩的角轮车经过砖缝有两声尖响。守桥人摇铃提醒让路。胡望川值班那夜，影壁与高院锁均未开动。"
+      ],
+      "table": {
+        "columns": [
+          "时间",
+          "情况"
+        ],
+        "rows": [
+          [
+            "18:01",
+            "角轮车过砖缝"
+          ],
+          [
+            "18:02",
+            "桥口铃"
+          ],
+          [
+            "18:10",
+            "确认高院门锁闭"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "zhi.mingxi.lh",
+      "id": "bridge-clause",
+      "title": "三户续借记录",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "老件借路需要定起止点与日常用途。石桥页边有断号。原约第三联不在公开目录，只留下没有签字的训抄本。款项明确“行人通行至石桥”。"
+      ]
+    },
+    {
+      "site": "shoujian.mingxi.lh",
+      "id": "consult",
+      "title": "第三联的查阅说明",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "录入员曾把标题首字写作“旧”，须查「旧借路联」四字。第三联有胡家、唐家、廖家三户落款。"
+      ],
+      "source": "复核站域内见第三联：site:shoujian.mingxi.lh 旧借路联。"
+    },
+    {
+      "site": "shoujian.mingxi.lh",
+      "id": "old-passage-deed",
+      "title": "MX-04 旧借路联 · 第三联",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "此页为三户保留的第三联。借用范围为影壁北角沿方井台至石桥，供行人通行；无夹带院地立契。作为续借登记使用，修墙期间由北侧旧道恢复。"
+      ],
+      "keywords": [
+        "旧借路联",
+        "MX-04",
+        "石桥",
+        "行人通行"
+      ],
+      "index": "site",
+      "listed": false
+    },
+    {
+      "site": "linli.mingxi.lh",
+      "id": "trace-walk",
+      "title": "三种走法现场复走",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "社区请卖馄饨的唐小茴带路，分别按三条路线复走。通行试验不允许请高院开门，也不能翻墙。"
+      ],
+      "table": {
+        "columns": [
+          "路线代码",
+          "顺序",
+          "现场结果"
+        ],
+        "rows": [
+          [
+            "R1",
+            "巷南→影壁→高院门→石桥",
+            "遇锁门"
+          ],
+          [
+            "R2",
+            "巷南→影壁→方井台→石桥",
+            "全街可通"
+          ],
+          [
+            "R3",
+            "巷南→旧井盖→石桥",
+            "断在废井台"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "gongshi.mingxi.lh",
+      "id": "event-log",
+      "title": "图边界变更记录",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "图层 G-04 在屏背收边以前仍有“双虚线”。G-05 图层改为高院便道，此后 G-06 只改路终点文字。"
+      ],
+      "table": {
+        "columns": [
+          "版本",
+          "落笔者",
+          "变动"
+        ],
+        "rows": [
+          [
+            "G-04",
+            "地方志资料室",
+            "线形并存"
+          ],
+          [
+            "G-05",
+            "礼序测绘",
+            "共用线改院内便道"
+          ],
+          [
+            "G-06",
+            "鸣溪复核处",
+            "终点文字"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "zuo.mingxi.lh",
+      "id": "baseline",
+      "title": "界柱固定照片注",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "胡望川用每年春灯会同一张横档照片说明影壁的位置。角尺油迹加在原位旧柱。高院界柱立在影壁以西，二者从未相连；公示把它们在图上连线。"
+      ]
+    },
+    {
+      "site": "linli.mingxi.lh",
+      "id": "wet-post",
+      "title": "湿纸通知留言",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "有人说雨从墙缝写字。胡望川把覆在背面的周报拿开，发现其潮过的蓝墨正好同印痕合上。周报转写来自旧街志，当班人剪贴过一份。"
+      ]
+    },
+    {
+      "site": "zhi.mingxi.lh",
+      "id": "use-index",
+      "title": "三卷借路相邻地名索引",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "卷内还保留溪西茶房标号和北井口旧名。三地可互作年代线索，但各道街哪年开始通行，应各据当地联据。"
+      ]
+    },
+    {
+      "site": "gongshi.mingxi.lh",
+      "id": "ruling",
+      "title": "待核图例更正提议",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "不移动现有物界。修订 L-N 恢复影壁北角的行人通路。L-E 增加高院钥匙借用，L-S 只把高院写成公所。"
+      ],
+      "table": {
+        "columns": [
+          "文号",
+          "范围"
+        ],
+        "rows": [
+          [
+            "L-N",
+            "恢复影壁北角行人通路"
+          ],
+          [
+            "L-E",
+            "借高院钥匙"
+          ],
+          [
+            "L-S",
+            "改高院名"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "shoujian.mingxi.lh",
+      "id": "quankou",
+      "title": "泉口营造契收件便笺",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "县内收到三户纸联那日，泉口同时送来合匠契，档号 QK-51。附件样张五格同宽。只有第四格换过标签，两张纸的边孔差了一孔。"
+      ]
+    },
+    {
+      "site": "linli.mingxi.lh",
+      "id": "stall",
+      "title": "桥头摊主补述",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "唐小茴拐过方井台以后把盛馄饨的铝锅卸下来。她让胡望川再走一遍，问他以后想怎么告诉新来的人。他说到石桥，先沿墙从北边拐。"
+      ]
+    },
+    {
+      "site": "gongshi.mingxi.lh",
+      "id": "public-date",
+      "title": "复核前通知展示时段",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "旧线照片收到雨湿须延长公告。本期公示只到复核日，改图时应把停用版归档，供后续沿革核查。"
+      ]
+    },
+    {
+      "site": "zhi.mingxi.lh",
+      "id": "street-node-index",
+      "title": "旧街步测编号抄页",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "志书里的步测人到每一处转折都在纸袋上添号。同一头从巷南起算，方井台和高院门相距不远。新版改绘先保留这两点的序号，缺失的顺序请按实地复走表还原。",
+        "三月汛前的便签说：「巷南连到墙，第一个可绕过去的是第 3 号。」背后另画锁门的门环，注明不能作为相邻两段同时通过的节点。"
+      ],
+      "table": {
+        "columns": [
+          "步测号",
+          "地物"
+        ],
+        "rows": [
+          [
+            "1",
+            "巷南"
+          ],
+          [
+            "2",
+            "影壁"
+          ],
+          [
+            "3",
+            "方井台"
+          ],
+          [
+            "4",
+            "高院门"
+          ],
+          [
+            "5",
+            "石桥"
+          ],
+          [
+            "6",
+            "废井台"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "shoujian.mingxi.lh",
+      "id": "closing-note",
+      "title": "结案附记 · 鸣溪",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "桥口的铃又响了一次。胡望川端着旧公示去资料室。",
+        "他说湿印已经干了，只剩“借路至桥”看得出来。陆雨声把贴纸翻过一面，看见背面的字只够印出“路至”二字。两人照所见分别记在了同一页上。"
+      ],
+      "requiresGate": "filed:receipt",
+      "listed": false,
+      "index": false,
+      "links": [
+        {
+          "url": "/mystery/zhenzhai/act-5/",
+          "label": "进入第五幕《合匠旧契》"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "orient",
+      "title": "校准旧图方向",
+      "intro": [
+        "旧图纸上方和左侧分别朝哪里？"
+      ],
+      "fields": [
+        {
+          "label": "纸上",
+          "accept": [
+            "东"
+          ]
+        },
+        {
+          "label": "纸左",
+          "accept": [
+            "北"
+          ]
+        }
+      ],
+      "hints": [
+        "用井与影壁的相对方向。"
+      ],
+      "receipt": [
+        "旧图已归正。"
+      ],
+      "leads": [
+        {
+          "url": "https://zhi.mingxi.lh/legend",
+          "label": "旧借路图校向说明"
+        },
+        {
+          "url": "https://gongshi.mingxi.lh/map",
+          "label": "影壁拐角线路转绘"
+        }
+      ]
+    },
+    {
+      "id": "corner",
+      "title": "转写旧路拐角",
+      "intro": [
+        "切换纸本，定影壁在实地往哪个方向的下一处地物。"
+      ],
+      "fields": [
+        {
+          "label": "实际转向",
+          "accept": [
+            "北"
+          ]
+        },
+        {
+          "label": "下一地物",
+          "accept": [
+            "方井台"
+          ]
+        }
+      ],
+      "hints": [
+        "先校纸左所指。"
+      ],
+      "receipt": [
+        "拐点落于方井台。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:orient",
+          "label": "校准旧图方向"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://gongshi.mingxi.lh/map",
+          "label": "影壁拐角线路转绘"
+        },
+        {
+          "url": "https://zhi.mingxi.lh/legend",
+          "label": "旧借路图校向说明"
+        }
+      ]
+    },
+    {
+      "id": "mark",
+      "title": "分开红粉与旧痕",
+      "intro": [
+        "红粉线标什么？哪处留有磨亮墙砖？"
+      ],
+      "fields": [
+        {
+          "label": "红粉线用途",
+          "accept": [
+            "脚手架临时线",
+            "脚手架"
+          ]
+        },
+        {
+          "label": "磨亮墙砖",
+          "accept": [
+            "方井台"
+          ]
+        }
+      ],
+      "hints": [
+        "线色记录与脚印照片分开查。"
+      ],
+      "receipt": [
+        "红粉标记从街线判读中拆除。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:corner",
+          "label": "转写旧路拐角"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://zuo.mingxi.lh/corner-marks",
+          "label": "影壁墙脚压痕"
+        },
+        {
+          "url": "https://zuo.mingxi.lh/red-line",
+          "label": "外墙维护交底表"
+        }
+      ]
+    },
+    {
+      "id": "line",
+      "title": "确认旧图通路记号",
+      "intro": [
+        "按旧图图例，分别填写共用小路和院界的标记含义。"
+      ],
+      "fields": [
+        {
+          "label": "通路图例",
+          "accept": [
+            "双虚线"
+          ]
+        },
+        {
+          "label": "实线代表",
+          "accept": [
+            "院界",
+            "门、墙与院界",
+            "门墙院界"
+          ]
+        }
+      ],
+      "hints": [
+        "参考图例说明。"
+      ],
+      "receipt": [
+        "双虚线作为通路依据。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:mark",
+          "label": "分开红粉与旧痕"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://zhi.mingxi.lh/symbol-list",
+          "label": "借路图的线形"
+        },
+        {
+          "url": "https://gongshi.mingxi.lh/map",
+          "label": "影壁拐角线路转绘"
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "title": "追查两次脚步与铃",
+      "intro": [
+        "造成第一段响动的物件和第二次响动的地点是什么？"
+      ],
+      "fields": [
+        {
+          "label": "第一声源",
+          "accept": [
+            "角轮车",
+            "菜车"
+          ]
+        },
+        {
+          "label": "第二地点",
+          "accept": [
+            "桥口"
+          ]
+        }
+      ],
+      "hints": [
+        "18:01 与 18:02 分处两地。"
+      ],
+      "receipt": [
+        "早市笔录厘清传闻。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:line",
+          "label": "确认旧图通路记号"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://linli.mingxi.lh/footsteps",
+          "label": "墙后脚步留言"
+        },
+        {
+          "url": "https://zuo.mingxi.lh/field-hours",
+          "label": "鸣溪早市交班记录"
+        }
+      ]
+    },
+    {
+      "id": "deed",
+      "title": "查找第三联",
+      "intro": [
+        "从站内索引找有原提交范围的第三联，填用途与终点。"
+      ],
+      "fields": [
+        {
+          "label": "原用途",
+          "accept": [
+            "行人通行",
+            "行人"
+          ]
+        },
+        {
+          "label": "终点",
+          "accept": [
+            "石桥"
+          ]
+        }
+      ],
+      "hints": [
+        "训抄本没签字，查阅说明给了关键词。"
+      ],
+      "receipt": [
+        "行人借路范围确立。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:sound",
+          "label": "追查两次脚步与铃"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://shoujian.mingxi.lh/consult",
+          "label": "第三联的查阅说明"
+        },
+        {
+          "url": "https://zhi.mingxi.lh/bridge-clause",
+          "label": "三户续借记录"
+        }
+      ]
+    },
+    {
+      "id": "walk",
+      "title": "复演街面路径",
+      "intro": [
+        "从巷南走到石桥，首先用复走结果选路线和中间地物，再把全程转写成步测编号。"
+      ],
+      "fields": [
+        {
+          "label": "路线号",
+          "accept": [
+            "R2"
+          ]
+        },
+        {
+          "label": "中间地物",
+          "accept": [
+            "方井台"
+          ]
+        },
+        {
+          "label": "连续步测号（依走路顺序）",
+          "accept": [
+            "1-2-3-5",
+            "1235",
+            "1、2、3、5"
+          ]
+        }
+      ],
+      "hints": [
+        "既不能开高院门，也不沿废井盖。"
+      ],
+      "receipt": [
+        "R2 实地通过。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:deed",
+          "label": "查找第三联"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://linli.mingxi.lh/trace-walk",
+          "label": "三种走法现场复走"
+        },
+        {
+          "url": "https://linli.mingxi.lh/stall",
+          "label": "桥头摊主补述"
+        },
+        {
+          "url": "https://zhi.mingxi.lh/street-node-index",
+          "label": "旧街步测编号抄页"
+        }
+      ]
+    },
+    {
+      "id": "audit",
+      "title": "核对边界改笔",
+      "intro": [
+        "由谁在哪一版先把共用线改成院内便道？"
+      ],
+      "fields": [
+        {
+          "label": "版本",
+          "accept": [
+            "G-05"
+          ]
+        },
+        {
+          "label": "经手",
+          "accept": [
+            "礼序测绘"
+          ]
+        }
+      ],
+      "hints": [
+        "下一版只改了文字。"
+      ],
+      "receipt": [
+        "G-05 保留为异动访问件。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:walk",
+          "label": "复演街面路径"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://gongshi.mingxi.lh/event-log",
+          "label": "图边界变更记录"
+        },
+        {
+          "url": "https://zuo.mingxi.lh/baseline",
+          "label": "界柱固定照片注"
+        },
+        {
+          "url": "https://linli.mingxi.lh/wet-post",
+          "label": "湿纸通知留言"
+        }
+      ]
+    },
+    {
+      "id": "ruling",
+      "title": "修订公用图示",
+      "intro": [
+        "选一份恢复旧通行的改图，备注公开图应归档的状态。"
+      ],
+      "fields": [
+        {
+          "label": "更正文号",
+          "accept": [
+            "L-N"
+          ]
+        },
+        {
+          "label": "旧版状态",
+          "accept": [
+            "停用",
+            "停用版"
+          ]
+        }
+      ],
+      "hints": [
+        "旧图可留供检索。"
+      ],
+      "receipt": [
+        "恢复图示的原道路位置。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:audit",
+          "label": "核对边界改笔"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://gongshi.mingxi.lh/ruling",
+          "label": "待核图例更正提议"
+        },
+        {
+          "url": "https://gongshi.mingxi.lh/public-date",
+          "label": "复核前通知展示时段"
+        }
+      ]
+    },
+    {
+      "id": "transfer",
+      "title": "辨认泉口来件",
+      "intro": [
+        "确认与三户联并排到的总契件号。"
+      ],
+      "fields": [
+        {
+          "label": "总契件号",
+          "accept": [
+            "QK-51"
+          ]
+        }
+      ],
+      "hints": [
+        "与以前的地名索引分开。"
+      ],
+      "receipt": [
+        "泉口 QK-51 交总契收件台。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:ruling",
+          "label": "修订公用图示"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://shoujian.mingxi.lh/quankou",
+          "label": "泉口营造契收件便笺"
+        },
+        {
+          "url": "https://zhi.mingxi.lh/use-index",
+          "label": "三卷借路相邻地名索引"
+        }
+      ]
+    }
+  ],
+  "conclusion": {
+    "title": "影壁移界 · 汇总回执",
+    "intro": [
+      "核对通行第三联和现场重走结果，提交公示修订。"
+    ],
+    "fields": [
+      {
+        "label": "旧借路附件",
+        "accept": [
+          "MX-04"
+        ]
+      },
+      {
+        "label": "现场路线",
+        "accept": [
+          "R2"
+        ]
+      },
+      {
+        "label": "更正文号",
+        "accept": [
+          "L-N"
+        ]
+      }
+    ],
+    "hints": [
+      "附件原件、现场路线、修订文号在三处记录。"
+    ],
+    "receipt": [
+      "鸣溪准予 L-N 更正，旧路恢复为影壁北角、方井台、石桥。胡望川把更正公示放在砖墙干燥处。高院原门还是关着，巷上来往的人从门外经过。",
+      "过桥的约早已说明用到哪里。泉口总契 QK-51 却把这一栏也叫「收用」。",
+      "本卷匠签：YB。"
+    ],
+    "id": "receipt",
+    "leads": [
+      {
+        "url": "https://zhi.mingxi.lh/bridge-clause",
+        "label": "三户续借记录"
+      },
+      {
+        "url": "https://linli.mingxi.lh/trace-walk",
+        "label": "三种走法现场复走"
+      },
+      {
+        "url": "https://gongshi.mingxi.lh/ruling",
+        "label": "待核图例更正提议"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://shoujian.mingxi.lh/closing-note",
+        "label": "结案附记 · 鸣溪",
+        "requiresGate": "filed:receipt"
+      }
+    ]
+  }
+}

@@ -241,7 +241,7 @@
 
     var avatarSrc = resolveAsset(
       context,
-      profile.avatarUrl || "/static/mystery/assets/blog-avatar.svg"
+      profile.avatarUrl || "/static/mystery/assets/art/blog-avatar.webp"
     );
 
     var navHtml = [

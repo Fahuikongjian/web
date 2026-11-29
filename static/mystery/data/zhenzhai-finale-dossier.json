@@ -1,0 +1,820 @@
+{
+  "sites": [
+    {
+      "domain": "kong.sun.zhenzhai.lh",
+      "title": "镇宅总案 · 空榫册",
+      "heading": "镇宅总案 · 空榫册",
+      "style": "registry",
+      "strap": "泉口营造档案室 · 五地会勘",
+      "intro": [
+        "五枚匠签合验通过。五处旧档已分别查证，现须区分可确认的改写、可追溯的物件与从未受过授权的空格。请从《开柜见证单》开始。"
+      ],
+      "links": [
+        {
+          "url": "https://kong.sun.zhenzhai.lh/witness",
+          "label": "开柜见证单"
+        },
+        {
+          "url": "https://cunjuan.zhenzhai.lh/",
+          "label": "存卷台"
+        },
+        {
+          "url": "https://huaban.zhenzhai.lh/",
+          "label": "转录校勘室"
+        },
+        {
+          "url": "https://huikan.zhenzhai.lh/",
+          "label": "终审收件"
+        }
+      ],
+      "nav": [
+        {
+          "url": "https://kong.sun.zhenzhai.lh/",
+          "label": "空榫册目录"
+        },
+        {
+          "url": "https://cunjuan.zhenzhai.lh/",
+          "label": "存卷台"
+        },
+        {
+          "url": "https://huaban.zhenzhai.lh/",
+          "label": "转录校勘室"
+        },
+        {
+          "url": "https://huikan.zhenzhai.lh/",
+          "label": "终审收件"
+        }
+      ],
+      "footer": "泉口营造档案室 · ZJ-00"
+    },
+    {
+      "domain": "cunjuan.zhenzhai.lh",
+      "title": "五地原件存卷台",
+      "heading": "五地原件存卷台",
+      "style": "library",
+      "strap": "原物、原位、约定各自留凭",
+      "nav": [
+        {
+          "url": "https://kong.sun.zhenzhai.lh/",
+          "label": "空榫册目录"
+        },
+        {
+          "url": "https://cunjuan.zhenzhai.lh/",
+          "label": "存卷台"
+        },
+        {
+          "url": "https://huaban.zhenzhai.lh/",
+          "label": "转录校勘室"
+        },
+        {
+          "url": "https://huikan.zhenzhai.lh/",
+          "label": "终审收件"
+        }
+      ],
+      "intro": [
+        "这里只收来源确认的附件，有待核的卷宗保持原状。"
+      ],
+      "footer": "营造档案会勘 · 存卷台"
+    },
+    {
+      "domain": "huaban.zhenzhai.lh",
+      "title": "旧站转录校勘室",
+      "heading": "旧站转录校勘室",
+      "style": "public",
+      "strap": "保留纸本与已撤下的公开转录",
+      "nav": [
+        {
+          "url": "https://kong.sun.zhenzhai.lh/",
+          "label": "空榫册目录"
+        },
+        {
+          "url": "https://cunjuan.zhenzhai.lh/",
+          "label": "存卷台"
+        },
+        {
+          "url": "https://huaban.zhenzhai.lh/",
+          "label": "转录校勘室"
+        },
+        {
+          "url": "https://huikan.zhenzhai.lh/",
+          "label": "终审收件"
+        }
+      ],
+      "intro": [
+        "本次档案更新保留每一版纸本证据，空白项单独列检。"
+      ],
+      "footer": "营造档案会勘 · 校勘室"
+    },
+    {
+      "domain": "huikan.zhenzhai.lh",
+      "title": "营造档案终审收件处",
+      "heading": "空榫册终审会勘",
+      "style": "office",
+      "kind": "review",
+      "strap": "六项会勘 · 签发总案",
+      "intro": [
+        "分件核验结束后，确认空格以何方式归档。"
+      ],
+      "nav": [
+        {
+          "url": "https://kong.sun.zhenzhai.lh/",
+          "label": "空榫册目录"
+        },
+        {
+          "url": "https://cunjuan.zhenzhai.lh/",
+          "label": "存卷台"
+        },
+        {
+          "url": "https://huaban.zhenzhai.lh/",
+          "label": "转录校勘室"
+        },
+        {
+          "url": "https://huikan.zhenzhai.lh/",
+          "label": "终审收件"
+        }
+      ],
+      "footer": "营造档案会勘 · 终审收件"
+    }
+  ],
+  "records": [
+    {
+      "site": "kong.sun.zhenzhai.lh",
+      "id": "witness",
+      "title": "开柜见证单",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "陆雨声带着木舌到泉口。五格料柜每一格摆着一地的样件，底排右侧有和五格同样宽的一个空位。抄录人把它叫第六格。",
+        "许成矩当年做柜子时，借这处空位伸手去扶底板。制柜验收图画了这一处，没给它编过档号。"
+      ],
+      "media": {
+        "src": "/static/mystery/assets/art/zhenzhai-sealed-vault.webp",
+        "alt": "五处木作汇档各占一格，底部另留未置物的空位",
+        "caption": "附图 · 五处木作汇档各占一格，底部另留未置物的空位。档案数值与文字以转录为准。"
+      }
+    },
+    {
+      "site": "cunjuan.zhenzhai.lh",
+      "id": "cabinet-plan",
+      "title": "制柜验收图图例",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "验收底图中 01 至 05 是料格。靠右没有编号的一格旁，图上写“手位”。不能像档格那样填库号，也不挂屋主牌。"
+      ],
+      "table": {
+        "columns": [
+          "图占位",
+          "定义",
+          "可登记"
+        ],
+        "rows": [
+          [
+            "01—05",
+            "料格",
+            "对应附件"
+          ],
+          [
+            "右下无号",
+            "手位",
+            "无档号"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "cunjuan.zhenzhai.lh",
+      "id": "districts",
+      "title": "五地会勘材料总目",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "五份地方答复互为旁证，各地范围只以本地受过签署的原件确认。来源栏中两种不同物件同时出现的，去各自移交页查其状态。"
+      ],
+      "table": {
+        "columns": [
+          "卷",
+          "来源",
+          "当事人",
+          "已恢复的约定"
+        ],
+        "rows": [
+          [
+            "清枣巷",
+            "C-11",
+            "魏如英",
+            "挑水巷共用"
+          ],
+          [
+            "棠渡",
+            "TD-12",
+            "周月琴",
+            "原门归还"
+          ],
+          [
+            "檀溪",
+            "TX-33",
+            "叶春生",
+            "仅同意换梁"
+          ],
+          [
+            "鸣溪",
+            "MX-04",
+            "胡望川、唐小茴等三户",
+            "行人通行至石桥"
+          ],
+          [
+            "泉口",
+            "QK-51A",
+            "合匠会到场代表",
+            "借修，按地约定"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "cunjuan.zhenzhai.lh",
+      "id": "visual-proof",
+      "title": "实物辨认的界限",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "黑凹刻能指明一把旧尺怎么用，照相可回看旧横档三枚钉孔，两道证据各有所限。檀溪新旧料牌同姓，不能依姓号发回任何人的旧梁。"
+      ]
+    },
+    {
+      "site": "cunjuan.zhenzhai.lh",
+      "id": "place-proof",
+      "title": "实地路线与原位核档",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "棠渡“前门”一词随街口改叫西门。鸣溪墙并未移动，改动发生在公开版图层。每处定位所取的图名、日期都要归档，不应用新图替代未经同意的旧通路。"
+      ]
+    },
+    {
+      "site": "cunjuan.zhenzhai.lh",
+      "id": "promise-proof",
+      "title": "承诺范围附表",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "借修只约做什么、做多久、如何归还。叶春生同意临时借住，周月琴同意门料出展两日，魏如英走挑水巷。三人所做的事都能查到，三人所没有承诺的事应留空。"
+      ]
+    },
+    {
+      "site": "huaban.zhenzhai.lh",
+      "id": "same-form",
+      "title": "原始转录模板启用批条",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "礼序测绘由陆续试行的各表转入 ZJ-B 合页模板，希望把无签字的旧表都转成可按房主聚合的名册。启用批条明示使用前必须得各地核定。已有回函列过三项禁改，办公版当日没有附回。"
+      ],
+      "table": {
+        "columns": [
+          "表式",
+          "作用"
+        ],
+        "rows": [
+          [
+            "ZJ-A",
+            "按地、按事项分栏"
+          ],
+          [
+            "ZJ-B",
+            "合为统一收用名册"
+          ],
+          [
+            "ZJ-C",
+            "公开备注整理"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "huaban.zhenzhai.lh",
+      "id": "clock",
+      "title": "五批转录异动次序",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "更正后仍保留五份有问题的旧样张。清枣 L-03 与泉口 K-09 的作业单均明确使用合页试验版。其余几处由各站记录同类填充，内部手记提到“同行向下套值”。"
+      ],
+      "table": {
+        "columns": [
+          "地方",
+          "核到的异动批次",
+          "受到影响的栏"
+        ],
+        "rows": [
+          [
+            "清枣巷",
+            "L-03",
+            "巷线"
+          ],
+          [
+            "棠渡",
+            "冬修覆录",
+            "领件人"
+          ],
+          [
+            "檀溪",
+            "H-6",
+            "住户状态"
+          ],
+          [
+            "鸣溪",
+            "G-05",
+            "路线归属"
+          ],
+          [
+            "泉口",
+            "K-09",
+            "总契关系"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "huaban.zhenzhai.lh",
+      "id": "request",
+      "title": "礼序测绘书面说明",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "项目组答复称单一名册便于申请验收，未经批准把试样推到公示。审校组附原批条，声明纸本和现场优先，已错误公开的收用记录逐地撤回。该说明未提空格里曾出现的姓名。"
+      ]
+    },
+    {
+      "site": "huaban.zhenzhai.lh",
+      "id": "blank-preview",
+      "title": "空格录入测试页",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "画面中的第六格已经写了“魏如英”。记录员作隔日对照：同一撰写人、同张纸、同一格位；清枣卷放在最新件上。"
+      ],
+      "snapshot": {
+        "bannerText": "入库时纸本影印 · 以下保留原栏位",
+        "paragraphs": [
+          "影印标注此页为“空格”的第一个测试。格位空白，旁注：把出现在页面上的字同原纸逐项核对。最后一名旧卷当事人是清枣巷递出意见的魏如英，本页从未收到她的签署。"
+        ],
+        "table": {
+          "columns": [
+            "字段",
+            "纸本记录"
+          ],
+          "rows": [
+            [
+              "位置",
+              "第六格（手位）"
+            ],
+            [
+              "姓名",
+              "未填"
+            ],
+            [
+              "同意材料",
+              "无"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "site": "huaban.zhenzhai.lh",
+      "id": "repeat",
+      "title": "见证人在场的复写试验",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "试验一：抄件最上方放清枣回函，预览出现魏如英。试验二：置换檀溪副联，预览出现叶春生。试验三：将其余卷宗搬出、仅留空白副联，预览 仍然空白。三次均无人提交新姓名。纸本格子始终为空。"
+      ],
+      "table": {
+        "columns": [
+          "试验",
+          "置顶材料",
+          "页面预览"
+        ],
+        "rows": [
+          [
+            "A",
+            "清枣回函",
+            "魏如英"
+          ],
+          [
+            "B",
+            "檀溪副联",
+            "叶春生"
+          ],
+          [
+            "C",
+            "空白副联",
+            "空白"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "huikan.zhenzhai.lh",
+      "id": "decisions",
+      "title": "空格留存会勘草案",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "草案 P-0 保持空白，登记「留空待本人确认」；P-1 用最近的签字补入；P-2 在名册中整行删除。P-0 要求保留未改写的空格，供来源及当事人核对。"
+      ],
+      "table": {
+        "columns": [
+          "草案",
+          "对空格的处理"
+        ],
+        "rows": [
+          [
+            "P-0",
+            "留空待本人确认"
+          ],
+          [
+            "P-1",
+            "补最近署名"
+          ],
+          [
+            "P-2",
+            "删除整格"
+          ]
+        ]
+      }
+    },
+    {
+      "site": "huikan.zhenzhai.lh",
+      "id": "separation",
+      "title": "分开原件、定位与权利的办公规程",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "“先识别木料，后校对原位，再查原承诺”是本次会勘口径。三项结果各填一处，保留不同来源。档案更正按照原木、原位、原承诺分列。"
+      ]
+    },
+    {
+      "site": "kong.sun.zhenzhai.lh",
+      "id": "wood-tongue",
+      "title": "木舌签封",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "许成矩用拣出的旧木舌试过那个格口。它能卡进去，最初却无物证编号。他在闭馆时把木舌拿出来，包进报纸，没有用它补齐空格。"
+      ]
+    },
+    {
+      "site": "cunjuan.zhenzhai.lh",
+      "id": "unnumbered-sleeve",
+      "title": "未编号的外县封套",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "许成矩还带来一个丰宁的旧封套。内页传抄自鲁家，题头是“定梁所见”。封套内的屋号被墨划过三回，中间一回墨浅，形似四和五上下两笔，仍认不全。",
+        "县档案室在纸背登记这只封套来自外地，无法与泉口五件原档互证。陆雨声没有抄进本案，只照例放在原袋，让归还人自己去补所见。"
+      ],
+      "requiresGate": "filed:receipt",
+      "listed": false,
+      "index": false
+    },
+    {
+      "site": "kong.sun.zhenzhai.lh",
+      "id": "closing",
+      "title": "陆雨声最后一页",
+      "date": "2026-05-08",
+      "paragraphs": [
+        "魏如英在清枣巷坐了片刻，叶春生在屋里收回自己的钥匙。最后一晚，柜门开着，周月琴进来时手里有只饼干盒，说借地方放一会儿。",
+        "她知道那格空着，就把盒子接回手上。陆雨声问她，还补不补那一格。她说：「等有人来借，再问他借多久。」",
+        "关柜后，陆雨声去填见证记录。在“到场”下写自己的名字。“归属”那一栏，空着。"
+      ],
+      "requiresGate": "filed:receipt",
+      "listed": false,
+      "index": false,
+      "links": [
+        {
+          "url": "https://cunjuan.zhenzhai.lh/unnumbered-sleeve",
+          "label": "查看未编号的外县封套"
+        },
+        {
+          "url": "/mystery/zhenzhai/",
+          "label": "返回《镇宅经》目录"
+        },
+        {
+          "url": "/mystery/",
+          "label": "返回系列总录"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "space",
+      "title": "确认无编号的位置",
+      "intro": [
+        "据开柜见证和原制柜图，核对第六格的设计用途与编号状态。"
+      ],
+      "fields": [
+        {
+          "label": "设计用途",
+          "accept": [
+            "手位"
+          ]
+        },
+        {
+          "label": "档号状态",
+          "accept": [
+            "无档号",
+            "无编号"
+          ]
+        }
+      ],
+      "hints": [
+        "五格样件之外的方口用于制柜留手。"
+      ],
+      "receipt": [
+        "无号手位不入料格清单。"
+      ],
+      "leads": [
+        {
+          "url": "https://kong.sun.zhenzhai.lh/witness",
+          "label": "开柜见证单"
+        },
+        {
+          "url": "https://cunjuan.zhenzhai.lh/cabinet-plan",
+          "label": "制柜验收图图例"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "复核物件与承诺独立",
+      "intro": [
+        "填写棠渡与鸣溪各自的原约内容。"
+      ],
+      "fields": [
+        {
+          "label": "棠渡",
+          "accept": [
+            "原门归还"
+          ]
+        },
+        {
+          "label": "鸣溪",
+          "accept": [
+            "行人通行至石桥",
+            "行人通行"
+          ]
+        }
+      ],
+      "hints": [
+        "用五地总目回查每地单独登记。"
+      ],
+      "receipt": [
+        "各地原约不转成共同所有。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:space",
+          "label": "确认无编号的位置"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://cunjuan.zhenzhai.lh/districts",
+          "label": "五地会勘材料总目"
+        },
+        {
+          "url": "https://cunjuan.zhenzhai.lh/visual-proof",
+          "label": "实物辨认的界限"
+        },
+        {
+          "url": "https://cunjuan.zhenzhai.lh/place-proof",
+          "label": "实地路线与原位核档"
+        },
+        {
+          "url": "https://cunjuan.zhenzhai.lh/promise-proof",
+          "label": "承诺范围附表"
+        }
+      ]
+    },
+    {
+      "id": "revision",
+      "title": "定位共用表式",
+      "intro": [
+        "识别受异动的试样模板和实施方。"
+      ],
+      "fields": [
+        {
+          "label": "模板号",
+          "accept": [
+            "ZJ-B"
+          ]
+        },
+        {
+          "label": "实施方",
+          "accept": [
+            "礼序测绘"
+          ]
+        }
+      ],
+      "hints": [
+        "区分试样、原地方档与备注清理。"
+      ],
+      "receipt": [
+        "留存改写模板及实施方说明。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:scope",
+          "label": "复核物件与承诺独立"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://huaban.zhenzhai.lh/same-form",
+          "label": "原始转录模板启用批条"
+        },
+        {
+          "url": "https://huaban.zhenzhai.lh/clock",
+          "label": "五批转录异动次序"
+        },
+        {
+          "url": "https://huaban.zhenzhai.lh/request",
+          "label": "礼序测绘书面说明"
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "title": "对读第六格",
+      "intro": [
+        "切回测试页的纸本，确认署名还有同意材料两处的状态。"
+      ],
+      "fields": [
+        {
+          "label": "纸本姓名",
+          "accept": [
+            "未填",
+            "空白"
+          ]
+        },
+        {
+          "label": "同意材料",
+          "accept": [
+            "无"
+          ]
+        }
+      ],
+      "hints": [
+        "页面显示的姓名不是纸本的内容。"
+      ],
+      "receipt": [
+        "未收到原件授权。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:revision",
+          "label": "定位共用表式"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://huaban.zhenzhai.lh/blank-preview",
+          "label": "空格录入测试页"
+        }
+      ]
+    },
+    {
+      "id": "observe",
+      "title": "记录复写试验",
+      "intro": [
+        "填对换后与移去有字材料后，各自屏上所见。"
+      ],
+      "fields": [
+        {
+          "label": "试验 B",
+          "accept": [
+            "叶春生"
+          ]
+        },
+        {
+          "label": "试验 C",
+          "accept": [
+            "空白",
+            "留白"
+          ]
+        }
+      ],
+      "hints": [
+        "观察结果各记一处。"
+      ],
+      "receipt": [
+        "复写现象留观察记录，不给空格增名。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:paper",
+          "label": "对读第六格"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://huaban.zhenzhai.lh/repeat",
+          "label": "见证人在场的复写试验"
+        },
+        {
+          "url": "https://kong.sun.zhenzhai.lh/wood-tongue",
+          "label": "木舌签封"
+        }
+      ]
+    },
+    {
+      "id": "preserve",
+      "title": "选取空栏归档方案",
+      "intro": [
+        "提交带待本人确认状态的草案，按规程记录三项证据。"
+      ],
+      "fields": [
+        {
+          "label": "草案",
+          "accept": [
+            "P-0"
+          ]
+        },
+        {
+          "label": "三项凭据",
+          "accept": [
+            "原木、原位、原承诺",
+            "原木原位原承诺"
+          ]
+        }
+      ],
+      "hints": [
+        "记录证据时，按分栏规程中短写的次序。"
+      ],
+      "receipt": [
+        "保留空格，禁止从最邻近资料递填归属。"
+      ],
+      "requires": [
+        {
+          "gate": "filed:observe",
+          "label": "记录复写试验"
+        }
+      ],
+      "leads": [
+        {
+          "url": "https://huikan.zhenzhai.lh/decisions",
+          "label": "空格留存会勘草案"
+        },
+        {
+          "url": "https://huikan.zhenzhai.lh/separation",
+          "label": "分开原件、定位与权利的办公规程"
+        }
+      ]
+    }
+  ],
+  "conclusion": {
+    "id": "receipt",
+    "title": "镇宅总案 · 终审回执",
+    "intro": [
+      "请写明归档的试样编号、空格的物理用途与审定处理方式。"
+    ],
+    "fields": [
+      {
+        "label": "停用的试样",
+        "accept": [
+          "ZJ-B"
+        ]
+      },
+      {
+        "label": "所见第六格",
+        "accept": [
+          "手位"
+        ]
+      },
+      {
+        "label": "空栏处置",
+        "accept": [
+          "留空待本人确认",
+          "留空"
+        ]
+      }
+    ],
+    "hints": [
+      "停用样张仍可调阅。使用手位不意味着可以替任何人落款。"
+    ],
+    "receipt": [
+      "《空榫册》结案：五卷按地存档，ZJ-B 封作误转样张。可查实的转录问题已撤回，另存未经签署的预览观察。第六格维持空白。",
+      "五份案卷被送回原处。材料和人各有归处，空格留给后来亲自来的人。"
+    ],
+    "leads": [
+      {
+        "url": "https://huaban.zhenzhai.lh/same-form",
+        "label": "原始转录模板启用批条"
+      },
+      {
+        "url": "https://cunjuan.zhenzhai.lh/cabinet-plan",
+        "label": "制柜验收图图例"
+      },
+      {
+        "url": "https://huikan.zhenzhai.lh/decisions",
+        "label": "空格留存会勘草案"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://kong.sun.zhenzhai.lh/closing",
+        "label": "陆雨声最后一页",
+        "requiresGate": "filed:receipt"
+      }
+    ]
+  }
+}
