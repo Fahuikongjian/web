@@ -110,6 +110,10 @@ REQUIRED_MYSTERY_ASSETS = (
     "static/mystery/assets/art/series-shiyin.webp",
     "static/mystery/assets/art/series-baiyao.webp",
     "static/mystery/assets/art/series-05-veiled.webp",
+    "static/mystery/assets/art/shanhai-midnight.webp",
+    *(f"static/mystery/assets/art/journal-{series}.webp" for series in (
+        "darun", "suojiang", "shiyin", "baiyao", "zhenzhai"
+    )),
     "static/mystery/assets/art/darun-sealed-vault.webp",
     "static/mystery/assets/art/suojiang-sealed-vault.webp",
     "static/mystery/assets/art/shiyin-sealed-vault.webp",
@@ -126,6 +130,7 @@ REQUIRED_MYSTERY_ASSETS = (
     "static/mystery/css/browser_shell.css",
     "static/mystery/css/sites_themes.css",
     "static/mystery/css/archive.css",
+    "static/mystery/css/reader.css",
     "static/mystery/css/mystery_hub.css",
     "static/mystery/css/mystery_darun.css",
     "static/mystery/css/mystery_suojiang.css",

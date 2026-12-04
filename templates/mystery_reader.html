@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{page_title}}</title>
+  <meta name="description" content="{{page_description}}">
+  <meta name="robots" content="{{robots_policy}}">
+  <meta name="site-base-path" content="{{base_path}}">
+  <link rel="canonical" href="{{canonical_url}}">
+  <link rel="icon" href="/static/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/mystery/css/reader.css">
+</head>
+<body>
+  <a class="journal-skip" href="#main">跳到正文</a>
+  <header class="journal-top">
+    <div class="journal-wrap journal-top-inner">
+      <a class="journal-wordmark" href="/mystery/">山海旧闻</a>
+      <a class="journal-site-link" href="/">星环手记 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="{{main_class}}" id="main" tabindex="-1">
+    {{page_content}}
+  </main>
+  <footer class="journal-wrap journal-footer">
+    <p>山海旧闻 <span>民俗志异连载</span></p>
+    <p>虚构故事</p>
+  </footer>
+</body>
+</html>

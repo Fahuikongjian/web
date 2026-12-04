@@ -484,19 +484,19 @@ def test_full_build_completeness_and_valid_artifacts(tmp_path: Path, populated_s
     assert '<meta name="robots" content="noindex">' in (
         dist_dir / "mystery/suojiang/reading-room/index.html"
     ).read_text(encoding="utf-8")
-    assert '<a href="/mystery/suojiang/">分卷目录</a>' in (
+    assert '<a href="/mystery/suojiang/">锁江志</a>' in (
         dist_dir / "mystery/suojiang/act-1/index.html"
     ).read_text(encoding="utf-8")
     assert '<meta name="robots" content="noindex">' in (
         dist_dir / "mystery/shiyin/reading-room/index.html"
     ).read_text(encoding="utf-8")
-    assert '<a href="/mystery/shiyin/">分卷目录</a>' in (
+    assert '<a href="/mystery/shiyin/">十音簿</a>' in (
         dist_dir / "mystery/shiyin/act-1/index.html"
     ).read_text(encoding="utf-8")
     assert '<meta name="robots" content="noindex">' in (
         dist_dir / "mystery/baiyao/reading-room/index.html"
     ).read_text(encoding="utf-8")
-    assert '<a href="/mystery/baiyao/">分卷目录</a>' in (
+    assert '<a href="/mystery/baiyao/">百药图</a>' in (
         dist_dir / "mystery/baiyao/act-1/index.html"
     ).read_text(encoding="utf-8")
     assert not (dist_dir / "static/images/astra-hero.jpg").exists()

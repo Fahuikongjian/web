@@ -11,7 +11,7 @@ import time
 from typing import Any, Mapping
 import urllib.parse
 
-from backend.content_loader import Post, load_all_content
+from backend.content_loader import Post, load_all_content, parse_frontmatter
 from backend.feeds import effective_site_url, prefix_url, write_feeds
 from backend.markdown_engine import render_markdown, render_toc_html
 
@@ -478,6 +478,87 @@ def _write_html(path: Path, html_content: str) -> None:
     path.write_text(html_content, encoding="utf-8")
 
 
+def _render_mystery_journals(
+    engine: TemplateEngine, content_dir: Path, out_dir: Path, base_path: str, site: Mapping[str, Any]
+) -> int:
+    """Publish the five journals at their existing catalogue, act and finale URLs."""
+    series_keys = ("darun", "suojiang", "shiyin", "baiyao", "zhenzhai")
+    chapters = ("act-1", "act-2", "act-3", "act-4", "act-5", "reading-room")
+    labels = ("第一幕", "第二幕", "第三幕", "第四幕", "第五幕", "终章")
+    catalogue = "/mystery/"
+    site_root = effective_site_url(str(site["site_url"]), base_path)
+
+    def publish(
+        url: str, title: str, description: str, body: str, *, series: str = "", finale: bool = False
+    ) -> None:
+        page = engine.render("mystery_reader.html", {
+            "page_title": f"{title} · {site['site_title']}",
+            "page_description": description,
+            "canonical_url": f"{site_root}{url}",
+            "base_path": base_path,
+            "robots_policy": "noindex" if finale else "index, follow",
+            "main_class": f"journal-wrap journal-theme-{series}" if series else "journal-library",
+            "page_content": body,
+        })
+        _write_html(out_dir / url.strip("/") / "index.html", apply_base_path_to_html(page, base_path))
+
+    def read_entry(source: Path) -> dict[str, Any]:
+        metadata, markdown = parse_frontmatter(source.read_text(encoding="utf-8"))
+        if not markdown.strip():
+            raise ValueError(f"Missing journal text in {source}")
+        prose, _ = render_markdown(markdown)
+        return {**metadata, "prose_html": _neutralize_braces(prose)}
+
+    shelf = []
+    for key in series_keys:
+        folder = content_dir / "mystery" / key
+        series_url = f"{catalogue}{key}/"
+        act_root = catalogue if key == "darun" else series_url
+        journal = read_entry(folder / "index.md")
+        journal.update({"series_url": series_url, "first_url": f"{act_root}act-1/", "series": key})
+        entries = []
+        for chapter, label in zip(chapters, labels, strict=True):
+            entry = read_entry(folder / f"{chapter}.md")
+            image_name = "sealed-vault" if chapter == "reading-room" else chapter
+            entry.update({
+                "url": f"{act_root}{chapter}/",
+                "label": label,
+                "image": entry.get("image", f"/static/mystery/assets/art/{key}-{image_name}.webp"),
+            })
+            entries.append(entry)
+
+        series_title = journal["title"]
+        journal["cover"] = f"/static/mystery/assets/art/journal-{key}.webp"
+        shelf.append(engine.render_partial("mystery_shelf_entry.html", journal))
+        contents = "".join(engine.render_partial("mystery_contents_entry.html", {
+            **entry, "current": "false",
+        }) for entry in entries)
+        series_page = engine.render_partial("mystery_series.html", {**journal, "contents_html": contents})
+        publish(series_url, f"{series_title} · {journal['blog']}", journal["summary"], series_page, series=key)
+
+        for index, entry in enumerate(entries):
+            previous = entries[index - 1] if index else {"url": series_url, "title": series_title}
+            next_entry = entries[index + 1] if index + 1 < len(entries) else {"url": series_url, "title": series_title}
+            contents = "".join(engine.render_partial("mystery_contents_entry.html", {
+                **item, "current": "page" if item is entry else "false",
+            }) for item in entries)
+            page = engine.render_partial("mystery_chapter.html", {
+                **journal, **entry, "series_title": series_title, "contents_html": contents,
+                "previous_url": previous["url"], "previous_title": previous["title"],
+                "previous_label": "上一篇" if index else "回到目录",
+                "next_url": next_entry["url"], "next_title": next_entry["title"],
+                "next_label": "下一篇" if index + 1 < len(entries) else "本卷完 · 回到目录",
+            })
+            publish(
+                entry["url"], f"{entry['title']} · {series_title}", entry["summary"], page,
+                series=key, finale=index == len(entries) - 1,
+            )
+
+    library = engine.render_partial("mystery_library.html", {"shelf_html": "".join(shelf)})
+    publish(catalogue, "山海旧闻 · 民俗志异连载", "五位写作者与五本民俗志异手记。", library)
+    return 1 + len(series_keys) * (1 + len(chapters))
+
+
 def render_site(
     project_root: Path,
     dist_dir: Path | None = None,
@@ -799,61 +880,9 @@ def render_site(
     )
     html_pages_count += 1
 
-    # Render the series catalogue, case archives, and the unlisted reading room.
-    mystery_site_root = effective_site_url(str(site["site_url"]), normalized_base_path)
-    mystery_pages = (
-        ("mystery", "mystery_index.html", "民俗志异 · 解密总录", "中式民俗志异网页解密系列合集。", "", "/mystery/"),
-        ("mystery/darun", "mystery_darun.html", "大闰录 · 旧网拾遗", "《大闰录》五幕地方旧网归档卷册。", "", "/mystery/darun/"),
-        ("mystery/act-1", "mystery.html", "第一幕 · 纸傩代身", "丰宁旧剧场、非遗馆藏与槐安里拆迁公示存档。", "/static/mystery/data/act-1.json", "/mystery/darun/"),
-        ("mystery/act-2", "mystery.html", "第二幕 · 门牌余号", "澄溪清河巷门牌、地籍与夜渡交接存档。", "/static/mystery/data/act-2.json", "/mystery/darun/"),
-        ("mystery/act-3", "mystery.html", "第三幕 · 借姓簿", "栖梧镇迁居清册、宗谱与口述存档。", "/static/mystery/data/act-3.json", "/mystery/darun/"),
-        ("mystery/act-4", "mystery.html", "第四幕 · 失日台", "鸣川气象观测、授时广播与旧万年历存档。", "/static/mystery/data/act-4.json", "/mystery/darun/"),
-        ("mystery/act-5", "mystery.html", "第五幕 · 空炉回香", "蒲岭白鹭会修复验收、庙务和地方影像存档。", "/static/mystery/data/act-5.json", "/mystery/darun/"),
-        ("mystery/reading-room", "mystery.html", "旧网拾遗 · 缺页登记", "地方站归档目录补件。", "/static/mystery/data/reading-room.json", "/mystery/darun/"),
-        ("mystery/suojiang", "mystery_suojiang.html", "锁江志 · 水文档案", "《锁江志》沧江流域五幕治水志异网页档案。", "", "/mystery/suojiang/"),
-        ("mystery/suojiang/act-1", "mystery.html", "第一幕 · 石鱼露背", "夔滩水文遥测站、电站泄洪与石鱼题刻存档。", "/static/mystery/data/suojiang-act-1.json", "/mystery/suojiang/"),
-        ("mystery/suojiang/act-2", "mystery.html", "第二幕 · 断剑桥墩", "龙门渡大桥水文监测、航道通告与铁剑碑录存档。", "/static/mystery/data/suojiang-act-2.json", "/mystery/suojiang/"),
-        ("mystery/suojiang/act-3", "mystery.html", "第三幕 · 借船过闸", "淮阴船闸航务调度、遥测日志与漕运旧档存档。", "/static/mystery/data/suojiang-act-3.json", "/mystery/suojiang/"),
-        ("mystery/suojiang/act-4", "mystery.html", "第四幕 · 暗渠行灯", "临安坊排水泵站、古城暗渠舆图与井巷口述存档。", "/static/mystery/data/suojiang-act-4.json", "/mystery/suojiang/"),
-        ("mystery/suojiang/act-5", "mystery.html", "第五幕 · 锁江铁牛", "崇沙洲海事航道、潮汐观测与镇海铁牛史料存档。", "/static/mystery/data/suojiang-act-5.json", "/mystery/suojiang/"),
-        ("mystery/suojiang/reading-room", "mystery.html", "锁江旧网 · 水签合验", "锁江流域五幕回执水签核验窗口。", "/static/mystery/data/suojiang-reading-room.json", "/mystery/suojiang/"),
-        ("mystery/shiyin", "mystery_shiyin.html", "十音簿 · 声律档案", "《十音簿》青溪戏路五幕声律志异网页档案。", "", "/mystery/shiyin/"),
-        ("mystery/shiyin/act-1", "mystery.html", "第一幕 · 哑钟楼", "钟潭广电目录、古钟楼修缮公示与跨年报时播控遥测存档。", "/static/mystery/data/shiyin-act-1.json", "/mystery/shiyin/"),
-        ("mystery/shiyin/act-2", "mystery.html", "第二幕 · 断弦坊", "桐荫街丝竹琴坊、声学频谱监测与乐器古谱档案。", "/static/mystery/data/shiyin-act-2.json", "/mystery/shiyin/"),
-        ("mystery/shiyin/act-3", "mystery.html", "第三幕 · 借腔台", "戏码渡老剧团旧网、文保公示与梨园封箱碑记存档。", "/static/mystery/data/shiyin-act-3.json", "/mystery/shiyin/"),
-        ("mystery/shiyin/act-4", "mystery.html", "第四幕 · 漏更鼓", "更鼓巷城建公示、夜间噪测台账与民俗方志存档。", "/static/mystery/data/shiyin-act-4.json", "/mystery/shiyin/"),
-        ("mystery/shiyin/act-5", "mystery.html", "第五幕 · 封盘室", "省音像资料馆调度通告、母带并网监测与典籍库档案。", "/static/mystery/data/shiyin-act-5.json", "/mystery/shiyin/"),
-        ("mystery/shiyin/reading-room", "mystery.html", "十音旧网 · 音签合验", "青溪戏路五幕工尺音签核验窗口。", "/static/mystery/data/shiyin-reading-room.json", "/mystery/shiyin/"),
-        ("mystery/baiyao", "mystery_baiyao.html", "百药图 · 医方档案", "《百药图》民间采药与旧医方志异五幕网页档案。", "", "/mystery/baiyao/"),
-        ("mystery/baiyao/act-1", "mystery.html", "第一幕 · 采药旧簿", "民间采药志、地方本草图录与山野药铺旧档。", "/static/mystery/data/baiyao-act-1.json", "/mystery/baiyao/"),
-        ("mystery/baiyao/act-2", "mystery.html", "第二幕 · 药铺方签", "老药堂方签抄本、炮制台账与医案摘录档案。", "/static/mystery/data/baiyao-act-2.json", "/mystery/baiyao/"),
-        ("mystery/baiyao/act-3", "mystery.html", "第三幕 · 医馆病历", "地方旧医馆诊录、行医公示与药材出入库存档。", "/static/mystery/data/baiyao-act-3.json", "/mystery/baiyao/"),
-        ("mystery/baiyao/act-4", "mystery.html", "第四幕 · 风物抄本", "地方风物志异、山村药会口述与民间验方辑录。", "/static/mystery/data/baiyao-act-4.json", "/mystery/baiyao/"),
-        ("mystery/baiyao/act-5", "mystery.html", "第五幕 · 封方密匣", "医方比对总录、药柜封存清册与古方复核存档。", "/static/mystery/data/baiyao-act-5.json", "/mystery/baiyao/"),
-        ("mystery/baiyao/reading-room", "mystery.html", "百药旧网 · 药签合验", "《百药图》五幕医方药签核验窗口。", "/static/mystery/data/baiyao-reading-room.json", "/mystery/baiyao/"),
-        ("mystery/zhenzhai", "mystery_zhenzhai.html", "镇宅经 · 营造档案", "《镇宅经》五处老宅修缮档案、五幕原件与匠签合验。", "", "/mystery/zhenzhai/"),
-        ("mystery/zhenzhai/act-1", "mystery.html", "第一幕 · 门尺错刻", "清枣巷修缮公示、尺身拓纸与共用巷道。", "/static/mystery/data/zhenzhai-act-1.json", "/mystery/zhenzhai/"),
-        ("mystery/zhenzhai/act-2", "mystery.html", "第二幕 · 燕口藏简", "棠渡东门折简、木作移交与代管旧约。", "/static/mystery/data/zhenzhai-act-2.json", "/mystery/zhenzhai/"),
-        ("mystery/zhenzhai/act-3", "mystery.html", "第三幕 · 换梁借户", "檀溪换梁料牌、借住票与纸本同意书。", "/static/mystery/data/zhenzhai-act-3.json", "/mystery/zhenzhai/"),
-        ("mystery/zhenzhai/act-4", "mystery.html", "第四幕 · 影壁移界", "鸣溪影壁借路图、通行旧契及现场复走记录。", "/static/mystery/data/zhenzhai-act-4.json", "/mystery/zhenzhai/"),
-        ("mystery/zhenzhai/act-5", "mystery.html", "第五幕 · 合匠旧契", "泉口合匠契、会签底稿与纸本存根。", "/static/mystery/data/zhenzhai-act-5.json", "/mystery/zhenzhai/"),
-        ("mystery/zhenzhai/reading-room", "mystery.html", "镇宅经 · 匠签合验", "《镇宅经》五卷匠签核验。", "/static/mystery/data/zhenzhai-reading-room.json", "/mystery/zhenzhai/"),
+    html_pages_count += _render_mystery_journals(
+        engine, content_dir, out_dir, normalized_base_path, site
     )
-    for route, template, title, description, archive_config, series_catalogue_url in mystery_pages:
-        mystery_html = engine.render(template, {
-            "base_path": normalized_base_path,
-            "page_title": f"{title} · {site['site_title']}",
-            "page_description": description,
-            "canonical_url": f"{mystery_site_root}/{route}/",
-            "archive_config": archive_config,
-            "series_catalogue_url": series_catalogue_url,
-            "robots_policy": "noindex" if route.endswith("/reading-room") else "index, follow",
-        })
-        _write_html(
-            out_dir / route / "index.html",
-            apply_base_path_to_html(mystery_html, normalized_base_path),
-        )
-        html_pages_count += 1
 
     # 9. Render About Page: dist/about/index.html
     about_body = engine.render(

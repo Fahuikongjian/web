@@ -1,0 +1,43 @@
+<nav class="journal-crumb" aria-label="所在位置">
+  <a href="/mystery/">全部故事</a>
+  <span aria-hidden="true">/</span>
+  <a href="{{series_url}}">{{series_title}}</a>
+  <a class="journal-contents-jump" href="#chapter-contents">本卷目录</a>
+</nav>
+<article class="journal-article">
+  <div class="journal-chapter-hero">
+    <header class="journal-article-head">
+      <p class="journal-meta">{{blog}} <span>{{label}}</span></p>
+      <h1>{{title}}</h1>
+      <p class="journal-deck">{{summary}}</p>
+      <p class="journal-byline">{{author}} <span>{{when}} / {{place}}</span></p>
+    </header>
+    <figure class="journal-figure">
+      <img src="{{image}}" alt="">
+      <figcaption>{{caption}}</figcaption>
+    </figure>
+  </div>
+  <div class="journal-reading">
+    <div class="journal-body">
+      <div class="journal-prose">
+        {{prose_html}}
+      </div>
+      <nav class="journal-pagination" aria-label="前后篇">
+        <a href="{{previous_url}}" rel="prev">
+          <span>{{previous_label}}</span>
+          <strong>{{previous_title}}</strong>
+        </a>
+        <a href="{{next_url}}" rel="next">
+          <span>{{next_label}}</span>
+          <strong>{{next_title}}</strong>
+        </a>
+      </nav>
+    </div>
+    <aside id="chapter-contents" class="journal-aside" tabindex="-1">
+      <nav aria-label="{{series_title}}目录">
+        <h2>本卷目录</h2>
+        <ol class="journal-contents">{{contents_html}}</ol>
+      </nav>
+    </aside>
+  </div>
+</article>

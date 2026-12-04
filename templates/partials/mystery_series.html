@@ -1,0 +1,17 @@
+<nav class="journal-crumb" aria-label="所在位置">
+  <a href="/mystery/">全部故事</a>
+</nav>
+<header class="journal-series">
+  <img src="{{cover}}" alt="">
+  <div class="journal-series-copy">
+    <p class="journal-meta">{{blog}}</p>
+    <h1>{{title}}</h1>
+    <p class="journal-byline">{{author}} <span>{{role}}</span></p>
+    <div class="journal-series-intro">{{prose_html}}</div>
+    <a class="journal-start" href="{{first_url}}">从第一幕读起 <span aria-hidden="true">→</span></a>
+  </div>
+</header>
+<section class="journal-series-contents" aria-labelledby="series-contents-title">
+  <h2 id="series-contents-title">博客归档</h2>
+  <ol class="journal-contents">{{contents_html}}</ol>
+</section>

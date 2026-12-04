@@ -650,7 +650,7 @@ def test_home_cover_loads_and_opens_to_navigation(browser: Browser, static_serve
         )
         _open_home_cover(page)
         links = page.locator(".home-entries a")
-        expect(links).to_have_text(["文章", "项目", "图像", "游戏", "解密", "关于"])
+        expect(links).to_have_text(["文章", "项目", "图像", "游戏", "故事", "关于"])
         assert [link.get_attribute("href") for link in links.all()] == [
             "/articles/",
             "/projects/",
@@ -1575,6 +1575,75 @@ def test_capture_visual_acceptance_screenshots(
         assert path.stat().st_size > 5000, f"Screenshot too small: {path}"
 
 
+@pytest.mark.parametrize(
+    "series,title,author,finale,width",
+    [
+        ("darun", "大闰录", "林野", "第六格", 1440),
+        ("suojiang", "锁江志", "沈砚青", "归道之后", 375),
+        ("shiyin", "十音簿", "陆闻笙", "留半拍", 768),
+        ("baiyao", "百药图", "顾青芷", "草木归柜", 1024),
+        ("zhenzhai", "镇宅经", "陆雨声", "空榫册", 390),
+    ],
+)
+def test_story_series_reads_from_hub_to_finale(
+    browser: Browser, static_server: str, series: str, title: str, author: str, finale: str, width: int
+) -> None:
+    context = browser.new_context(
+        viewport={"width": width, "height": 844},
+        java_script_enabled=False,
+        reduced_motion="reduce",
+        color_scheme="dark" if width < 400 else "light",
+    )
+    page = context.new_page()
+    records = _attach_error_collectors(page)
+    catalogue = f"{static_server}/mystery/"
+    series_url = f"{catalogue}{series}/"
+    act_root = catalogue if series == "darun" else series_url
+    try:
+        page.goto(catalogue)
+        expect(page.get_by_role("heading", name="山海旧闻", exact=True)).to_be_visible()
+        expect(page.locator(".journal-book-link")).to_have_count(5)
+        _assert_no_horizontal_overflow(page, page.url, "故事总目录")
+        page.locator(".journal-book-link").filter(has=page.get_by_role("heading", name=title)).click()
+        expect(page).to_have_url(series_url)
+        expect(page.get_by_role("heading", name=title, exact=True)).to_be_visible()
+        expect(page.locator(".journal-contents a")).to_have_count(6)
+        _assert_no_horizontal_overflow(page, page.url, title)
+        page.get_by_role("link", name="从第一幕读起").click()
+
+        for index in range(1, 7):
+            slug = f"act-{index}" if index <= 5 else "reading-room"
+            expected_url = f"{act_root}{slug}/"
+            expect(page).to_have_url(expected_url)
+            expect(page.locator(".journal-byline")).to_contain_text(author)
+            expect(page.locator(".journal-prose p").first).to_be_visible()
+            expect(page.locator("#chapter-contents [aria-current=page]")).to_have_attribute(
+                "href", urlsplit(expected_url).path
+            )
+            assert page.locator(".journal-figure img").evaluate(
+                "async img => { await img.decode(); return img.naturalWidth > 0; }"
+            )
+            if series == "darun" and index == 1:
+                expect(page.locator(".journal-prose img")).to_have_attribute(
+                    "src", "/static/mystery/assets/art/troupe-1994-uncut.webp"
+                )
+            expect(page.locator("form, input, iframe, script")).to_have_count(0)
+            _assert_no_horizontal_overflow(page, page.url, title)
+            if index == 6:
+                expect(page.get_by_role("heading", name=finale, exact=True)).to_be_visible()
+                expect(page.locator('meta[name="robots"]')).to_have_attribute("content", "noindex")
+                page.locator('a[rel="prev"]').click()
+                expect(page).to_have_url(f"{act_root}act-5/")
+                page.go_back()
+                expect(page).to_have_url(expected_url)
+            page.locator('a[rel="next"]').click()
+
+        expect(page).to_have_url(series_url)
+        _assert_clean_page(records, title)
+    finally:
+        context.close()
+
+
 def test_github_pages_subpath_deployment(
     browser: Browser, tmp_path: Path, populated_site_root: Path
 ) -> None:
@@ -1640,6 +1709,14 @@ def test_github_pages_subpath_deployment(
         )
         assert portrait_img.count() == 1 and portrait_img.is_visible()
         assert portrait_img.evaluate("img => img.complete && img.naturalWidth > 0")
+
+        page.goto(f"{base_url}/astrayao-blog/mystery/zhenzhai/act-5/")
+        page.locator('a[rel="next"]').click()
+        expect(page).to_have_url(f"{base_url}/astrayao-blog/mystery/zhenzhai/reading-room/")
+        expect(page.get_by_role("heading", name="空榫册")).to_be_visible()
+        expect(page.locator(".journal-figure img")).to_have_attribute(
+            "src", "/astrayao-blog/static/mystery/assets/art/zhenzhai-sealed-vault.webp"
+        )
 
         _assert_clean_page(records, "github-pages-subpath")
     finally:
