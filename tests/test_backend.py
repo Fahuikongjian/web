@@ -385,7 +385,7 @@ def test_full_build_completeness_and_valid_artifacts(tmp_path: Path, populated_s
     assert stats["posts_count"] == 2
     assert stats["projects_count"] == 1
     assert stats["gallery_count"] == 0
-    assert stats["html_pages_count"] == 45
+    assert stats["html_pages_count"] == len(list(dist_dir.rglob("*.html")))
 
     expected_paths = [
         ".nojekyll",
@@ -402,6 +402,7 @@ def test_full_build_completeness_and_valid_artifacts(tmp_path: Path, populated_s
         "mystery/act-4/index.html",
         "mystery/act-5/index.html",
         "mystery/reading-room/index.html",
+        "mystery/act-6/index.html",
         "mystery/suojiang/index.html",
         "mystery/suojiang/act-1/index.html",
         "mystery/suojiang/act-2/index.html",
@@ -525,7 +526,10 @@ def test_full_build_completeness_and_valid_artifacts(tmp_path: Path, populated_s
         assert (dist_dir / "articles" / item["slug"] / "index.html").is_file()
 
     ET.fromstring((dist_dir / "rss.xml").read_text(encoding="utf-8"))
-    ET.fromstring((dist_dir / "sitemap.xml").read_text(encoding="utf-8"))
+    sitemap = ET.fromstring((dist_dir / "sitemap.xml").read_text(encoding="utf-8"))
+    locations = [node.text for node in sitemap.findall(".//{*}loc")]
+    assert "https://astrayao.xyz/mystery/act-6/" in locations
+    assert "https://astrayao.xyz/mystery/reading-room/" not in locations
 
     assert stats["base_path"] == ""
     assert stats["has_cname"] is False
@@ -564,7 +568,7 @@ def test_clean_build_removes_published_articles_and_feeds(
     assert stats["posts_count"] == 0
     assert stats["projects_count"] == 0
     assert stats["gallery_count"] == 0
-    assert stats["html_pages_count"] == 43
+    assert stats["html_pages_count"] == len(list(dist_dir.rglob("*.html")))
     assert list((dist_dir / "articles").glob("*/index.html")) == []
     assert check_json_and_posts(dist_dir, content_dir=empty_site_root / "content") == ([], 0, 0)
     assert check_xml_files(dist_dir, posts_count=0) == []

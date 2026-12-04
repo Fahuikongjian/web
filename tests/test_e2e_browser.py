@@ -1603,12 +1603,16 @@ def test_story_series_reads_from_hub_to_finale(
     try:
         page.goto(catalogue)
         expect(page.get_by_role("heading", name="山海旧闻", exact=True)).to_be_visible()
+        expect(page.locator(".journal-library-copy > p")).to_have_count(0)
         expect(page.locator(".journal-book-link")).to_have_count(5)
         _assert_no_horizontal_overflow(page, page.url, "故事总目录")
         page.locator(".journal-book-link").filter(has=page.get_by_role("heading", name=title)).click()
         expect(page).to_have_url(series_url)
         expect(page.get_by_role("heading", name=title, exact=True)).to_be_visible()
-        expect(page.locator(".journal-contents a")).to_have_count(6)
+        if series == "darun":
+            expect(page.locator(".journal-contents a[href='/mystery/act-6/']")).to_be_visible()
+        else:
+            expect(page.locator(".journal-contents a")).to_have_count(6)
         _assert_no_horizontal_overflow(page, page.url, title)
         page.get_by_role("link", name="从第一幕读起").click()
 
@@ -1617,6 +1621,7 @@ def test_story_series_reads_from_hub_to_finale(
             expected_url = f"{act_root}{slug}/"
             expect(page).to_have_url(expected_url)
             expect(page.locator(".journal-byline")).to_contain_text(author)
+            expect(page.locator(".journal-title + p")).to_have_class("journal-byline")
             expect(page.locator(".journal-prose p").first).to_be_visible()
             expect(page.locator("#chapter-contents [aria-current=page]")).to_have_attribute(
                 "href", urlsplit(expected_url).path
@@ -1640,6 +1645,12 @@ def test_story_series_reads_from_hub_to_finale(
                 expect(page).to_have_url(expected_url)
             page.locator('a[rel="next"]').click()
 
+        if series == "darun":
+            expect(page).to_have_url(f"{act_root}act-6/")
+            expect(page.get_by_role("heading", name="夜班签收", exact=True)).to_be_visible()
+            expect(page.locator('a[rel="prev"]')).to_have_attribute("href", "/mystery/reading-room/")
+            expect(page.locator('meta[name="robots"]')).to_have_attribute("content", "index, follow")
+            page.get_by_role("navigation", name="所在位置").get_by_role("link", name=title).click()
         expect(page).to_have_url(series_url)
         _assert_clean_page(records, title)
     finally:

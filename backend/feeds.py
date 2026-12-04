@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 from email.utils import format_datetime
 import json
 from pathlib import Path
-from typing import Any
+from typing import Any, Iterable
 import urllib.parse
 import xml.etree.ElementTree as ET
 
@@ -215,6 +215,7 @@ def build_sitemap_xml(
     site: dict[str, Any],
     posts: list[Post],
     base_path: str = "",
+    mystery_continuations: Iterable[str] = (),
 ) -> str:
     """Generate a valid Sitemap XML document covering core routes and posts."""
     site_root = effective_site_url(str(site["site_url"]), base_path)
@@ -260,6 +261,7 @@ def build_sitemap_xml(
         ("/mystery/zhenzhai/act-3/", latest_date, "0.7"),
         ("/mystery/zhenzhai/act-4/", latest_date, "0.7"),
         ("/mystery/zhenzhai/act-5/", latest_date, "0.7"),
+        *((route, latest_date, "0.7") for route in mystery_continuations),
         ("/about/", latest_date, "0.7"),
     ]
     for route, lastmod, priority in static_routes:
@@ -298,6 +300,7 @@ def write_feeds(
     gallery: list[dict[str, Any]] | None = None,
     gallery_tag_stats: list[dict[str, Any]] | None = None,
     gallery_category_stats: list[dict[str, Any]] | None = None,
+    mystery_continuations: Iterable[str] = (),
 ) -> list[Path]:
     """Write JSON APIs (``posts``, ``projects``, ``gallery``, ``search-index``), RSS, Sitemap, and robots."""
     api_dir = dist_dir / "api"
@@ -343,7 +346,10 @@ def write_feeds(
         encoding="utf-8",
     )
     rss_path.write_text(build_rss_xml(site, posts, base_path=base_path), encoding="utf-8")
-    sitemap_path.write_text(build_sitemap_xml(site, posts, base_path=base_path), encoding="utf-8")
+    sitemap_path.write_text(
+        build_sitemap_xml(site, posts, base_path=base_path, mystery_continuations=mystery_continuations),
+        encoding="utf-8",
+    )
     robots_path.write_text(build_robots_txt(site, base_path=base_path), encoding="utf-8")
 
     return [

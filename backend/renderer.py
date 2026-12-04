@@ -480,17 +480,20 @@ def _write_html(path: Path, html_content: str) -> None:
 
 def _render_mystery_journals(
     engine: TemplateEngine, content_dir: Path, out_dir: Path, base_path: str, site: Mapping[str, Any]
-) -> int:
-    """Publish the five journals at their existing catalogue, act and finale URLs."""
+) -> tuple[int, list[str]]:
+    """Publish the journals and return the continuation URLs for the sitemap."""
     series_keys = ("darun", "suojiang", "shiyin", "baiyao", "zhenzhai")
     chapters = ("act-1", "act-2", "act-3", "act-4", "act-5", "reading-room")
     labels = ("第一幕", "第二幕", "第三幕", "第四幕", "第五幕", "终章")
     catalogue = "/mystery/"
     site_root = effective_site_url(str(site["site_url"]), base_path)
+    continuation_urls: list[str] = []
+    page_count = 0
 
     def publish(
         url: str, title: str, description: str, body: str, *, series: str = "", finale: bool = False
     ) -> None:
+        nonlocal page_count
         page = engine.render("mystery_reader.html", {
             "page_title": f"{title} · {site['site_title']}",
             "page_description": description,
@@ -502,6 +505,7 @@ def _render_mystery_journals(
             "page_content": body,
         })
         _write_html(out_dir / url.strip("/") / "index.html", apply_base_path_to_html(page, base_path))
+        page_count += 1
 
     def read_entry(source: Path) -> dict[str, Any]:
         metadata, markdown = parse_frontmatter(source.read_text(encoding="utf-8"))
@@ -518,6 +522,7 @@ def _render_mystery_journals(
         journal = read_entry(folder / "index.md")
         journal.update({"series_url": series_url, "first_url": f"{act_root}act-1/", "series": key})
         entries = []
+        cover = f"/static/mystery/assets/art/journal-{key}.webp"
         for chapter, label in zip(chapters, labels, strict=True):
             entry = read_entry(folder / f"{chapter}.md")
             image_name = "sealed-vault" if chapter == "reading-room" else chapter
@@ -525,11 +530,30 @@ def _render_mystery_journals(
                 "url": f"{act_root}{chapter}/",
                 "label": label,
                 "image": entry.get("image", f"/static/mystery/assets/art/{key}-{image_name}.webp"),
+                "finale": chapter == "reading-room",
             })
             entries.append(entry)
 
+        act_numbers = sorted(
+            int(path.stem[4:]) for path in folder.glob("act-*.md")
+            if re.fullmatch(r"act-[1-9][0-9]*", path.stem)
+        )
+        for number in act_numbers:
+            if number <= 5:
+                continue
+            slug = f"act-{number}"
+            entry = read_entry(folder / f"{slug}.md")
+            entry.update({
+                "url": f"{act_root}{slug}/",
+                "label": f"续篇 {number - 5:02d}",
+                "image": entry.get("image", cover),
+                "finale": False,
+            })
+            entries.append(entry)
+            continuation_urls.append(entry["url"])
+
         series_title = journal["title"]
-        journal["cover"] = f"/static/mystery/assets/art/journal-{key}.webp"
+        journal["cover"] = cover
         shelf.append(engine.render_partial("mystery_shelf_entry.html", journal))
         contents = "".join(engine.render_partial("mystery_contents_entry.html", {
             **entry, "current": "false",
@@ -548,16 +572,16 @@ def _render_mystery_journals(
                 "previous_url": previous["url"], "previous_title": previous["title"],
                 "previous_label": "上一篇" if index else "回到目录",
                 "next_url": next_entry["url"], "next_title": next_entry["title"],
-                "next_label": "下一篇" if index + 1 < len(entries) else "本卷完 · 回到目录",
+                "next_label": "下一篇" if index + 1 < len(entries) else "回到目录",
             })
             publish(
                 entry["url"], f"{entry['title']} · {series_title}", entry["summary"], page,
-                series=key, finale=index == len(entries) - 1,
+                series=key, finale=entry["finale"],
             )
 
     library = engine.render_partial("mystery_library.html", {"shelf_html": "".join(shelf)})
     publish(catalogue, "山海旧闻 · 民俗志异连载", "五位写作者与五本民俗志异手记。", library)
-    return 1 + len(series_keys) * (1 + len(chapters))
+    return page_count, continuation_urls
 
 
 def render_site(
@@ -881,9 +905,10 @@ def render_site(
     )
     html_pages_count += 1
 
-    html_pages_count += _render_mystery_journals(
+    mystery_page_count, mystery_continuations = _render_mystery_journals(
         engine, content_dir, out_dir, normalized_base_path, site
     )
+    html_pages_count += mystery_page_count
 
     # 9. Render About Page: dist/about/index.html
     about_body = engine.render(
@@ -943,6 +968,7 @@ def render_site(
         gallery=gallery,
         gallery_tag_stats=gallery_tag_stats,
         gallery_category_stats=gallery_category_stats,
+        mystery_continuations=mystery_continuations,
     )
 
     elapsed_ms = (time.perf_counter() - started) * 1000.0
