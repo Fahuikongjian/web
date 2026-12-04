@@ -36,6 +36,7 @@ class BlogHTTPRequestHandler(SimpleHTTPRequestHandler):
         ".txt": "text/plain; charset=utf-8",
         ".webp": "image/webp",
         ".woff2": "font/woff2",
+        ".mp3": "audio/mpeg",
     }
 
     def send_error(

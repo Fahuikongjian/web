@@ -131,6 +131,11 @@ REQUIRED_MYSTERY_ASSETS = (
     "static/mystery/css/sites_themes.css",
     "static/mystery/css/archive.css",
     "static/mystery/css/reader.css",
+    "static/mystery/fonts/shanhai-display.woff2",
+    "static/mystery/fonts/OFL-Ma-Shan-Zheng.txt",
+    *(f"static/mystery/ambience/{series}.mp3" for series in (
+        "shanhai", "darun", "suojiang", "shiyin", "baiyao", "zhenzhai"
+    )),
     "static/mystery/css/mystery_hub.css",
     "static/mystery/css/mystery_darun.css",
     "static/mystery/css/mystery_suojiang.css",
@@ -145,6 +150,7 @@ REQUIRED_MYSTERY_ASSETS = (
     "static/mystery/js/engine.js",
     "static/mystery/js/app.js",
     "static/mystery/js/gallery_scroll.js",
+    "static/mystery/js/reader_ambience.js",
     "static/mystery/data/case_manifest.json",
     "static/mystery/data/act-1.json",
     "static/mystery/data/act-2.json",

@@ -10,6 +10,14 @@
   --display: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
 }
 
+@font-face {
+  font-family: "Shanhai Display";
+  src: url("../fonts/shanhai-display.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+}
+
 *, *::before, *::after { box-sizing: border-box; }
 
 body {
@@ -24,7 +32,7 @@ body {
 
 a { color: var(--accent); text-underline-offset: .25em; }
 a:hover { text-decoration-thickness: .13em; }
-a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 a:active { opacity: .8; }
 a[href] { cursor: pointer; }
 img { display: block; max-width: 100%; }
@@ -58,10 +66,11 @@ img { display: block; max-width: 100%; }
 
 .journal-top-inner {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
   min-height: 4rem;
-  gap: 1rem;
+  gap: .15rem .9rem;
 }
 
 .journal-top a,
@@ -93,6 +102,50 @@ img { display: block; max-width: 100%; }
 .journal-site-link { gap: .5em; color: var(--muted); text-decoration: none; }
 .journal-site-link:hover, .journal-crumb a:hover { color: var(--ink); }
 
+.journal-top-actions {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-inline-start: auto;
+  gap: .1rem clamp(.55rem, 2vw, 1.1rem);
+}
+
+.journal-ambience {
+  display: inline-flex;
+  align-items: center;
+  gap: .5em;
+  min-height: 44px;
+  padding: .2rem .65rem;
+  border: 1px solid var(--rule);
+  border-radius: 2rem;
+  background: var(--surface);
+  color: var(--muted);
+  font: inherit;
+  font-size: .83rem;
+  cursor: pointer;
+}
+.journal-ambience[hidden] { display: none; }
+.journal-ambience:hover { border-color: var(--accent); color: var(--ink); }
+.journal-ambience[aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--accent);
+  box-shadow: inset 0 0 .8rem #a4eefa24;
+}
+.journal-ambience span { border-inline-start: 1px solid var(--rule); padding-inline-start: .5em; }
+.journal-ambience-status { position: absolute; z-index: 3; top: 100%; inset-inline-end: 0; }
+.journal-ambience-status:not(:empty) {
+  width: max-content;
+  max-width: 13rem;
+  margin-top: .45rem;
+  padding: .6rem .8rem;
+  border: 1px solid var(--rule);
+  border-radius: .55rem;
+  background: var(--surface-raised);
+  color: var(--ink);
+  font-size: .85rem;
+}
+
 .journal-crumb {
   display: flex;
   flex-wrap: wrap;
@@ -114,6 +167,17 @@ h1, h2 {
 
 h1 { font-size: clamp(2.65rem, 7vw, 6rem); letter-spacing: .04em; }
 h2 { font-size: clamp(1.35rem, 3vw, 2.3rem); letter-spacing: .02em; }
+
+.journal-title {
+  color: #f6f4ff;
+  font-family: "Shanhai Display", "KaiTi", "STKaiti", var(--display);
+  font-weight: 400;
+  letter-spacing: .09em;
+  text-shadow:
+    .032em .026em 0 color-mix(in srgb, var(--accent), transparent 58%),
+    -.018em -.012em 0 #2d4065,
+    0 0 .33em color-mix(in srgb, var(--accent), transparent 75%);
+}
 
 .journal-meta {
   margin: 0 0 .8rem;
@@ -169,12 +233,34 @@ h2 { font-size: clamp(1.35rem, 3vw, 2.3rem); letter-spacing: .02em; }
 }
 .journal-library-cover { object-position: center 24%; }
 
+.journal-haze {
+  position: absolute;
+  z-index: -2;
+  inset: -12% -14% -2% 15%;
+  background:
+    radial-gradient(ellipse 30% 10% at 65% 66%, #aacaff55, transparent 100%),
+    radial-gradient(ellipse 35% 15% at 80% 76%,
+      color-mix(in srgb, var(--accent), transparent 56%), transparent 100%),
+    radial-gradient(ellipse 38% 10% at 64% 87%, #778aca69, transparent 100%);
+  transform: translateX(3%) rotate(-3deg);
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .journal-haze { animation: journal-drift 4.8s ease-out both; }
+}
+
+@keyframes journal-drift {
+  from { opacity: .27; transform: translateX(17%) rotate(-5deg); }
+  to { opacity: 1; transform: translateX(3%) rotate(-3deg); }
+}
+
 .journal-library-copy { padding-block: clamp(3.5rem, 7vw, 7rem) 4.75rem; }
 
 .journal-library-copy h1 {
   font-size: clamp(3.4rem, 9.2vw, 8.5rem);
   line-height: 1.08;
-  text-shadow: 0 0 2.5rem #9cb8ff53;
 }
 
 .journal-library-lead,
@@ -259,6 +345,7 @@ h2 { font-size: clamp(1.35rem, 3vw, 2.3rem); letter-spacing: .02em; }
 .journal-book-copy { width: 100%; padding: clamp(.9rem, 1.8vw, 1.45rem); }
 .journal-book-copy .journal-meta { margin-bottom: .35rem; letter-spacing: .03em; }
 .journal-book-copy h2 { font-size: clamp(1.35rem, 2.2vw, 1.85rem); text-wrap: wrap; }
+.journal-book-copy h2.journal-title { font-size: clamp(1.65rem, 2.6vw, 2.15rem); }
 .journal-book-copy > p:not(.journal-meta) {
   margin: .5rem 0 .75rem;
   color: #e1e5f6;

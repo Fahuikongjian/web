@@ -10,13 +10,20 @@
   <link rel="canonical" href="{{canonical_url}}">
   <link rel="icon" href="/static/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/static/mystery/css/reader.css">
+  <script src="/static/mystery/js/reader_ambience.js" defer></script>
 </head>
 <body>
   <a class="journal-skip" href="#main">跳到正文</a>
   <header class="journal-top">
     <div class="journal-wrap journal-top-inner">
       <a class="journal-wordmark" href="/mystery/">山海旧闻</a>
-      <a class="journal-site-link" href="/">星环手记 <span aria-hidden="true">↗</span></a>
+      <div class="journal-top-actions">
+        <button class="journal-ambience" type="button" aria-pressed="false" data-ambience-toggle hidden>
+          环境音 <span aria-hidden="true" data-ambience-state>关</span>
+        </button>
+        <span class="journal-ambience-status" role="status" data-ambience-status></span>
+        <a class="journal-site-link" href="/">星环手记 <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
   </header>
   <main class="{{main_class}}" id="main" tabindex="-1">
@@ -26,5 +33,6 @@
     <p>山海旧闻 <span>民俗志异连载</span></p>
     <p>虚构故事</p>
   </footer>
+  <audio src="{{ambience_url}}" preload="none" loop data-ambience-track hidden></audio>
 </body>
 </html>

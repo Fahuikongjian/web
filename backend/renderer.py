@@ -498,6 +498,7 @@ def _render_mystery_journals(
             "base_path": base_path,
             "robots_policy": "noindex" if finale else "index, follow",
             "main_class": f"journal-wrap journal-theme-{series}" if series else "journal-library",
+            "ambience_url": f"/static/mystery/ambience/{series or 'shanhai'}.mp3",
             "page_content": body,
         })
         _write_html(out_dir / url.strip("/") / "index.html", apply_base_path_to_html(page, base_path))

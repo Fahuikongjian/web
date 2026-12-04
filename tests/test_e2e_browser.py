@@ -70,6 +70,7 @@ class DistStaticHandler(http.server.SimpleHTTPRequestHandler):
         ".png": "image/png",
         ".jpg": "image/jpeg",
         ".jpeg": "image/jpeg",
+        ".mp3": "audio/mpeg",
         ".ico": "image/x-icon",
     }
 
@@ -1627,7 +1628,8 @@ def test_story_series_reads_from_hub_to_finale(
                 expect(page.locator(".journal-prose img")).to_have_attribute(
                     "src", "/static/mystery/assets/art/troupe-1994-uncut.webp"
                 )
-            expect(page.locator("form, input, iframe, script")).to_have_count(0)
+            expect(page.locator("form, input, iframe")).to_have_count(0)
+            expect(page.get_by_role("button", name="环境音")).to_be_hidden()
             _assert_no_horizontal_overflow(page, page.url, title)
             if index == 6:
                 expect(page.get_by_role("heading", name=finale, exact=True)).to_be_visible()
@@ -1640,6 +1642,43 @@ def test_story_series_reads_from_hub_to_finale(
 
         expect(page).to_have_url(series_url)
         _assert_clean_page(records, title)
+    finally:
+        context.close()
+
+
+def test_story_ambience_is_opt_in_with_reduced_motion(browser: Browser, static_server: str) -> None:
+    context = browser.new_context(viewport={"width": 375, "height": 844}, reduced_motion="reduce")
+    page = context.new_page()
+    requested_audio = []
+    page.on("request", lambda request: requested_audio.append(request.url) if request.url.endswith(".mp3") else None)
+    try:
+        page.goto(f"{static_server}/mystery/shiyin/")
+        button = page.get_by_role("button", name="环境音")
+        track = page.locator("[data-ambience-track]")
+        expect(button).to_have_attribute("aria-pressed", "false")
+        expect(page.locator(".journal-haze")).to_have_css("animation-name", "none")
+        assert requested_audio == []
+        assert track.evaluate("audio => audio.paused")
+        assert page.evaluate(
+            """async () => {
+                const faces = await document.fonts.load('32px "Shanhai Display"', '十音簿');
+                return faces.length === 1 && faces[0].status === 'loaded';
+            }"""
+        )
+        _assert_no_horizontal_overflow(page, page.url, "环境音")
+
+        button.press("Space")
+        expect(button).to_have_attribute("aria-pressed", "true")
+        page.wait_for_function("document.querySelector('[data-ambience-track]').currentTime > 0")
+        assert any(url.endswith("/ambience/shiyin.mp3") for url in requested_audio)
+
+        button.press("Space")
+        expect(button).to_have_attribute("aria-pressed", "false")
+        assert track.evaluate("audio => audio.paused")
+
+        page.get_by_role("link", name="从第一幕读起").click()
+        expect(button).to_have_attribute("aria-pressed", "false")
+        assert track.evaluate("audio => audio.paused")
     finally:
         context.close()
 
@@ -1716,6 +1755,9 @@ def test_github_pages_subpath_deployment(
         expect(page.get_by_role("heading", name="空榫册")).to_be_visible()
         expect(page.locator(".journal-figure img")).to_have_attribute(
             "src", "/astrayao-blog/static/mystery/assets/art/zhenzhai-sealed-vault.webp"
+        )
+        expect(page.locator("[data-ambience-track]")).to_have_attribute(
+            "src", "/astrayao-blog/static/mystery/ambience/zhenzhai.mp3"
         )
 
         _assert_clean_page(records, "github-pages-subpath")
